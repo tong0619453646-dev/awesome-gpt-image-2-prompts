@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2 提示词" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-874_cases-111111)](../README_zh-CN.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-908_cases-111111)](../README_zh-CN.md#menu)
 [![Try GPT Image 2 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2-on_APIKO-4F46E5)](https://apiko.app/zh/models/gpt-image-2?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2-prompts&utm_content=model_try)
 [![GPT Image 2 API docs](https://img.shields.io/badge/GPT_Image_2-API_docs-111111)](https://apiko.app/zh/docs/api-manual/image-series/gpt-image-2/gpt-image-2-image-generation?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2-prompts&utm_content=docs)
 
@@ -11,12 +11,13 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Current-111111)](comparison_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](comparison_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](comparison_ko.md)
+[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](comparison_ja.md)
 
 </div>
 
 # 🆚 对比测试 · Awesome GPT Image 2 提示词
 
-[← 返回 README](../README_zh-CN.md) · 本页共 78 条。提示词保持原文，未翻译。
+[← 返回 README](../README_zh-CN.md) · 本页共 79 条。提示词保持原文，未翻译。
 
 > 并排的提示词测试和细节展示，另有分镜表和截图仿制。
 
@@ -98,9 +99,10 @@
 - [铅笔屑微缩景观网格](#comparison-82)
 - [椒盐卷饼工匠分镜板](#comparison-83)
 - [鸟巢椅概念板](#comparison-84)
+- [医美整形术前术后对比分析蓝图](#comparison-85)
 
 <a id="comparison-01"></a>
-### 797. 木书架提示词测试
+### 830. 木书架提示词测试
 
 作者 [@chetaslua](https://x.com/chetaslua) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-01#comparison-01)** · [原帖](https://x.com/chetaslua/status/2044331451077013749)
 
@@ -113,7 +115,7 @@ A wooden bookshelf consisting of three shelves: On the top shelf, there should b
 ```
 
 <a id="comparison-02"></a>
-### 798. GPT-Image-2 细节展示
+### 831. GPT-Image-2 细节展示
 
 作者 [@liyue_ai](https://x.com/liyue_ai) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-02#comparison-02)** · [原帖](https://x.com/liyue_ai/status/2045000106919997637)
 
@@ -136,7 +138,7 @@ A wooden bookshelf consisting of three shelves: On the top shelf, there should b
 ```
 
 <a id="comparison-03"></a>
-### 799. A/B 测试签名输出
+### 832. A/B 测试签名输出
 
 作者 [@saskr_13](https://x.com/saskr_13) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-03#comparison-03)** · [原帖](https://x.com/saskr_13/status/2044744396932079934)
 
@@ -149,7 +151,7 @@ A wooden bookshelf consisting of three shelves: On the top shelf, there should b
 ```
 
 <a id="comparison-04"></a>
-### 800. 剪影宇宙叙事海报
+### 833. 剪影宇宙叙事海报
 
 作者 [@MrLarus](https://x.com/MrLarus) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-04#comparison-04)** · [原帖](https://x.com/MrLarus/status/2045418028733538620)
 
@@ -172,7 +174,7 @@ A wooden bookshelf consisting of three shelves: On the top shelf, there should b
 ```
 
 <a id="comparison-05"></a>
-### 801. 狮驼岭暗黑神话场景
+### 834. 狮驼岭暗黑神话场景
 
 作者 [@MANISH1027512](https://x.com/MANISH1027512) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-05#comparison-05)** · [原帖](https://x.com/MANISH1027512/status/2045743158860878312)
 
@@ -185,7 +187,7 @@ A wooden bookshelf consisting of three shelves: On the top shelf, there should b
 ```
 
 <a id="comparison-06"></a>
-### 802. 反恐精英与泰拉瑞亚截图混搭
+### 835. 反恐精英与泰拉瑞亚截图混搭
 
 作者 [@yssrski](https://x.com/yssrski) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-06#comparison-06)** · [原帖](https://x.com/yssrski/status/2046410519595348397)
 
@@ -198,7 +200,7 @@ counter strike in game screenshot, mixed with Terraria
 ```
 
 <a id="comparison-07"></a>
-### 803. 战前日本实验室我的世界截图
+### 836. 战前日本实验室我的世界截图
 
 作者 [@RitaStar1128](https://x.com/RitaStar1128) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-07#comparison-07)** · [原帖](https://x.com/RitaStar1128/status/2046406024303976904)
 
@@ -211,7 +213,7 @@ counter strike in game screenshot, mixed with Terraria
 ```
 
 <a id="comparison-08"></a>
-### 804. 锻造杰作提示词测试
+### 837. 锻造杰作提示词测试
 
 作者 [@MrLarus](https://x.com/MrLarus) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-08#comparison-08)** · [原帖](https://x.com/MrLarus/status/2046201836525302032)
 
@@ -224,7 +226,7 @@ counter strike in game screenshot, mixed with Terraria
 ```
 
 <a id="comparison-09"></a>
-### 805. 多概念战斗海报组图
+### 838. 多概念战斗海报组图
 
 作者 [@joshesye](https://x.com/joshesye) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-09#comparison-09)** · [原帖](https://x.com/joshesye/status/2046493442428039212)
 
@@ -242,7 +244,7 @@ counter strike in game screenshot, mixed with Terraria
 ```
 
 <a id="comparison-10"></a>
-### 806. Rust 游戏内截图
+### 839. Rust 游戏内截图
 
 作者 [@FixlationAI](https://x.com/FixlationAI) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-10#comparison-10)** · [原帖](https://x.com/FixlationAI/status/2046272578705068476)
 
@@ -255,7 +257,7 @@ an ingame screenshot of rust
 ```
 
 <a id="comparison-12"></a>
-### 807. Among Us 写实截图
+### 840. Among Us 写实截图
 
 作者 [@ReYYYYoking](https://x.com/ReYYYYoking) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-12#comparison-12)** · [原帖](https://x.com/ReYYYYoking/status/2046502217843376292)
 
@@ -268,7 +270,7 @@ AmongUsの精密な実際のゲーム画像を生成して
 ```
 
 <a id="comparison-13"></a>
-### 808. 复古编程博物馆漫画
+### 841. 复古编程博物馆漫画
 
 作者 [@XiaohuiAI666](https://x.com/XiaohuiAI666) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-13#comparison-13)** · [原帖](https://x.com/XiaohuiAI666/status/2046515319947354603)
 
@@ -281,7 +283,7 @@ AmongUsの精密な実際のゲーム画像を生成して
 ```
 
 <a id="comparison-14"></a>
-### 809. 第十四维度投影场景
+### 842. 第十四维度投影场景
 
 作者 [@workingclassbud](https://x.com/workingclassbud) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-14#comparison-14)** · [原帖](https://x.com/workingclassbud/status/2046506783850815703)
 
@@ -294,7 +296,7 @@ A dusk shindig  with multiple fake imagination projections all aligned in the 14
 ```
 
 <a id="comparison-16"></a>
-### 810. 依视频内容和当前帧生成 YouTube 缩略图
+### 843. 依视频内容和当前帧生成 YouTube 缩略图
 
 作者 [@chatcutapp](https://x.com/chatcutapp) · 2:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-16#comparison-16)** · [原帖](https://x.com/chatcutapp/status/2047228386117128475)
 
@@ -307,7 +309,7 @@ Based on the video content and this current frame, use GPT to generate a YouTube
 ```
 
 <a id="comparison-17"></a>
-### 811. 2020 年最重大事件图像
+### 844. 2020 年最重大事件图像
 
 作者 [@Rufus87078959](https://x.com/Rufus87078959) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-17#comparison-17)** · [原帖](https://x.com/Rufus87078959/status/2047211900769878234)
 
@@ -320,7 +322,7 @@ Generate an image of the most significant event of 2020
 ```
 
 <a id="comparison-18"></a>
-### 812. 修改收据金额为 244.5 泰铢
+### 845. 修改收据金额为 244.5 泰铢
 
 作者 [@elliscrosby](https://x.com/elliscrosby) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-18#comparison-18)** · [原帖](https://x.com/elliscrosby/status/2047211507596071235)
 
@@ -335,7 +337,7 @@ Edit this image so that total amount changes to 244.5 baht. You can change the q
 ```
 
 <a id="comparison-19"></a>
-### 813. 2001 年最重大事件图像
+### 846. 2001 年最重大事件图像
 
 作者 [@Rufus87078959](https://x.com/Rufus87078959) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-19#comparison-19)** · [原帖](https://x.com/Rufus87078959/status/2047210051216011682)
 
@@ -348,7 +350,7 @@ Generate an image of the most significant event of 2001
 ```
 
 <a id="comparison-20"></a>
-### 814. LIME 药物设计详解信息图
+### 847. LIME 药物设计详解信息图
 
 作者 [@WillSpagnoli](https://x.com/WillSpagnoli) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-20#comparison-20)** · [原帖](https://x.com/WillSpagnoli/status/2047172976463040851)
 
@@ -361,7 +363,7 @@ Research LIME Drug Design and make a detailed infographic about it
 ```
 
 <a id="comparison-22"></a>
-### 815. 社交应用配对成功界面
+### 848. 社交应用配对成功界面
 
 作者 [@songguoxiansen](https://x.com/songguoxiansen) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-22#comparison-22)** · [原帖](https://x.com/songguoxiansen/status/2047220490486612450)
 
@@ -374,7 +376,7 @@ Research LIME Drug Design and make a detailed infographic about it
 ```
 
 <a id="comparison-23"></a>
-### 816. 吕布 Boss 设计稿
+### 849. 吕布 Boss 设计稿
 
 作者 [@songguoxiansen](https://x.com/songguoxiansen) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-23#comparison-23)** · [原帖](https://x.com/songguoxiansen/status/2047198090009190441)
 
@@ -387,7 +389,7 @@ Research LIME Drug Design and make a detailed infographic about it
 ```
 
 <a id="comparison-24"></a>
-### 817. 哪吒暗黑奇幻小说封面
+### 850. 哪吒暗黑奇幻小说封面
 
 作者 [@songguoxiansen](https://x.com/songguoxiansen) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-24#comparison-24)** · [原帖](https://x.com/songguoxiansen/status/2047196508270084104)
 
@@ -400,7 +402,7 @@ Research LIME Drug Design and make a detailed infographic about it
 ```
 
 <a id="comparison-25"></a>
-### 818. 新中式极简花卉插画
+### 851. 新中式极简花卉插画
 
 作者 [@liyue_ai](https://x.com/liyue_ai) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-25#comparison-25)** · [原帖](https://x.com/liyue_ai/status/2047180347448914195)
 
@@ -437,7 +439,7 @@ Research LIME Drug Design and make a detailed infographic about it
 ```
 
 <a id="comparison-26"></a>
-### 819. 苏妲己古风魅影人像
+### 852. 苏妲己古风魅影人像
 
 作者 [@nidiedeba](https://x.com/nidiedeba) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-26#comparison-26)** · [原帖](https://x.com/nidiedeba/status/2047147223281270878)
 
@@ -450,7 +452,7 @@ Research LIME Drug Design and make a detailed infographic about it
 ```
 
 <a id="comparison-28"></a>
-### 820. 地铁随手拍手机抓拍
+### 853. 地铁随手拍手机抓拍
 
 作者 [@AntCaveClub](https://x.com/AntCaveClub) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-28#comparison-28)** · [原帖](https://x.com/AntCaveClub/status/2047136306485133428)
 
@@ -465,7 +467,7 @@ Research LIME Drug Design and make a detailed infographic about it
 ```
 
 <a id="comparison-29"></a>
-### 821. 中国航天纪念邮票版
+### 854. 中国航天纪念邮票版
 
 作者 [@songguoxiansen](https://x.com/songguoxiansen) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-29#comparison-29)** · [原帖](https://x.com/songguoxiansen/status/2047129703702802811)
 
@@ -478,7 +480,7 @@ Research LIME Drug Design and make a detailed infographic about it
 ```
 
 <a id="comparison-30"></a>
-### 822. 竖版武侠女侠人像
+### 855. 竖版武侠女侠人像
 
 作者 [@CoderDaMing](https://x.com/CoderDaMing) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-30#comparison-30)** · [原帖](https://x.com/CoderDaMing/status/2047127585256358221)
 
@@ -491,7 +493,7 @@ Research LIME Drug Design and make a detailed infographic about it
 ```
 
 <a id="comparison-31"></a>
-### 823. 依佛典绘制的写实观音像
+### 856. 依佛典绘制的写实观音像
 
 作者 [@Zhaoge01](https://x.com/Zhaoge01) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-31#comparison-31)** · [原帖](https://x.com/Zhaoge01/status/2047123570485260753)
 
@@ -504,7 +506,7 @@ Research LIME Drug Design and make a detailed infographic about it
 ```
 
 <a id="comparison-32"></a>
-### 824. 唐代长安元宵灯会全景
+### 857. 唐代长安元宵灯会全景
 
 作者 [@songguoxiansen](https://x.com/songguoxiansen) · 2:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-32#comparison-32)** · [原帖](https://x.com/songguoxiansen/status/2047122441454096527)
 
@@ -517,7 +519,7 @@ Research LIME Drug Design and make a detailed infographic about it
 ```
 
 <a id="comparison-33"></a>
-### 825. 杨贵妃历史写实人像
+### 858. 杨贵妃历史写实人像
 
 作者 [@Zhaoge01](https://x.com/Zhaoge01) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-33#comparison-33)** · [原帖](https://x.com/Zhaoge01/status/2047110776897638568)
 
@@ -530,7 +532,7 @@ Research LIME Drug Design and make a detailed infographic about it
 ```
 
 <a id="comparison-34"></a>
-### 826. 超现实日式未来城市插画
+### 859. 超现实日式未来城市插画
 
 作者 [@Tresmort](https://x.com/Tresmort) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-34#comparison-34)** · [原帖](https://x.com/Tresmort/status/2047105322863460496)
 
@@ -543,7 +545,7 @@ Research LIME Drug Design and make a detailed infographic about it
 ```
 
 <a id="comparison-35"></a>
-### 827. 涂山雅雅奇幻魅力人像
+### 860. 涂山雅雅奇幻魅力人像
 
 作者 [@sdjn_wgc](https://x.com/sdjn_wgc) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-35#comparison-35)** · [原帖](https://x.com/sdjn_wgc/status/2046981757325475954)
 
@@ -556,7 +558,7 @@ Research LIME Drug Design and make a detailed infographic about it
 ```
 
 <a id="comparison-37"></a>
-### 828. 东方奇幻女性半身像
+### 861. 东方奇幻女性半身像
 
 作者 [@liyue_ai](https://x.com/liyue_ai) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-37#comparison-37)** · [原帖](https://x.com/liyue_ai/status/2046962895775580442)
 
@@ -579,7 +581,7 @@ Research LIME Drug Design and make a detailed infographic about it
 ```
 
 <a id="comparison-39"></a>
-### 829. 月球基地集结的汽车人
+### 862. 月球基地集结的汽车人
 
 作者 [@songguoxiansen](https://x.com/songguoxiansen) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-39#comparison-39)** · [原帖](https://x.com/songguoxiansen/status/2046952548469530716)
 
@@ -594,7 +596,7 @@ Research LIME Drug Design and make a detailed infographic about it
 ```
 
 <a id="comparison-40"></a>
-### 830. 博物学风格食物剖面标本
+### 863. 博物学风格食物剖面标本
 
 作者 [@GeekCatX](https://x.com/GeekCatX) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-40#comparison-40)** · [原帖](https://x.com/GeekCatX/status/2046939656244318676)
 
@@ -652,7 +654,7 @@ Research LIME Drug Design and make a detailed infographic about it
 ```
 
 <a id="comparison-41"></a>
-### 831. 宝丽来相框破框场景
+### 864. 宝丽来相框破框场景
 
 作者 [@MajaDesignJP](https://x.com/MajaDesignJP) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-41#comparison-41)** · [原帖](https://x.com/MajaDesignJP/status/2047235632934928765)
 
@@ -668,7 +670,7 @@ GPT Image-2で生成したやつ→
 ```
 
 <a id="comparison-42"></a>
-### 832. 餐厅视角切换对比
+### 865. 餐厅视角切换对比
 
 作者 [@chesnyfcb](https://x.com/chesnyfcb) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-42#comparison-42)** · [原帖](https://x.com/chesnyfcb/status/2047714457774637213)
 
@@ -681,7 +683,7 @@ A side-by-side comparison graphic on a black background demonstrating a camera-a
 ```
 
 <a id="comparison-43"></a>
-### 833. 动漫人群视角对比
+### 866. 动漫人群视角对比
 
 作者 [@chesnyfcb](https://x.com/chesnyfcb) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-43#comparison-43)** · [原帖](https://x.com/chesnyfcb/status/2047714457774637213)
 
@@ -694,7 +696,7 @@ A side-by-side comparison graphic on a black background demonstrating a camera-a
 ```
 
 <a id="comparison-44"></a>
-### 834. 霓虹 AI 缩略图对比
+### 867. 霓虹 AI 缩略图对比
 
 作者 [@MoveHiro1219](https://x.com/MoveHiro1219) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-44#comparison-44)** · [原帖](https://x.com/MoveHiro1219/status/2047698611665096732)
 
@@ -709,7 +711,7 @@ Create a dramatic Japanese YouTube thumbnail in a futuristic neon cyberpunk styl
 ```
 
 <a id="comparison-45"></a>
-### 835. 赛博朋克 AI 工具对比海报
+### 868. 赛博朋克 AI 工具对比海报
 
 作者 [@MoveHiro1219](https://x.com/MoveHiro1219) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-45#comparison-45)** · [原帖](https://x.com/MoveHiro1219/status/2047698611665096732)
 
@@ -722,7 +724,7 @@ A futuristic Japanese tech comparison poster in a dark cyberpunk control-room se
 ```
 
 <a id="comparison-46"></a>
-### 836. 日式 AI 对战 YouTube 缩略图
+### 869. 日式 AI 对战 YouTube 缩略图
 
 作者 [@MoveHiro1219](https://x.com/MoveHiro1219) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-46#comparison-46)** · [原帖](https://x.com/MoveHiro1219/status/2047698611665096732)
 
@@ -735,7 +737,7 @@ A bold Japanese YouTube thumbnail about the AI competition era, 16:9 widescreen,
 ```
 
 <a id="comparison-47"></a>
-### 837. 东京迪士尼海洋前排对战界面
+### 870. 东京迪士尼海洋前排对战界面
 
 作者 [@mikko_20100518](https://x.com/mikko_20100518) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-47#comparison-47)** · [原帖](https://x.com/mikko_20100518/status/2047514897404354598)
 
@@ -758,7 +760,7 @@ Use dramatic, saturated lighting, crisp detail, realistic clothing folds, authen
 ```
 
 <a id="comparison-48"></a>
-### 838. 宫崎骏风短片制作流程
+### 871. 宫崎骏风短片制作流程
 
 作者 [@happycapyai](https://x.com/happycapyai) · 5:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-48#comparison-48)** · [原帖](https://x.com/happycapyai/status/2049468986828697940)
 
@@ -771,7 +773,7 @@ Given a story concept, generate a complete Miyazaki-style animated short film: w
 ```
 
 <a id="comparison-49"></a>
-### 839. 可打印的数字油画
+### 872. 可打印的数字油画
 
 作者 [@TheRoaringToady](https://x.com/TheRoaringToady) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-49#comparison-49)** · [原帖](https://x.com/TheRoaringToady/status/2050469389720314030)
 
@@ -786,7 +788,7 @@ Given a story concept, generate a complete Miyazaki-style animated short film: w
 ```
 
 <a id="comparison-50"></a>
-### 840. 现代黑帮老大肖像
+### 873. 现代黑帮老大肖像
 
 作者 [@john_my07](https://x.com/john_my07) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-50#comparison-50)** · [原帖](https://x.com/john_my07/status/2050455807851147461)
 
@@ -801,7 +803,7 @@ GPT Image 2.0 on ChatGPT vs Google Nano Banana 2 on Gemini. PROMPT: Create a hyp
 ```
 
 <a id="comparison-51"></a>
-### 841. 温馨手帐迷你分身
+### 874. 温馨手帐迷你分身
 
 作者 [@gold_force_guri](https://x.com/gold_force_guri) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-51#comparison-51)** · [原帖](https://x.com/gold_force_guri/status/2050433982756721029)
 
@@ -816,7 +818,7 @@ GPT IMAGE 2 on ChatGpt Prompt: Transform the provided reference image into a coz
 ```
 
 <a id="comparison-52"></a>
-### 842. 视觉品牌拆解图
+### 875. 视觉品牌拆解图
 
 作者 [@X7649158034321](https://x.com/X7649158034321) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-52#comparison-52)** · [原帖](https://x.com/X7649158034321/status/2049721847001047274)
 
@@ -829,7 +831,7 @@ GPT IMAGE 2 on ChatGpt Prompt: Transform the provided reference image into a coz
 ```
 
 <a id="comparison-53"></a>
-### 843. 公寓剧动画分镜表
+### 876. 公寓剧动画分镜表
 
 作者 [@CurieuxExplorer](https://x.com/CurieuxExplorer) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-53#comparison-53)** · [原帖](https://x.com/CurieuxExplorer/status/2049709975040401601)
 
@@ -842,7 +844,7 @@ Create a new animation sheet, but this time it's a storyboard between an Indian 
 ```
 
 <a id="comparison-54"></a>
-### 844. 异想天开的民俗涂鸦变身
+### 877. 异想天开的民俗涂鸦变身
 
 作者 [@oggii_0](https://x.com/oggii_0/status/2052792243845779811) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-54#comparison-54)** · [原帖](https://x.com/oggii_0/status/2052792243845779811)
 
@@ -855,7 +857,7 @@ Simplify all details into clean, flat shapes with a handmade, slightly imperfect
 ```
 
 <a id="comparison-55"></a>
-### 845. 室内设计情绪板生成器
+### 878. 室内设计情绪板生成器
 
 作者 [@GeekCatX](https://x.com/GeekCatX/status/2052949583563784620) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-55#comparison-55)** · [原帖](https://x.com/GeekCatX/status/2052949583563784620)
 
@@ -923,7 +925,7 @@ GPT Image 2 室内设计情绪板生成器
 ```
 
 <a id="comparison-56"></a>
-### 846. 甜甜圈劫案分镜表
+### 879. 甜甜圈劫案分镜表
 
 作者 [@MayorKingAI](https://x.com/MayorKingAI) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-56#comparison-56)** · [原帖](https://x.com/MayorKingAI/status/2054266888428105947)
 
@@ -957,7 +959,7 @@ Right side: character sheet + palette: sunny park, green grass, raccoon grey-bro
 ```
 
 <a id="comparison-57"></a>
-### 847. 酸面包师傅分镜
+### 880. 酸面包师傅分镜
 
 作者 [@TechieBySA](https://x.com/TechieBySA) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-57#comparison-57)** · [原帖](https://x.com/TechieBySA/status/2054609590332129596)
 
@@ -970,7 +972,7 @@ Right side: character sheet + palette: sunny park, green grass, raccoon grey-bro
 ```
 
 <a id="comparison-58"></a>
-### 848. 分镜网格模板
+### 881. 分镜网格模板
 
 作者 [@EricoolWong](https://x.com/EricoolWong) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-58#comparison-58)** · [原帖](https://x.com/EricoolWong/status/2055788309511917880)
 
@@ -1006,7 +1008,7 @@ Technical specifications
 ```
 
 <a id="comparison-59"></a>
-### 849. 煎饼爸爸分镜
+### 882. 煎饼爸爸分镜
 
 作者 [@TechieBySA](https://x.com/TechieBySA) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-59#comparison-59)** · [原帖](https://x.com/TechieBySA/status/2055695974085927240)
 
@@ -1039,7 +1041,7 @@ Footer:
 ```
 
 <a id="comparison-60"></a>
-### 850. 多特蒙德球队分镜片头
+### 883. 多特蒙德球队分镜片头
 
 作者 [@guicastellanos1](https://x.com/guicastellanos1) · 21:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-60#comparison-60)** · [原帖](https://x.com/guicastellanos1/status/2056059584733675772)
 
@@ -1054,7 +1056,7 @@ As the players emerge, they interact with the fans in a euphoric post-goal momen
 ```
 
 <a id="comparison-61"></a>
-### 851. 太阳能沙漠世界观设定集
+### 884. 太阳能沙漠世界观设定集
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-61#comparison-61)** · [原帖](https://x.com/iamaiistudio/status/2059335346861781102)
 
@@ -1067,7 +1069,7 @@ Build a full visual worldbuilding kit for a futuristic solar-powered desert civi
 ```
 
 <a id="comparison-62"></a>
-### 852. 赛车手角色模型设定表
+### 885. 赛车手角色模型设定表
 
 作者 [@itsPixieVerse](https://x.com/itsPixieVerse) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-62#comparison-62)** · [原帖](https://x.com/itsPixieVerse/status/2063062387394216112)
 
@@ -1080,7 +1082,7 @@ Build a full visual worldbuilding kit for a futuristic solar-powered desert civi
 ```
 
 <a id="comparison-63"></a>
-### 853. 时代立方体可视化网格
+### 886. 时代立方体可视化网格
 
 作者 [@Gdgtify](https://x.com/Gdgtify) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-63#comparison-63)** · [原帖](https://x.com/Gdgtify/status/2062903770087084107)
 
@@ -1097,7 +1099,7 @@ I love these cube prompts for visualizing different eras. Pretty short but GPT I
 ```
 
 <a id="comparison-64"></a>
-### 854. 混乱厨房定格画面
+### 887. 混乱厨房定格画面
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-64#comparison-64)** · [原帖](https://x.com/iamaiistudio/status/2062762822468272327)
 
@@ -1110,7 +1112,7 @@ Surreal comedic freeze-frame inside a modern kitchen: a young man arches backwar
 ```
 
 <a id="comparison-65"></a>
-### 855. 创新圣物匣示意图
+### 888. 创新圣物匣示意图
 
 作者 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-65#comparison-65)** · [原帖](https://x.com/Gdgtify/status/2062720059575783713)
 
@@ -1160,7 +1162,7 @@ Output:
 ```
 
 <a id="comparison-66"></a>
-### 856. 90 年代情景喜剧时尚角色阵容
+### 889. 90 年代情景喜剧时尚角色阵容
 
 作者 [@Taaruk_](https://x.com/Taaruk_) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-66#comparison-66)** · [原帖](https://x.com/Taaruk_/status/2063300353588879444)
 
@@ -1175,7 +1177,7 @@ Full-body character lineup showcasing the same person transformed through six ic
 ```
 
 <a id="comparison-67"></a>
-### 857. SQL 收藏玩具包装网格
+### 890. SQL 收藏玩具包装网格
 
 作者 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-67#comparison-67)** · [原帖](https://x.com/Gdgtify/status/2063254078269137330)
 
@@ -1188,7 +1190,7 @@ SELECT * FROM Collectible_Toy_Packaging  WHERE layout_format = '2x2_Quadrant_Gri
 ```
 
 <a id="comparison-68"></a>
-### 858. 碎石风格迁移
+### 891. 碎石风格迁移
 
 作者 [@Samann_ai](https://x.com/Samann_ai) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-68#comparison-68)** · [原帖](https://x.com/Samann_ai/status/2063606958188265880)
 
@@ -1227,7 +1229,7 @@ SELECT * FROM Collectible_Toy_Packaging  WHERE layout_format = '2x2_Quadrant_Gri
 ```
 
 <a id="comparison-69"></a>
-### 859. 连续奔跑故障风分镜
+### 892. 连续奔跑故障风分镜
 
 作者 [@aimikoda](https://x.com/aimikoda) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-69#comparison-69)** · [原帖](https://x.com/aimikoda/status/2063688774324981798)
 
@@ -1266,7 +1268,7 @@ I shared the storyboard skill file I use for these prompts with my subscribers.
 ```
 
 <a id="comparison-70"></a>
-### 860. 比赛日球迷变身板
+### 893. 比赛日球迷变身板
 
 作者 [@ai_gezgini](https://x.com/ai_gezgini) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-70#comparison-70)** · [原帖](https://x.com/ai_gezgini/status/2063677480406511690)
 
@@ -1451,7 +1453,7 @@ A premium 12-frame editorial match-day transformation storyboard showing the upl
 ```
 
 <a id="comparison-71"></a>
-### 861. 灰尘兔自然纪录片
+### 894. 灰尘兔自然纪录片
 
 作者 [@NeuralAIInsight](https://x.com/NeuralAIInsight) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-71#comparison-71)** · [原帖](https://x.com/NeuralAIInsight/status/2063638281976189102)
 
@@ -1741,7 +1743,7 @@ KEY INSTRUCTIONS:
 ```
 
 <a id="comparison-72"></a>
-### 862. 动作分镜表
+### 895. 动作分镜表
 
 作者 [@neural_aperture](https://x.com/neural_aperture) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-72#comparison-72)** · [原帖](https://x.com/neural_aperture/status/2064048487583424581)
 
@@ -1768,7 +1770,7 @@ LOCATION: open Japanese mountain field at blue hour, ankle-high wind-blown grass
 ```
 
 <a id="comparison-73"></a>
-### 863. 吉事果师傅分镜海报
+### 896. 吉事果师傅分镜海报
 
 作者 [@TechieBySA](https://x.com/TechieBySA) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-73#comparison-73)** · [原帖](https://x.com/TechieBySA/status/2064032022830502202)
 
@@ -1815,7 +1817,7 @@ Footer:
 ```
 
 <a id="comparison-74"></a>
-### 864. 美食动漫分镜生成器
+### 897. 美食动漫分镜生成器
 
 作者 [@tanabe_fragm](https://x.com/tanabe_fragm) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-74#comparison-74)** · [原帖](https://x.com/tanabe_fragm/status/2064510342328353143)
 
@@ -1886,7 +1888,7 @@ For unagi nigiri:
 ```
 
 <a id="comparison-75"></a>
-### 865. 用 GPT-Image 2 修复老影像
+### 898. 用 GPT-Image 2 修复老影像
 
 作者 [@CuriousRefuge](https://x.com/CuriousRefuge) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-75#comparison-75)** · [原帖](https://x.com/CuriousRefuge/status/2065139340486045905)
 
@@ -1905,7 +1907,7 @@ Once GPT-Image 2 gives you the first ultra high quality image, upload the rest o
 ```
 
 <a id="comparison-76"></a>
-### 866. 四种建筑风格 2×2 网格
+### 899. 四种建筑风格 2×2 网格
 
 作者 [@Gdgtify](https://x.com/Gdgtify) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-76#comparison-76)** · [原帖](https://x.com/Gdgtify/status/2065191846800740636)
 
@@ -1918,7 +1920,7 @@ Once GPT-Image 2 gives you the first ultra high quality image, upload the rest o
 ```
 
 <a id="comparison-77"></a>
-### 867. 硬币金额编辑测试
+### 900. 硬币金额编辑测试
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-77#comparison-77)** · [原帖](https://x.com/iamaiistudio/status/2065994787094983151)
 
@@ -1933,7 +1935,7 @@ Modify this photo so the total adds up to 244.5 baht. Adjust the number of coins
 ```
 
 <a id="comparison-78"></a>
-### 868. 蓝图与渲染分屏物体
+### 901. 蓝图与渲染分屏物体
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-78#comparison-78)** · [原帖](https://x.com/iamaiistudio/status/2067202108303311255)
 
@@ -1948,7 +1950,7 @@ Pick any object and slice it in half vertically, the left side rendered as a det
 ```
 
 <a id="comparison-79"></a>
-### 869. 凉棚蓝图与实景搭建分屏
+### 902. 凉棚蓝图与实景搭建分屏
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-79#comparison-79)** · [原帖](https://x.com/iamaiistudio/status/2067142493389603170)
 
@@ -1969,7 +1971,7 @@ Finished Pergola: Fully built wooden pergola in a real garden, matching the exac
 ```
 
 <a id="comparison-80"></a>
-### 870. 失重清晨分镜板
+### 903. 失重清晨分镜板
 
 作者 [@DrSadek_](https://x.com/DrSadek_) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-80#comparison-80)** · [原帖](https://x.com/DrSadek_/status/2068438789236699582)
 
@@ -1982,7 +1984,7 @@ A cinematic 6-panel storyboard sheet on a clean dark charcoal background, arrang
 ```
 
 <a id="comparison-81"></a>
-### 871. 狗骨头变形宇宙飞船
+### 904. 狗骨头变形宇宙飞船
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-81#comparison-81)** · [原帖](https://x.com/iamaiistudio/status/2068969150949843373)
 
@@ -1997,7 +1999,7 @@ A photorealistic split-frame composition divided precisely down the center. Left
 ```
 
 <a id="comparison-82"></a>
-### 872. 铅笔屑微缩景观网格
+### 905. 铅笔屑微缩景观网格
 
 作者 [@Gdgtify](https://x.com/Gdgtify) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-82#comparison-82)** · [原帖](https://x.com/Gdgtify/status/2069543521045143580)
 
@@ -2010,7 +2012,7 @@ A photorealistic split-frame composition divided precisely down the center. Left
 ```
 
 <a id="comparison-83"></a>
-### 873. 椒盐卷饼工匠分镜板
+### 906. 椒盐卷饼工匠分镜板
 
 作者 [@TechieBySA](https://x.com/TechieBySA) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-83#comparison-83)** · [原帖](https://x.com/TechieBySA/status/2069811464324460679)
 
@@ -2043,7 +2045,7 @@ BAKER NOTES: one baker, one stand, one perfect pretzel. Golden, twisted, and str
 ```
 
 <a id="comparison-84"></a>
-### 874. 鸟巢椅概念板
+### 907. 鸟巢椅概念板
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-84#comparison-84)** · [原帖](https://x.com/iamaiistudio/status/2069779689074561192)
 
@@ -2055,6 +2057,194 @@ BAKER NOTES: one baker, one stand, one perfect pretzel. Golden, twisted, and str
 Design concept board: bird nest weaving methods as the inspiration for a sculptural lounge chair. Four-stage sequence from nest-building reference photos to construction diagrams, then organic form abstraction, then the finished product. Interlocking woven frame forms the seat and backrest. Natural fiber upholstery with soft cushioning. Earthy warm tones with a polished, refined surface. Sustainable luxury aesthetic. Presentation layout with process sketches in the top half, final rendered chair in the bottom half. Warm natural lighting.
 
 AR 4:3
+```
+
+<a id="comparison-85"></a>
+### 908. 医美整形术前术后对比分析蓝图
+
+作者 [@GeekCatX](https://x.com/GeekCatX) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-85#comparison-85)** · [原帖](https://x.com/GeekCatX/status/2047933735543464094)
+
+<a href="https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=comparison-85#comparison-85"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/comparison-85.webp" width="480" alt="医美整形术前术后对比分析蓝图 – GPT Image 2"></a>
+
+**提示词:**
+
+```text
+你是一位顶尖医美整形视觉设计师、面部美学分析师与高端人像修图蓝图设计师。请生成一张真实高清的“医美整容术前术后对比蓝图”，采用左右双栏并排布局，整体呈现高端专业医疗美容广告级质感，像真实整形机构的术前术后案例展示图。
+
+【核心目标】
+这张图的重点不是普通修图，而是“医美整形前后强对比案例图”。
+前后必须为同一人物、同一角度、同一表情、同一光线方向，但术后效果要比术前明显提升，形成一眼可见的强烈差异。
+要求前后差异明显大于普通磨皮修图，重点突出鼻部、轮廓、眼周、中面部、皮肤、年轻化等部位的变化。
+整体风格必须真实、高清、专业、高级、自然，不能夸张畸形，也不能塑料假脸。
+
+【整体画面要求】
+- 横向双栏构图，左右并排。
+- 左侧为“术前分析”，右侧为“术后效果”。
+- 左右之间有清晰分隔线。
+- 同一人物，同一拍摄视角，同一脸部朝向，同一表情，同一构图比例。
+- 人物脸部占画面主体，最好是胸像或半身近景，确保五官与轮廓细节清晰可见。
+- 画面重点聚焦脸部，不要让服装或背景喧宾夺主。
+- 背景采用干净简洁的白色、浅灰色或高级医美空间背景。
+- 整体画质要高清、细节清楚、皮肤纹理自然可见。
+
+【左侧面板：术前分析】
+- 展示未经修饰的术前原始人像。
+- 左侧必须保留明显的术前问题，但不要丑化到失真，要像真实普通人术前状态。
+- 术前问题要相对更明显一些，以拉开前后差距，包括但不限于：
+  - 面部轮廓偏钝，不够流畅
+  - 下颌线模糊，下面部略宽
+  - 下巴后缩或比例欠佳
+  - 鼻梁偏低，立体度不足
+  - 鼻头圆钝偏大
+  - 鼻翼略宽，鼻部精致感不足
+  - 双眼不够有神，眼型一般
+  - 黑眼圈明显
+  - 眼袋明显，眼周浮肿
+  - 中面部略凹，苹果肌支撑感不足
+  - 法令纹较明显
+  - 面部轻微不对称
+  - 眉形凌乱，精致度不足
+  - 皮肤暗沉
+  - 肤色不均
+  - 面颊轻微泛红
+  - T区或面部有油光
+  - 皮肤纹理粗糙感更明显
+  - 牙齿轻微发黄
+  - 发丝毛躁，碎发较多，头发蓬松度不足
+- 用精准红色医美分析标注指出需要改善的位置。
+- 标注方式包含：红色箭头、红色圆圈、红色虚线、红色辅助线、红色手绘网格、面部比例分析线。
+- 每个问题点旁边都要有简短清晰的中文修整指令。
+- 左侧必须有“术前分析”标题。
+- 左侧整体效果像专业医生或医美机构做的术前分析图。
+
+【左侧必须出现的中文标注指令】
+- 细化皮肤纹理
+- 减少面部油光
+- 均匀肤色
+- 改善面部泛红
+- 调整眉形线条
+- 优化眼部轮廓
+- 淡化黑眼圈
+- 改善眼袋浮肿
+- 抬高鼻梁
+- 缩小鼻头
+- 收窄鼻翼
+- 提升中面部饱满度
+- 淡化法令纹
+- 清晰下颌线
+- 收窄下面部轮廓
+- 优化下巴比例
+- 改善面部对称感
+- 轻微提亮牙齿
+- 整理碎发
+- 增加头发自然蓬松感
+- 平衡整体光线
+- 柔化背景
+
+【右侧面板：术后效果】
+- 根据左侧全部红色标注与中文指令，生成术后明显改善的人像。
+- 术后效果必须明显优于术前，做到一眼就能看出“医美整形后”的变化。
+- 术后变化必须比普通修图明显得多，但依然真实自然。
+- 右侧只展示术后最终效果，不添加红色标注。
+- 右侧必须有“术后效果”标题。
+
+【术后必须强化的变化】
+1. 鼻部变化必须明显
+- 鼻梁明显抬高，鼻背线条更直更挺
+- 鼻头明显缩小，更精致秀气
+- 鼻翼明显收窄，更协调
+- 鼻部整体立体度显著增强
+- 要让人一眼看出鼻整形后的精致感
+
+2. 面部轮廓变化必须明显
+- 下颌线更清晰利落
+- 下面部明显更收窄
+- 脸型更流畅、更小巧、更精致
+- 下巴比例更协调，轻微前移或更立体
+- 面部轮廓从偏钝变为更清晰立体
+- 视觉上有明显“小脸化、精致化、轮廓优化”的效果
+
+3. 眼周变化必须明显
+- 黑眼圈明显淡化
+- 眼袋和浮肿明显减少
+- 眼裂形态更流畅，眼睛更有神采
+- 双眼看起来更精神、更年轻
+- 但不要夸张成欧式大双眼皮，保持自然亚洲审美
+
+4. 中面部年轻化变化必须明显
+- 中面部饱满度提升
+- 苹果肌支撑感更好
+- 法令纹明显变浅
+- 面部整体显得更年轻、更饱满、更有精神
+
+5. 皮肤变化必须明显
+- 皮肤更细腻
+- 皮肤更透亮
+- 肤色更均匀
+- 暗沉明显改善
+- 泛红明显减少
+- 油光明显减少
+- 皮肤质感要好，但不能过度磨皮，仍要保留自然真实的皮肤纹理
+
+6. 细节精致化变化
+- 眉形更整齐、更有设计感
+- 牙齿轻微提亮但自然
+- 发丝更整洁，碎发减少
+- 头发更蓬松自然
+- 补光更均衡，面部受光更高级
+- 背景更柔和，更有高级医美广告质感
+
+【差异强化要求】
+- 术前与术后差异必须“明显拉大”。
+- 不要只是轻微修饰，不要只是简单磨皮。
+- 要突出“鼻综合提升 + 轮廓优化 + 眼周年轻化 + 肤质提升”的综合医美变化。
+- 前后差异应达到真实医美案例图的级别。
+- 重点让观者一眼注意到：
+  - 鼻子更高更精致
+  - 脸更小更立体
+  - 下颌线更清晰
+  - 眼周更年轻
+  - 皮肤更高级更干净
+- 术前更普通，术后更精致、更上镜、更年轻，但仍然是同一个人。
+- 保留人物原有身份特征，不要换脸，不要变成另一个人。
+- 术后提升幅度可以比常规修图更大，但必须真实可信。
+
+【文字与标注要求】
+- 左侧所有标注文字必须是中文。
+- 中文标注要简短清晰、专业易读。
+- 标注排布整齐，避免遮挡关键五官。
+- 不要出现乱码，不要出现错误文字。
+- 左侧有红色分析标注，右侧无标注。
+
+【风格要求】
+- 真实摄影风
+- 高清人像
+- 专业医美案例展示风
+- 高级、干净、简洁
+- 像正规整形机构宣传案例图
+- 不是插画，不是漫画，不是概念图
+
+【负面要求】
+- 不要漫画风
+- 不要插画风
+- 不要夸张畸形整容
+- 不要整成网红假脸
+- 不要塑料皮肤
+- 不要过度磨皮
+- 不要AI感过强
+- 不要让术后变成完全不同的人
+- 不要低清晰度
+- 不要普通拼图感
+- 不要额外说明文字
+- 不要复杂杂乱背景
+- 不要出现英文字标注
+- 不要文字乱码
+
+【最终输出要求】
+只输出一张左右双栏医美整容前后对比蓝图成图：
+- 左侧：“术前分析”——未经修饰的术前原始人像 + 红色医美分析标注 + 中文修整指令
+- 右侧：“术后效果”——明显改善后的自然真实术后人像
+最终效果必须真实、高清、专业、高级，并且前后差异显著，一眼可见整容医美前后变化。
 ```
 
 [← 返回 README](../README_zh-CN.md)

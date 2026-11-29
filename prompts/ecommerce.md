@@ -3,7 +3,7 @@
 <a href="https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-874_cases-111111)](../README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-908_cases-111111)](../README.md#menu)
 [![Try GPT Image 2 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2-on_APIKO-4F46E5)](https://apiko.app/models/gpt-image-2?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2-prompts&utm_content=model_try)
 [![GPT Image 2 API docs](https://img.shields.io/badge/GPT_Image_2-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2/gpt-image-2-image-generation?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2-prompts&utm_content=docs)
 
@@ -11,12 +11,13 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](ecommerce_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](ecommerce_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](ecommerce_ko.md)
+[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](ecommerce_ja.md)
 
 </div>
 
 # 🛍️ E-commerce · Awesome GPT Image 2 Prompts
 
-[← Back to the README](../README.md) · 33 cases on this page. The prompts are not translated.
+[← Back to the README](../README.md) · 39 cases on this page. The prompts are not translated.
 
 > Product main images, studio shots and detail infographics for listings, with ad storyboards for the same product.
 
@@ -53,9 +54,15 @@
 - [Spicy Chili Chutney Product Shot](#ecommerce-32)
 - [Levitating Food Photography Set](#ecommerce-33)
 - [VOLT Rush Citrus Burst](#ecommerce-34)
+- [Minimal Studio 4-Grid Smartphone Fashion Collage](#ecommerce-35)
+- [Black-Gloved Orange Juice Studio Commercial Poster](#ecommerce-36)
+- [Dark Studio Streetwear Jersey Promo Poster](#ecommerce-37)
+- [Beauty Spray Bottle With Callout Benefit Tags](#ecommerce-38)
+- [Split-Panel Cafe Apparel and Packaging Lookbook](#ecommerce-39)
+- [Minimalist Seaside Rock Sunscreen Product Photo](#ecommerce-40)
 
 <a id="ecommerce-01"></a>
-### 82. Luxury Amber Perfume Ad
+### 88. Luxury Amber Perfume Ad
 
 by [@Polanco_IA](https://x.com/Polanco_IA) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-01#ecommerce-01)** · [Original post](https://x.com/Polanco_IA/status/2047689647967609037)
 
@@ -68,7 +75,7 @@ A luxurious cinematic product photograph of a classic rectangular perfume bottle
 ```
 
 <a id="ecommerce-02"></a>
-### 83. Skincare Product Studio Shot
+### 89. Skincare Product Studio Shot
 
 by [@Strength04_X](https://x.com/Strength04_X) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-02#ecommerce-02)** · [Original post](https://x.com/Strength04_X/status/2047636636847231222)
 
@@ -81,7 +88,7 @@ A soft {argument name="bottle color" default="cream-colored"} bottle with a {arg
 ```
 
 <a id="ecommerce-03"></a>
-### 84. Tropical Citrus Soda Ad Poster
+### 90. Tropical Citrus Soda Ad Poster
 
 by [@edimakorfr](https://x.com/edimakorfr) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-03#ecommerce-03)** · [Original post](https://x.com/edimakorfr/status/2047635133466124726)
 
@@ -94,7 +101,7 @@ Create a vibrant tropical commercial poster for a citrus soda bottle, in a brigh
 ```
 
 <a id="ecommerce-04"></a>
-### 85. Industrial Design Presentation Sheet
+### 91. Industrial Design Presentation Sheet
 
 by [@ShamsAmin56](https://x.com/ShamsAmin56) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-04#ecommerce-04)** · [Original post](https://x.com/ShamsAmin56/status/2047627860752621647)
 
@@ -121,7 +128,7 @@ Style & Finish: Matte textures, clean silhouettes, and sharp edges. Leave design
 ```
 
 <a id="ecommerce-05"></a>
-### 86. Luxury Fur-Lined Loafer Lifestyle Photo
+### 92. Luxury Fur-Lined Loafer Lifestyle Photo
 
 by [@dynamicwangs](https://x.com/dynamicwangs) · 4:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-05#ecommerce-05)** · [Original post](https://x.com/dynamicwangs/status/2047580984342925545)
 
@@ -134,7 +141,7 @@ A warm, editorial-style lifestyle product photo shot indoors from a low close-up
 ```
 
 <a id="ecommerce-06"></a>
-### 87. Luxury Perfume Ad on Marble Vanity
+### 93. Luxury Perfume Ad on Marble Vanity
 
 by [@MiguelMaestroIA](https://x.com/MiguelMaestroIA) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-06#ecommerce-06)** · [Original post](https://x.com/MiguelMaestroIA/status/2047555836252151831)
 
@@ -147,7 +154,7 @@ A luxury e-commerce advertising photo of a premium perfume bottle on a polished 
 ```
 
 <a id="ecommerce-07"></a>
-### 88. Miniature Diorama Skincare Advertisement
+### 94. Miniature Diorama Skincare Advertisement
 
 by [@Strength04_X](https://x.com/Strength04_X) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-07#ecommerce-07)** · [Original post](https://x.com/Strength04_X/status/2048074514278563949)
 
@@ -160,7 +167,7 @@ A hyper-realistic miniature diorama product advertisement featuring an oversized
 ```
 
 <a id="ecommerce-08"></a>
-### 89. Traditional Chinese Art and Porcelain Vases
+### 95. Traditional Chinese Art and Porcelain Vases
 
 by [@songguoxiansen](https://x.com/songguoxiansen) · 3:2 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-08#ecommerce-08)** · [Original post](https://x.com/songguoxiansen/status/2048046906585280977)
 
@@ -175,7 +182,7 @@ A famille rose porcelain vase featuring Lady Yang Guifei enjoying flowers, with 
 ```
 
 <a id="ecommerce-09"></a>
-### 90. Premium Gaming Motherboard Studio Shot
+### 96. Premium Gaming Motherboard Studio Shot
 
 by [@rojassartorio](https://x.com/rojassartorio) · 4:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-09#ecommerce-09)** · [Original post](https://x.com/rojassartorio/status/2048019666816163867)
 
@@ -188,7 +195,7 @@ A high-end enthusiast ATX gaming motherboard product photo on a dark studio back
 ```
 
 <a id="ecommerce-10"></a>
-### 91. Premium Grain Powder Ad Board
+### 97. Premium Grain Powder Ad Board
 
 by [@WooGabriel76263](https://x.com/WooGabriel76263) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-10#ecommerce-10)** · [Original post](https://x.com/WooGabriel76263/status/2047988112094101770)
 
@@ -201,7 +208,7 @@ by [@WooGabriel76263](https://x.com/WooGabriel76263) · 2:3 · **[▶ Run on API
 ```
 
 <a id="ecommerce-11"></a>
-### 92. Earbuds E-commerce Infographic
+### 98. Earbuds E-commerce Infographic
 
 by [@SPEEDAI07](https://x.com/SPEEDAI07) · 3:2 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-11#ecommerce-11)** · [Original post](https://x.com/SPEEDAI07/status/2047981795552153860)
 
@@ -235,7 +242,7 @@ Style: Ultra-realistic, commercial product photography, 8k resolution, sharp foc
 ```
 
 <a id="ecommerce-12"></a>
-### 93. Sustainable T-Shirt Plantable Tag Ad
+### 99. Sustainable T-Shirt Plantable Tag Ad
 
 by [@Diplomeme](https://x.com/Diplomeme) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-12#ecommerce-12)** · [Original post](https://x.com/Diplomeme/status/2047957339974828092)
 
@@ -248,7 +255,7 @@ A premium eco-conscious fashion advertisement, shot as a refined editorial produ
 ```
 
 <a id="ecommerce-13"></a>
-### 94. Elegant Cosmetic Poster Prompt
+### 100. Elegant Cosmetic Poster Prompt
 
 by [@Adam38363368936](https://x.com/Adam38363368936) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-13#ecommerce-13)** · [Original post](https://x.com/Adam38363368936/status/2047917266361360682)
 
@@ -261,7 +268,7 @@ An image in a {argument name="reference style" default="similar style"}, a produ
 ```
 
 <a id="ecommerce-14"></a>
-### 95. Minimalist Product Ad: PURE CRUNCH
+### 101. Minimalist Product Ad: PURE CRUNCH
 
 by [@Strength04_X](https://x.com/Strength04_X) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-14#ecommerce-14)** · [Original post](https://x.com/Strength04_X/status/2047917220165231011)
 
@@ -284,7 +291,7 @@ Style: ultra clean, editorial minimal, high-end branding, 8K.
 ```
 
 <a id="ecommerce-15"></a>
-### 96. Pastel Blue Crocs Fashion Ad
+### 102. Pastel Blue Crocs Fashion Ad
 
 by [@SPEEDAI07](https://x.com/SPEEDAI07) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-15#ecommerce-15)** · [Original post](https://x.com/SPEEDAI07/status/2047907058079650035)
 
@@ -297,7 +304,7 @@ A high-end studio advertising poster for {argument name="brand name" default="cr
 ```
 
 <a id="ecommerce-16"></a>
-### 97. 9-Panel Product TVC Storyboard
+### 103. 9-Panel Product TVC Storyboard
 
 by [@Magncsans](https://x.com/Magncsans) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-16#ecommerce-16)** · [Original post](https://x.com/Magncsans/status/2047876253898903594)
 
@@ -312,7 +319,7 @@ Using the provided reference image, transform the single casual product photo in
 ```
 
 <a id="ecommerce-18"></a>
-### 98. Premium product studio shot template
+### 104. Premium product studio shot template
 
 by [@PrometheanAIX](https://x.com/PrometheanAIX) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-18#ecommerce-18)** · [Original post](https://x.com/PrometheanAIX/status/2049141839882522707)
 
@@ -325,7 +332,7 @@ Create a premium product studio image of a [PRODUCT] for [BRAND], designed in li
 ```
 
 <a id="ecommerce-19"></a>
-### 99. Premium food photography template
+### 105. Premium food photography template
 
 by [@PrometheanAIX](https://x.com/PrometheanAIX) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-19#ecommerce-19)** · [Original post](https://x.com/PrometheanAIX/status/2049122713722106161)
 
@@ -338,7 +345,7 @@ Create a square [ASPECT RATIO] premium food photography image of a steaming [FOO
 ```
 
 <a id="ecommerce-20"></a>
-### 100. Burger hero image plus 9-cell ad storyboard
+### 106. Burger hero image plus 9-cell ad storyboard
 
 by [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-20#ecommerce-20)** · [Original post](https://x.com/Gdgtify/status/2049449869530775877)
 
@@ -353,7 +360,7 @@ Prompt 2: Create a 9-cell hybrid keyframe-to-transition storyboard sheet for a 1
 ```
 
 <a id="ecommerce-21"></a>
-### 101. Döner Commercial Food Photography Set
+### 107. Döner Commercial Food Photography Set
 
 by [@iamaiistudio](https://x.com/iamaiistudio) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-21#ecommerce-21)** · [Original post](https://x.com/iamaiistudio/status/2063094917774086510)
 
@@ -382,7 +389,7 @@ Global: controlled studio lighting emphasizing meat texture and char marks, shal
 ```
 
 <a id="ecommerce-22"></a>
-### 102. 3D Pixel Food Transformation
+### 108. 3D Pixel Food Transformation
 
 by [@iamaiistudio](https://x.com/iamaiistudio) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-22#ecommerce-22)** · [Original post](https://x.com/iamaiistudio/status/2063171137685569561)
 
@@ -397,7 +404,7 @@ Full prompt:
 ```
 
 <a id="ecommerce-23"></a>
-### 103. Ancient Palace Perfume Ad
+### 109. Ancient Palace Perfume Ad
 
 by [@iamaiistudio](https://x.com/iamaiistudio) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-23#ecommerce-23)** · [Original post](https://x.com/iamaiistudio/status/2063187221730185227)
 
@@ -414,7 +421,7 @@ Ancient Chinese palace perfume advertisement inspired by the legendary dancer Zh
 ```
 
 <a id="ecommerce-24"></a>
-### 104. Plush Soda Can Product Shot
+### 110. Plush Soda Can Product Shot
 
 by [@iamaiistudio](https://x.com/iamaiistudio) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-24#ecommerce-24)** · [Original post](https://x.com/iamaiistudio/status/2063261665207239055)
 
@@ -437,7 +444,7 @@ Razor-sharp focus, vivid color saturation, clean shadows, sleek commercial produ
 ```
 
 <a id="ecommerce-25"></a>
-### 105. VOLT Goal Celebration Ad
+### 111. VOLT Goal Celebration Ad
 
 by [@RuzainaMeer](https://x.com/RuzainaMeer) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-25#ecommerce-25)** · [Original post](https://x.com/RuzainaMeer/status/2063513621754491039)
 
@@ -456,7 +463,7 @@ A beautiful young woman in a green and white football jersey is sitting in a pac
 ```
 
 <a id="ecommerce-26"></a>
-### 106. Lightning Storm Supercar Ad
+### 112. Lightning Storm Supercar Ad
 
 by [@iamrealsnow](https://x.com/iamrealsnow) · 3:2 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-26#ecommerce-26)** · [Original post](https://x.com/iamrealsnow/status/2063649073819959502)
 
@@ -472,7 +479,7 @@ Prompt: Supercar emerging from a storm cloud, body formed entirely from blue lig
 ```
 
 <a id="ecommerce-27"></a>
-### 107. Luxury Jewelry Contrast Campaign
+### 113. Luxury Jewelry Contrast Campaign
 
 by [@aziz4ai](https://x.com/aziz4ai) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-27#ecommerce-27)** · [Original post](https://x.com/aziz4ai/status/2063737218003333288)
 
@@ -503,7 +510,7 @@ Avoid repeated concepts, repeated props, repeated backgrounds, flat lighting, we
 ```
 
 <a id="ecommerce-28"></a>
-### 108. Miniature Brand Universe Shoe
+### 114. Miniature Brand Universe Shoe
 
 by [@AIwithAliya](https://x.com/AIwithAliya) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-28#ecommerce-28)** · [Original post](https://x.com/AIwithAliya/status/2064034557352202253)
 
@@ -516,7 +523,7 @@ A high-performance running shoe transformed into a miniature brand universe. The
 ```
 
 <a id="ecommerce-29"></a>
-### 109. Romantic Smartphone Couple Scene Product Shot
+### 115. Romantic Smartphone Couple Scene Product Shot
 
 by [@hmontilla_](https://x.com/hmontilla_) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-29#ecommerce-29)** · [Original post](https://x.com/hmontilla_/status/2065072437398589669)
 
@@ -551,7 +558,7 @@ Distorted hands, extra fingers, broken anatomy, duplicated limbs, unrealistic re
 ```
 
 <a id="ecommerce-30"></a>
-### 110. Floral Serum Product Shot
+### 116. Floral Serum Product Shot
 
 by [@iamaiistudio](https://x.com/iamaiistudio) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-30#ecommerce-30)** · [Original post](https://x.com/iamaiistudio/status/2067413876564795743)
 
@@ -568,7 +575,7 @@ full prompt:
 ```
 
 <a id="ecommerce-31"></a>
-### 111. Ingredient Callout Ice Cream Ad
+### 117. Ingredient Callout Ice Cream Ad
 
 by [@iamaiistudio](https://x.com/iamaiistudio) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-31#ecommerce-31)** · [Original post](https://x.com/iamaiistudio/status/2067465624683700642)
 
@@ -689,7 +696,7 @@ by [@iamaiistudio](https://x.com/iamaiistudio) · 2:3 · **[▶ Run on APIKO](ht
 ```
 
 <a id="ecommerce-32"></a>
-### 112. Spicy Chili Chutney Product Shot
+### 118. Spicy Chili Chutney Product Shot
 
 by [@iamaiistudio](https://x.com/iamaiistudio) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-32#ecommerce-32)** · [Original post](https://x.com/iamaiistudio/status/2068032837610356989)
 
@@ -704,7 +711,7 @@ Overhead shot of a glass jar of spicy tomato chili chutney on a dark stone surfa
 ```
 
 <a id="ecommerce-33"></a>
-### 113. Levitating Food Photography Set
+### 119. Levitating Food Photography Set
 
 by [@iamaiistudio](https://x.com/iamaiistudio) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-33#ecommerce-33)** · [Original post](https://x.com/iamaiistudio/status/2067851560168931394)
 
@@ -719,7 +726,7 @@ A professional studio food photography series showcasing deconstructed dishes ca
 ```
 
 <a id="ecommerce-34"></a>
-### 114. VOLT Rush Citrus Burst
+### 120. VOLT Rush Citrus Burst
 
 by [@iamaiistudio](https://x.com/iamaiistudio) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-34#ecommerce-34)** · [Original post](https://x.com/iamaiistudio/status/2071742565339320451)
 
@@ -731,6 +738,200 @@ by [@iamaiistudio](https://x.com/iamaiistudio) · 2:3 · **[▶ Run on APIKO](ht
 
 ```text
 Ultra-cinematic product photography of a neon-green energy drink can labeled "VOLT RUSH", tilted at a sharp diagonal, bursting through glowing citrus slices and electric sparks. Frozen lime juice splashes and ice shards suspended mid-air, micro droplets clearly visible. High-contrast studio lighting with green neon rim lights, deep dark background, glossy aluminum surface, shallow depth of field, photorealistic, 8K, premium advertising style.
+```
+
+<a id="ecommerce-35"></a>
+### 121. Minimal Studio 4-Grid Smartphone Fashion Collage
+
+by [@craftian_keskin](https://x.com/craftian_keskin) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-35#ecommerce-35)** · [Original post](https://x.com/craftian_keskin/status/2048848908999135645)
+
+<a href="https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-35#ecommerce-35"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/ecommerce-35.webp" width="480" alt="Minimal Studio 4-Grid Smartphone Fashion Collage – GPT Image 2"></a>
+
+**Prompt:**
+
+```text
+{ 
+  "scene_type": "smartphone fashion portrait series",
+  "composition": {
+    "layout": "4-photo grid collage",
+    "camera": "smartphone photography",
+    "framing": [
+      "full body standing",
+      "crouching pose",
+      "casual seated pose",
+      "upper body portrait"
+    ],
+    "angle": "eye-level, natural perspective",
+    "aspect_ratio": "1:1 collage"
+  },
+  "subject": {
+    "gender": "{argument name="gender" default="female"}",
+    "age": "{argument name="age" default="early 20s"}",
+    "aesthetic": "extremely beautiful, sensual, candid",
+    "appearance": {
+      "skin_tone": "smooth light complexion",
+      "face": "soft feminine features, natural symmetry, bright smile",
+      "expression": "playful, warm, confident, subtly sensual",
+      "eyes": "expressive, gentle gaze",
+      "hair": {
+        "color": "{argument name="hair color" default="deep black"}",
+        "style": "long, loose waves",
+        "texture": "soft, natural shine"
+      },
+      "makeup": "natural glam, dewy skin, soft blush, subtle lip tint"
+    },
+    "outfit": {
+      "top": "white fitted sleeveless crop top",
+      "bottom": "loose straight-leg blue jeans",
+      "shoes": "casual white sneakers",
+      "style": "minimal, effortless, modern casual"
+    },
+    "pose_style": "relaxed, candid, playful fashion poses",
+    "body_language": "confident yet soft, natural movements, gentle sensual elegance"
+  },
+  "environment": {
+    "location": "minimal studio backdrop",
+    "background": "clean light gray seamless wall",
+    "floor": "neutral studio floor",
+    "lighting": {
+      "type": "soft diffused studio lighting",
+      "tone": "neutral",
+      "shadows": "soft and natural",
+      "highlights": "subtle skin glow"
+    }
+  },
+  "style": {
+    "photography_type": "smartphone editorial fashion",
+    "visual_tone": "minimalist, airy, modern",
+    "mood": "candid, sensual elegance, fresh and confident",
+    "color_palette": "white, denim blue, soft gray",
+    "contrast": "low to medium",
+    "grain": "very light natural grain"
+  },
+  "rendering": {
+    "realism": "ultra-realistic",
+    "detail_level": "high skin and fabric texture detail",
+    "sharpness": "high",
+    "depth_of_field": "natural",
+    "post_processing": "minimal, clean, slightly soft finish"
+  },
+  "atmosphere": "modern, youthful, effortless beauty, subtle sensual charm"
+}
+```
+
+<a id="ecommerce-36"></a>
+### 122. Black-Gloved Orange Juice Studio Commercial Poster
+
+by [@ZaraIrahh](https://x.com/ZaraIrahh) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-36#ecommerce-36)** · [Original post](https://x.com/ZaraIrahh/status/2047543188626264483)
+
+<a href="https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-36#ecommerce-36"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/ecommerce-36.webp" width="320" alt="Black-Gloved Orange Juice Studio Commercial Poster – GPT Image 2"></a>
+
+**Prompt:**
+
+```text
+Create a bold, high-end commercial poster for a premium orange juice brand, shot in a hyper-realistic studio environment with a strong emphasis on freshness, precision, and striking visual appeal.
+Hero Composition:
+A sleek transparent bottle filled with rich, vibrant orange juice stands at the center. The label is minimal, modern, and premium, featuring a clean orange graphic with refined typography. The bottle is topped with a matte black cap, enhanced by subtle highlights and realistic reflections.
+Action & Story:
+Two hands wearing matte black gloves interact with the product:
+One hand firmly grips the bottle from the top
+The other slices through a thick, juicy orange using a sharp stainless steel knife
+The cut is captured mid-action, showcasing the juicy pulp and fresh citrus texture. A few orange slices are placed at the base, slightly scattered to create a natural yet styled composition.
+Lighting & Mood:
+Background: deep, rich green gradient with cinematic falloff
+Surface: dark matte table with soft, controlled reflections
+Lighting: dramatic studio setup
+Strong key light from one side for depth
+Soft fill light for balance
+Crisp highlights on the bottle and knife
+Deep, clean shadows for contrast
+Typography Layout:
+
+Top corner:
+Clean, modern brand name (e.g., “VITRA”, “FRESCO”, or “NATURO”) in white
+Bottom section:
+Small line: “Not your average juice”
+
+Large bold headline: “PURE ORANGE. NO COMPROMISE.”
+Typography should feel modern, bold, and premium with a strong visual hierarchy. Use a rich orange tone for the headline to complement the juice.
+
+Visual Style:
+
+High-end food advertising aesthetic
+
+Cinematic, bold, and contrast-driven
+
+Ultra-sharp details and textures
+
+Premium editorial look (like a global campaign)
+
+Clean yet powerful composition
+
+Output Requirements:
+
+4K resolution
+
+Photorealistic, advertisement-grade quality
+
+Sharp focus, rich contrast, high dynamic range
+```
+
+<a id="ecommerce-37"></a>
+### 123. Dark Studio Streetwear Jersey Promo Poster
+
+by [@rovvmut_](https://x.com/rovvmut_) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-37#ecommerce-37)** · [Original post](https://x.com/rovvmut_/status/2048341136427950561)
+
+<a href="https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-37#ecommerce-37"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/ecommerce-37.webp" width="320" alt="Dark Studio Streetwear Jersey Promo Poster – GPT Image 2"></a>
+
+**Prompt:**
+
+```text
+Create a premium high-fashion streetwear promotional poster featuring a confident young male model seated casually on a modern black bean bag chair in a dark luxury studio setting. He wears a stylish long-sleeve urban jersey shirt with bold red and black color blocking, subtle camouflage or abstract textured patterns, paired with black relaxed-fit trousers and matching red-and-black high-top sneakers. The model poses with one elbow resting on his knee and his hand touching his temple, giving a calm, confident expression directly toward the camera. Use dramatic cinematic lighting with soft shadows, glossy highlights, and a moody black gradient background. Behind the model, place oversized semi-transparent bold typography of the model's name or brand name spanning across the backdrop. Add modern minimal UI-inspired design elements and clean branding icons around the composition. Include stylish promotional text such as "Urban Street Jersey," "Premium Fabric," "Grab Yours," and an "Order Now" CTA button with available sizes. At the bottom, add elegant handwritten script typography for the product category like "Men’s Jersey." The overall aesthetic should feel like a luxury fashion campaign ad, sleek, editorial, and Instagram-brand-ready with high contrast, premium detailing, and a polished commercial look.
+```
+
+<a id="ecommerce-38"></a>
+### 124. Beauty Spray Bottle With Callout Benefit Tags
+
+by [@j_smeaton99](https://x.com/j_smeaton99) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-38#ecommerce-38)** · [Original post](https://x.com/j_smeaton99/status/2048961423531991526)
+
+<a href="https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-38#ecommerce-38"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/ecommerce-38.webp" width="320" alt="Beauty Spray Bottle With Callout Benefit Tags – GPT Image 2"></a>
+
+**Prompt:**
+
+```text
+A polished, high-end product photography scene showcases a confident young woman with {argument name="hair color" default="smooth dark hair"}, dressed in a soft pink textured top, standing against a minimalist grey studio backdrop. In the foreground, a sleek {argument name="product name" default="Ellie Beauty spray bottle"} takes center focus, sharply detailed with a reflective metallic label that shifts between green and gold tones. The composition is brought to life with dynamic lime-green motion streaks and floating rounded tags that call out key benefits such as “high-shine finish” and “heat defense up to 450°F” in bold, modern sans-serif typography. Soft, diffused studio lighting enhances the model’s natural features while producing crisp reflections along the bottle’s surface. In the upper corner, a striking lime-green headline poses the question, “{argument name="headline" default="What does it do?"}”, tying the layout together with a fresh, contemporary advertising feel and a shallow depth of field that keeps both the product and the model’s expression clear and compelling.
+```
+
+<a id="ecommerce-39"></a>
+### 125. Split-Panel Cafe Apparel and Packaging Lookbook
+
+by [@im_shahid7](https://x.com/im_shahid7) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-39#ecommerce-39)** · [Original post](https://x.com/im_shahid7/status/2048976229626499285)
+
+<a href="https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-39#ecommerce-39"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/ecommerce-39.webp" width="320" alt="Split-Panel Cafe Apparel and Packaging Lookbook – GPT Image 2"></a>
+
+**Prompt:**
+
+```text
+Left panel: Show a young man from the back standing inside a {argument name="setting" default="clean, minimal café or takeaway shop interior"}. He is wearing an {argument name="outfit" default="oﬀ-white oversized t-shirt"} with a " {argument name="logo" default="SHAMUS"} "logo printed large across the back,
+and a matching light beige cap with the SHAMUS logo on it. The environment should have light wooden
+counters and shelves, warm natural lighting, and minimal branded packaging displayed on the shelves
+in the background. The mood should feel clean, airy, and contemporary. Right panel: Show a cropped
+lifestyle shot of a person standing near a wooden doorway or wall, wearing a white long-sleeve shirt
+and loose black pants, holding a white paper takeaway bag with a die-cut handle. The " SHAMUS" logo
+Only the lower torso and hand should be visible for a stylish editorial composition
+```
+
+<a id="ecommerce-40"></a>
+### 126. Minimalist Seaside Rock Sunscreen Product Photo
+
+by [@Strength04_X](https://x.com/Strength04_X) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-40#ecommerce-40)** · [Original post](https://x.com/Strength04_X/status/2048792190948938130)
+
+<a href="https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-40#ecommerce-40"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/ecommerce-40.webp" width="320" alt="Minimalist Seaside Rock Sunscreen Product Photo – GPT Image 2"></a>
+
+**Prompt:**
+
+```text
+A sleek white sunscreen lotion tube stands upright on a sunlit rock by the sea. Light reflects off the gentle blue waves behind it, while fine droplets sparkle on the surface of the tube. The background sky fades into soft cyan, creating a clean and luxurious summer aesthetic. Simple composition, minimalist tone, bright daylight photography, ultra-sharp details, high-definition realism, stock photo quality.
 ```
 
 [← Back to the README](../README.md)

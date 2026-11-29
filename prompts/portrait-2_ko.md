@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-874_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-908_cases-111111)](../README_ko.md#menu)
 [![Try GPT Image 2 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2-on_APIKO-4F46E5)](https://apiko.app/ko/models/gpt-image-2?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2-prompts&utm_content=model_try)
 [![GPT Image 2 API docs](https://img.shields.io/badge/GPT_Image_2-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2/gpt-image-2-image-generation?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2-prompts&utm_content=docs)
 
@@ -11,17 +11,21 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](portrait-2_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](portrait-2_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-Current-111111)](portrait-2_ko.md)
+[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](portrait-2_ja.md)
 
 </div>
 
 # 📷 인물 (2/2) · Awesome GPT Image 2 프롬프트
 
-[← README로 돌아가기](../README_ko.md) · 이 페이지에 243개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
+[← README로 돌아가기](../README_ko.md) · 이 페이지에 250개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
 
 페이지: [1](portrait_ko.md) · **2**
 
 > 에디토리얼 컷, 셀카, 필름 감성, 아이돌 그리드, 애니 프로필. 대부분 카메라나 조명 스타일을 지정합니다.
 
+- [창가 빛 시네마틱 인물 사진](#portrait-213)
+- [미래형 무협 여주인공 인물](#portrait-214)
+- [유리 아래 벌레 시점 군중 샷](#portrait-215)
 - [흑백 아이덴티티 콜라주 그리드](#portrait-216)
 - [플러시 마스코트 동반 인물](#portrait-217)
 - [에디토리얼 Y2K 아이덴티티 그리드](#portrait-218)
@@ -77,9 +81,69 @@
 - [해안의 백일몽 필름 포트레이트](#portrait-269)
 - [무디한 GQ 해변 커버](#portrait-270)
 - [크롬 바이저 측면 프로필](#portrait-271)
+- [일본 필름 감성 버스 창가 인물 사진](#portrait-272)
+- [차가운 톤의 실내 거울 다중 반사 화보](#portrait-273)
+- [여름 오후 창가 아이스크림 일본 필름 인물 사진](#portrait-274)
+- [노을 진 경기장에서 초대형 축구공을 차는 소년](#portrait-275)
+- [폭풍우 속 까마귀 떼에 둘러싸인 다크 인물 사진](#portrait-276)
+- [핑크 스튜디오 속 성냥과 케이크를 든 적발 여성](#portrait-277)
+- [연분홍 송나라 한푸 고풍 정원 전신 화보](#portrait-278)
+
+<a id="portrait-213"></a>
+### 312. 창가 빛 시네마틱 인물 사진
+
+작성자 [@Ozayrr_irl](https://x.com/Ozayrr_irl) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-213#portrait-213)** · [원본 게시물](https://x.com/Ozayrr_irl/status/2061439592549466615)
+
+<a href="https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-213#portrait-213"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/portrait-213.webp" width="320" alt="창가 빛 시네마틱 인물 사진 – GPT Image 2"></a>
+
+> 📎 이 예시는 참조 이미지를 직접 올려야 합니다.
+
+**프롬프트:**
+
+```text
+Use the exact same face from the reference image and generate a Ultra realistic cinematic portrait of that man with defined facial features, dark tousled hair, intense eyes. Shot from mid-chest up. Scene: sitting beside a large old wooden-framed window in a minimal dark room, early morning golden sunlight streaming through the glass in dramatic god rays  visible light beams cutting through floating dust particles in the air. The window light strikes directly across one side of his face, creating razor-sharp light and shadow divide. Half his face brilliantly golden, half consumed in deep natural shadow. The window frame casts a cross-shadow pattern across his chest and shoulder. Dust particles visibly floating and glowing in the light beams. Wearing a simple white linen shirt slightly unbuttoned. Background: dark moody room interior barely visible. Expression: contemplative, lost in thought, gazing toward the window light. Raw, natural, cinematic perfection. Vertical 9:13 format. Ultra photorealistic, 8K, no text overlays, cinematic color grading.
+```
+
+<a id="portrait-214"></a>
+### 313. 미래형 무협 여주인공 인물
+
+작성자 [@vireonixx](https://x.com/vireonixx) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-214#portrait-214)** · [원본 게시물](https://x.com/vireonixx/status/2062352968364818576)
+
+<a href="https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-214#portrait-214"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/portrait-214.webp" width="320" alt="미래형 무협 여주인공 인물 – GPT Image 2"></a>
+
+**프롬프트:**
+
+```text
+Ultra-photorealistic cinematic portrait of a legendary futuristic martial arts heroine standing in the center of a luxury fashion-editorial composition. She wears an elegant crimson and black combat outfit inspired by contemporary haute couture and advanced athletic armor, featuring intricate embroidered patterns, premium silk textures, carbon-fiber accents, metallic details, and subtle illuminated elements integrated into the design.
+
+The character is captured in a dynamic low stance, one hand extended forward and the other resting near her waist, projecting calm confidence and immense strength. Her facial features are exceptionally realistic with natural beauty, perfectly balanced proportions, visible skin pores, subtle freckles, fine facial hairs, realistic skin translucency, delicate imperfections, soft blush tones, detailed lips with natural moisture, and ultra-sharp eye detail. Deep hazel eyes display complex iris structures, realistic reflections, and cinematic catchlights.
+
+Her long dark hair flows naturally through the frame, with thousands of individually rendered strands, realistic flyaway hairs, subtle movement, and premium salon-quality shine. Decorative fabric ornaments and metallic accessories add visual interest while maintaining realism.
+
+The composition incorporates an artistic mixed-media gallery backdrop featuring fragmented photographic panels, oversized close-up facial details, layered fashion-magazine elements, torn-edge textures, floating geometric shapes, translucent acrylic sheets, and contemporary luxury-brand advertising aesthetics. The background remains predominantly bright and minimalist with sophisticated negative space.
+
+Wardrobe materials showcase extraordinary realism including premium satin, brushed metal, woven fabric, polished leather, textured embroidery, reflective surfaces, and physically accurate material responses. Every fold, stitch, seam, wrinkle, and fabric tension point is visible with microscopic precision.
+
+Captured using a medium-format professional camera system, 110mm portrait lens, ultra-high dynamic range imaging, shallow depth of field, razor-sharp focus on the eyes, cinematic studio lighting with a large diffused key light, subtle rim illumination, controlled fill lighting, realistic shadow transitions, luxury fashion photography quality, and premium commercial advertising aesthetics.
+
+Hyper-detailed skin rendering, subsurface scattering, realistic global illumination, advanced ray tracing, physically based rendering, volumetric atmosphere, ultra-clean composition, museum-quality portrait photography, luxury campaign aesthetics, editorial masterpiece, award-winning fashion photography, extraordinary realism, 32k detail, ultra-high fidelity textures, cinematic depth, breathtaking realism, next-generation rendering quality, photorealistic perfection.
+```
+
+<a id="portrait-215"></a>
+### 314. 유리 아래 벌레 시점 군중 샷
+
+작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-215#portrait-215)** · [원본 게시물](https://x.com/iamaiistudio/status/2062205313877762389)
+
+<a href="https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-215#portrait-215"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/portrait-215.webp" width="480" alt="유리 아래 벌레 시점 군중 샷 – GPT Image 2"></a>
+
+**프롬프트:**
+
+```text
+Camera placed directly beneath a completely transparent glass floor, pointing straight up. Pedestrians walk across the surface above. Pure blue sky fills the background. No buildings, walls, or edges in frame. The glass is perfectly seamless and nearly imperceptible. Extremely close viewpoint to the underside of the walking figures. People moving mostly left to right. Shoe soles fill the foreground up close.
+```
 
 <a id="portrait-216"></a>
-### 303. 흑백 아이덴티티 콜라주 그리드
+### 315. 흑백 아이덴티티 콜라주 그리드
 
 작성자 [@mehvishs25](https://x.com/mehvishs25) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-216#portrait-216)** · [원본 게시물](https://x.com/mehvishs25/status/2063293613514330224)
 
@@ -122,7 +186,7 @@ Final processing should feature a rich monochrome conversion with smooth tonal t
 ```
 
 <a id="portrait-217"></a>
-### 304. 플러시 마스코트 동반 인물
+### 316. 플러시 마스코트 동반 인물
 
 작성자 [@doctorwasif](https://x.com/doctorwasif) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-217#portrait-217)** · [원본 게시물](https://x.com/doctorwasif/status/2063304967218475072)
 
@@ -137,7 +201,7 @@ Use the uploaded portrait as the identity reference and preserve the person's re
 ```
 
 <a id="portrait-218"></a>
-### 305. 에디토리얼 Y2K 아이덴티티 그리드
+### 317. 에디토리얼 Y2K 아이덴티티 그리드
 
 작성자 [@Ciri_ai](https://x.com/Ciri_ai) · 1:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-218#portrait-218)** · [원본 게시물](https://x.com/Ciri_ai/status/2063592048150909396)
 
@@ -152,7 +216,7 @@ A vertical collage of three YZK photos. Using the uploaded selfie as the ONLY an
 ```
 
 <a id="portrait-219"></a>
-### 306. 쿨그레이 에디토리얼 3x3
+### 318. 쿨그레이 에디토리얼 3x3
 
 작성자 [@Mind_Boticni](https://x.com/Mind_Boticni) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-219#portrait-219)** · [원본 게시물](https://x.com/Mind_Boticni/status/2063587170519314754)
 
@@ -169,7 +233,7 @@ Shots include: 1. tight cheek + neck close-up with blurred finger foreground (85
 ```
 
 <a id="portrait-220"></a>
-### 307. 흑백 패션 그리드
+### 319. 흑백 패션 그리드
 
 작성자 [@j_smeaton99](https://x.com/j_smeaton99) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-220#portrait-220)** · [원본 게시물](https://x.com/j_smeaton99/status/2063661848478859690)
 
@@ -212,7 +276,7 @@ Final processing should feature a rich monochrome conversion with smooth tonal t
 ```
 
 <a id="portrait-221"></a>
-### 308. 나이트라이프 레스토랑 플래시 콜라주
+### 320. 나이트라이프 레스토랑 플래시 콜라주
 
 작성자 [@ZephyraLeigh](https://x.com/ZephyraLeigh) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-221#portrait-221)** · [원본 게시물](https://x.com/ZephyraLeigh/status/2063656432864842045)
 
@@ -243,7 +307,7 @@ Pinterest aesthetic, Instagram nightlife photography, candid fashion editorial, 
 ```
 
 <a id="portrait-222"></a>
-### 309. 빈티지 신문 가판대 이중 노출
+### 321. 빈티지 신문 가판대 이중 노출
 
 작성자 [@AiwithZohaib](https://x.com/AiwithZohaib) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-222#portrait-222)** · [원본 게시물](https://x.com/AiwithZohaib/status/2063754827017101475)
 
@@ -261,7 +325,7 @@ Follow : @AiwithZohaib
 ```
 
 <a id="portrait-223"></a>
-### 310. 패션 캐스팅 콘택트 시트
+### 322. 패션 캐스팅 콘택트 시트
 
 작성자 [@Ciri_ai](https://x.com/Ciri_ai) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-223#portrait-223)** · [원본 게시물](https://x.com/Ciri_ai/status/2064027400426709259)
 
@@ -274,7 +338,7 @@ Black-and-white fashion casting contact sheet of [HUMAN] with [HAIR], arranged i
 ```
 
 <a id="portrait-224"></a>
-### 311. 아이덴티티 고정 인물 사진 편집
+### 323. 아이덴티티 고정 인물 사진 편집
 
 작성자 [@Kashberg_0](https://x.com/Kashberg_0) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-224#portrait-224)** · [원본 게시물](https://x.com/Kashberg_0/status/2064022776600760625)
 
@@ -360,7 +424,7 @@ Negative prompt:
 ```
 
 <a id="portrait-225"></a>
-### 312. 하이앵글 시네마틱 인물 사진
+### 324. 하이앵글 시네마틱 인물 사진
 
 작성자 [@AvelyrahnAI](https://x.com/AvelyrahnAI) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-225#portrait-225)** · [원본 게시물](https://x.com/AvelyrahnAI/status/2064547040508662240)
 
@@ -381,7 +445,7 @@ Foto ini memiliki atmosfer yang sangat melankolis, artistik, dan sinematik. Komp
 ```
 
 <a id="portrait-226"></a>
-### 313. 키아로스쿠로 초실사 인물 사진
+### 325. 키아로스쿠로 초실사 인물 사진
 
 작성자 [@iamsofiaijaz](https://x.com/iamsofiaijaz) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-226#portrait-226)** · [원본 게시물](https://x.com/iamsofiaijaz/status/2064545265521217953)
 
@@ -397,7 +461,7 @@ The background is solid seamless black. Use strong directional studio lighting w
 ```
 
 <a id="portrait-228"></a>
-### 314. 모노크롬 벡터 보그풍 인물
+### 326. 모노크롬 벡터 보그풍 인물
 
 작성자 [@noorlewisx](https://x.com/noorlewisx) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-228#portrait-228)** · [원본 게시물](https://x.com/noorlewisx/status/2064539506305561076)
 
@@ -416,7 +480,7 @@ Set against a pure black background, emphasizing strong contrast and visual impa
 ```
 
 <a id="portrait-229"></a>
-### 315. 미니멀 보그 에디토리얼 커버
+### 327. 미니멀 보그 에디토리얼 커버
 
 작성자 [@vireonixx](https://x.com/vireonixx) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-229#portrait-229)** · [원본 게시물](https://x.com/vireonixx/status/2064536416592552092)
 
@@ -446,7 +510,7 @@ Thin silver metal-frame eyeglasses with minimalist design. Luxury wristwatch fea
 ```
 
 <a id="portrait-230"></a>
-### 316. 시네마틱 스트리트 포토 인물
+### 328. 시네마틱 스트리트 포토 인물
 
 작성자 [@frametheory058](https://x.com/frametheory058) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-230#portrait-230)** · [원본 게시물](https://x.com/frametheory058/status/2064536055366480248)
 
@@ -511,7 +575,7 @@ Aspect ratio: 4:5
 ```
 
 <a id="portrait-231"></a>
-### 317. 겨울 늑대 시네마틱 인물 사진
+### 329. 겨울 늑대 시네마틱 인물 사진
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-231#portrait-231)** · [원본 게시물](https://x.com/iamaiistudio/status/2064409499906224232)
 
@@ -530,7 +594,7 @@ Cinematic winter portrait of a young pale-skinned woman with long dark snow-dust
 ```
 
 <a id="portrait-232"></a>
-### 318. 흰 의자에 앉은 남성 전신샷
+### 330. 흰 의자에 앉은 남성 전신샷
 
 작성자 [@JamilAI55](https://x.com/JamilAI55) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-232#portrait-232)** · [원본 게시물](https://x.com/JamilAI55/status/2064548739419947299)
 
@@ -543,7 +607,7 @@ A full shot of a man sitting on a white chair with his legs crossed, wearing a d
 ```
 
 <a id="portrait-233"></a>
-### 319. 에펠탑 로우앵글 패션 인물 사진
+### 331. 에펠탑 로우앵글 패션 인물 사진
 
 작성자 [@CHAseUnre](https://x.com/CHAseUnre) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-233#portrait-233)** · [원본 게시물](https://x.com/CHAseUnre/status/2064514382756012487)
 
@@ -560,7 +624,7 @@ A full shot of a man sitting on a white chair with his legs crossed, wearing a d
 ```
 
 <a id="portrait-234"></a>
-### 320. 애니풍 파스텔 후디 인물 사진
+### 332. 애니풍 파스텔 후디 인물 사진
 
 작성자 [@de_mon010](https://x.com/de_mon010) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-234#portrait-234)** · [원본 게시물](https://x.com/de_mon010/status/2065247896287744162)
 
@@ -573,7 +637,7 @@ Semi-realistic anime-inspired portrait of a stylish man, delicate round-frame gl
 ```
 
 <a id="portrait-235"></a>
-### 321. 이탈리아 여름 오후 인물 사진
+### 333. 이탈리아 여름 오후 인물 사진
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-235#portrait-235)** · [원본 게시물](https://x.com/iamaiistudio/status/2065209349132501265)
 
@@ -590,7 +654,7 @@ Ultra photorealistic portrait of a young woman with long straight dark brown hai
 ```
 
 <a id="portrait-236"></a>
-### 322. 비 오는 밤 시네마틱 인물 사진
+### 334. 비 오는 밤 시네마틱 인물 사진
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-236#portrait-236)** · [원본 게시물](https://x.com/iamaiistudio/status/2065194222408577258)
 
@@ -607,7 +671,7 @@ Photorealistic cinematic close-up of a young woman in her early 30s, standing in
 ```
 
 <a id="portrait-237"></a>
-### 323. 7컷 감정 표정 그리드 인물
+### 335. 7컷 감정 표정 그리드 인물
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-237#portrait-237)** · [원본 게시물](https://x.com/iamaiistudio/status/2065179623697306098)
 
@@ -632,7 +696,7 @@ Panel 7: Melancholy (Gray). Gray gradient. Eyes angled slightly downward. Inner 
 ```
 
 <a id="portrait-238"></a>
-### 324. 파스텔 아침 하이앵글 라이프스타일
+### 336. 파스텔 아침 하이앵글 라이프스타일
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-238#portrait-238)** · [원본 게시물](https://x.com/iamaiistudio/status/2065149291099021650)
 
@@ -651,7 +715,7 @@ Overhead lifestyle photo shot from a slightly tilted high angle, looking down at
 ```
 
 <a id="portrait-239"></a>
-### 325. 아늑한 카페 앞 스타일리시한 여성
+### 337. 아늑한 카페 앞 스타일리시한 여성
 
 작성자 [@sakshi___007](https://x.com/sakshi___007) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-239#portrait-239)** · [원본 게시물](https://x.com/sakshi___007/status/2065118696788631921)
 
@@ -664,7 +728,7 @@ An ultra-realistic lifestyle portrait of a stylish young woman standing outside 
 ```
 
 <a id="portrait-240"></a>
-### 326. 럭셔리 스트리트웨어 크롬 의자 인물
+### 338. 럭셔리 스트리트웨어 크롬 의자 인물
 
 작성자 [@AiwithLariab](https://x.com/AiwithLariab) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-240#portrait-240)** · [원본 게시물](https://x.com/AiwithLariab/status/2065115460820218326)
 
@@ -699,7 +763,7 @@ Poster design quality: luxury fashion campaign level.
 ```
 
 <a id="portrait-241"></a>
-### 327. 한국 그래피티 스트리트 아트 인물
+### 339. 한국 그래피티 스트리트 아트 인물
 
 작성자 [@Kashberg_0](https://x.com/Kashberg_0) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-241#portrait-241)** · [원본 게시물](https://x.com/Kashberg_0/status/2065112085269504508)
 
@@ -726,7 +790,7 @@ thelifeafptfiti b--'ground,TikTok
 ```
 
 <a id="portrait-242"></a>
-### 328. 한국 웹툰 커플 셀카
+### 340. 한국 웹툰 커플 셀카
 
 작성자 [@Taaruk_](https://x.com/Taaruk_) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-242#portrait-242)** · [원본 게시물](https://x.com/Taaruk_/status/2065105428862886301)
 
@@ -743,7 +807,7 @@ Transform the uploaded photo into a cute hand-painted Korean webtoon illustratio
 ```
 
 <a id="portrait-243"></a>
-### 329. 존재하지 않는 1870년대 빈티지 사진
+### 341. 존재하지 않는 1870년대 빈티지 사진
 
 작성자 [@Arminn_Ai](https://x.com/Arminn_Ai) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-243#portrait-243)** · [원본 게시물](https://x.com/Arminn_Ai/status/2065104900590109130)
 
@@ -767,7 +831,7 @@ Greatly increase the wear of the photo, including small tears, missing corners, 
 ```
 
 <a id="portrait-244"></a>
-### 330. 인형화 콘셉트 인물
+### 342. 인형화 콘셉트 인물
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-244#portrait-244)** · [원본 게시물](https://x.com/iamaiistudio/status/2065104023011868884)
 
@@ -790,7 +854,7 @@ Bold blue-and-orange color palette with dramatic lighting throughout. Cyberpunk 
 ```
 
 <a id="portrait-245"></a>
-### 331. 네온 낙서 갤러리 스냅 템플릿
+### 343. 네온 낙서 갤러리 스냅 템플릿
 
 작성자 [@im_shahid7](https://x.com/im_shahid7) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-245#portrait-245)** · [원본 게시물](https://x.com/im_shahid7/status/2065099049938878503)
 
@@ -837,7 +901,7 @@ watermark, username, creator ID, platform logo, app mark, QR code, clean vector 
 ```
 
 <a id="portrait-246"></a>
-### 332. 얼굴 레퍼런스 일관 인물 사진
+### 344. 얼굴 레퍼런스 일관 인물 사진
 
 작성자 [@john_my07](https://x.com/john_my07) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-246#portrait-246)** · [원본 게시물](https://x.com/john_my07/status/2065092295092051994)
 
@@ -860,7 +924,7 @@ Photographed in the style of an international fashion magazine cover, with warm 
 ```
 
 <a id="portrait-247"></a>
-### 333. 일본 편의점 직원 낮밤 대비 사진
+### 345. 일본 편의점 직원 낮밤 대비 사진
 
 작성자 [@johnAGI168](https://x.com/johnAGI168) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-247#portrait-247)** · [원본 게시물](https://x.com/johnAGI168/status/2065080792548618431)
 
@@ -888,7 +952,7 @@ Style: realistic live-action Japanese drama still, 3:4 vertical portrait, waist-
 ```
 
 <a id="portrait-248"></a>
-### 334. 꿈결 같은 구름 얼굴 인물
+### 346. 꿈결 같은 구름 얼굴 인물
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-248#portrait-248)** · [원본 게시물](https://x.com/iamaiistudio/status/2065073375463325883)
 
@@ -914,7 +978,7 @@ Ultra-realistic cloud texture, high resolution, seamless blending, no watermarks
 ```
 
 <a id="portrait-249"></a>
-### 335. 얼굴 유지 초실사 인물 사진
+### 347. 얼굴 유지 초실사 인물 사진
 
 작성자 [@Rainlanded](https://x.com/Rainlanded) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-249#portrait-249)** · [원본 게시물](https://x.com/Rainlanded/status/2065071103316484451)
 
@@ -929,7 +993,7 @@ low quality, blurry, distorted face, bad anatomy, extra limbs, stiff pose, unnat
 ```
 
 <a id="portrait-250"></a>
-### 336. 선명한 디지털 인물 일러스트
+### 348. 선명한 디지털 인물 일러스트
 
 작성자 [@JamilAI55](https://x.com/JamilAI55) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-250#portrait-250)** · [원본 게시물](https://x.com/JamilAI55/status/2065060797861023948)
 
@@ -950,7 +1014,7 @@ Ultra-detailed digital portrait illustration of a confident young man with sharp
 ```
 
 <a id="portrait-251"></a>
-### 337. 파리 가로등 기댄 감성 전신 포즈
+### 349. 파리 가로등 기댄 감성 전신 포즈
 
 작성자 [@CHAseUnre](https://x.com/CHAseUnre) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-251#portrait-251)** · [원본 게시물](https://x.com/CHAseUnre/status/2065240920283398353)
 
@@ -963,7 +1027,7 @@ Ultra-detailed digital portrait illustration of a confident young man with sharp
 ```
 
 <a id="portrait-252"></a>
-### 338. 심야 바텐더 다크 레드 바 커버 컷
+### 350. 심야 바텐더 다크 레드 바 커버 컷
 
 작성자 [@liyue_ai](https://x.com/liyue_ai) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-252#portrait-252)** · [원본 게시물](https://x.com/liyue_ai/status/2064965712406556931)
 
@@ -978,7 +1042,7 @@ Ultra-detailed digital portrait illustration of a confident young man with sharp
 ```
 
 <a id="portrait-253"></a>
-### 339. 양모 펠트 미니어처
+### 351. 양모 펠트 미니어처
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-253#portrait-253)** · [원본 게시물](https://x.com/iamaiistudio/status/2066206049464660301)
 
@@ -995,7 +1059,7 @@ Camera: macro photography, close-up shot. Soft studio lighting with warm highlig
 ```
 
 <a id="portrait-254"></a>
-### 340. 화사한 일본풍 창가 인물 사진
+### 352. 화사한 일본풍 창가 인물 사진
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-254#portrait-254)** · [원본 게시물](https://x.com/iamaiistudio/status/2066643592366727581)
 
@@ -1008,7 +1072,7 @@ Camera: macro photography, close-up shot. Soft studio lighting with warm highlig
 ```
 
 <a id="portrait-255"></a>
-### 341. 공원 벤치 아이스커피 인물 사진
+### 353. 공원 벤치 아이스커피 인물 사진
 
 작성자 [@saniaspeaks_](https://x.com/saniaspeaks_) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-255#portrait-255)** · [원본 게시물](https://x.com/saniaspeaks_/status/2067451160991084677)
 
@@ -1023,7 +1087,7 @@ Beautiful young Japanese girl with long straight dark brown hair and soft full b
 ```
 
 <a id="portrait-256"></a>
-### 342. 커튼뱅 클로즈업 인물 사진
+### 354. 커튼뱅 클로즈업 인물 사진
 
 작성자 [@iamsofiaijaz](https://x.com/iamsofiaijaz) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-256#portrait-256)** · [원본 게시물](https://x.com/iamsofiaijaz/status/2067450336378544407)
 
@@ -1038,7 +1102,7 @@ A long zip-up hoodie over the one shoulder The composition is intimate and casua
 ```
 
 <a id="portrait-257"></a>
-### 343. 사이보그 의수 클로즈업
+### 355. 사이보그 의수 클로즈업
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-257#portrait-257)** · [원본 게시물](https://x.com/iamaiistudio/status/2067732972351222060)
 
@@ -1061,7 +1125,7 @@ Color grade: Muted cool palette, high contrast. Photorealistic digital art style
 ```
 
 <a id="portrait-258"></a>
-### 344. 지중해 골목 햇살 인물 사진
+### 356. 지중해 골목 햇살 인물 사진
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-258#portrait-258)** · [원본 게시물](https://x.com/iamaiistudio/status/2067474399431979223)
 
@@ -1074,7 +1138,7 @@ Ultra-realistic photo of a woman seated on stone steps in a vibrant Mediterranea
 ```
 
 <a id="portrait-259"></a>
-### 345. 토이 카메라 발코니 스냅
+### 357. 토이 카메라 발코니 스냅
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-259#portrait-259)** · [원본 게시물](https://x.com/iamaiistudio/status/2068501129059783072)
 
@@ -1105,7 +1169,7 @@ Negative prompt: beauty filter, modern smartphone quality, DSLR quality, cinemat
 ```
 
 <a id="portrait-260"></a>
-### 346. 에메랄드 헤드랩 에디토리얼 인물 사진
+### 358. 에메랄드 헤드랩 에디토리얼 인물 사진
 
 작성자 [@bmx_ai13](https://x.com/bmx_ai13) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-260#portrait-260)** · [원본 게시물](https://x.com/bmx_ai13/status/2068462145319444778)
 
@@ -1120,7 +1184,7 @@ Negative Prompt: text, logo, watermark, extra face paint, messy fabric, distorte
 ```
 
 <a id="portrait-261"></a>
-### 347. 심야 오피스 플래시 인물 사진
+### 359. 심야 오피스 플래시 인물 사진
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-261#portrait-261)** · [원본 게시물](https://x.com/iamaiistudio/status/2068395305624871253)
 
@@ -1133,7 +1197,7 @@ CCD flash photography style, late-night office setting, whiteboard covered in ma
 ```
 
 <a id="portrait-262"></a>
-### 348. 빈티지 모션 블러 거리 인물 사진
+### 360. 빈티지 모션 블러 거리 인물 사진
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-262#portrait-262)** · [원본 게시물](https://x.com/iamaiistudio/status/2068887185269616803)
 
@@ -1146,7 +1210,7 @@ A stylish woman standing still with hands in pockets, wearing a loose sage-green
 ```
 
 <a id="portrait-263"></a>
-### 349. 탑다운 에어리얼 스튜디오 포트레이트
+### 361. 탑다운 에어리얼 스튜디오 포트레이트
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-263#portrait-263)** · [원본 게시물](https://x.com/iamaiistudio/status/2069568331821318277)
 
@@ -1177,7 +1241,7 @@ Mood: minimalist, modern, contemplative. Strong subject isolation and visual cla
 ```
 
 <a id="portrait-264"></a>
-### 350. 강제 원근감 스니커즈 포트레이트
+### 362. 강제 원근감 스니커즈 포트레이트
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-264#portrait-264)** · [원본 게시물](https://x.com/iamaiistudio/status/2069538312357114324)
 
@@ -1190,7 +1254,7 @@ A cinematic forced-perspective street photography scene where a giant worn-out s
 ```
 
 <a id="portrait-265"></a>
-### 351. 구름꽃 에디토리얼 포트레이트
+### 363. 구름꽃 에디토리얼 포트레이트
 
 작성자 [@ChillaiKalan__](https://x.com/ChillaiKalan__) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-265#portrait-265)** · [원본 게시물](https://x.com/ChillaiKalan__/status/2069471846890959183)
 
@@ -1205,7 +1269,7 @@ Photorealistic high-fashion editorial image, vertical 4:5. A young adult fashion
 ```
 
 <a id="portrait-266"></a>
-### 352. 후지필름 감성 커플 포트레이트
+### 364. 후지필름 감성 커플 포트레이트
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-266#portrait-266)** · [원본 게시물](https://x.com/iamaiistudio/status/2069961089719353505)
 
@@ -1240,7 +1304,7 @@ Quality: ultra-realistic, analog film character, gentle grain, slight softness, 
 ```
 
 <a id="portrait-267"></a>
-### 353. 랜턴 하이커 스튜디오 포트레이트
+### 365. 랜턴 하이커 스튜디오 포트레이트
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 1:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-267#portrait-267)** · [원본 게시물](https://x.com/iamaiistudio/status/2069812774277087740)
 
@@ -1253,7 +1317,7 @@ Quality: ultra-realistic, analog film character, gentle grain, slight softness, 
 ```
 
 <a id="portrait-268"></a>
-### 354. 모노크롬 스튜디오 포트레이트 그리드
+### 366. 모노크롬 스튜디오 포트레이트 그리드
 
 작성자 [@harboriis](https://x.com/harboriis) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-268#portrait-268)** · [원본 게시물](https://x.com/harboriis/status/2071068008341262538)
 
@@ -1270,7 +1334,7 @@ Shot on an 85mm full frame lens at f/2.2, shallow depth of field, soft editorial
 ```
 
 <a id="portrait-269"></a>
-### 355. 해안의 백일몽 필름 포트레이트
+### 367. 해안의 백일몽 필름 포트레이트
 
 작성자 [@mehvishs25](https://x.com/mehvishs25) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-269#portrait-269)** · [원본 게시물](https://x.com/mehvishs25/status/2071043508346183695)
 
@@ -1292,7 +1356,7 @@ no ultra-clean digital sharpness, no CGI appearance, no beauty-retouching, no fa
 ```
 
 <a id="portrait-270"></a>
-### 356. 무디한 GQ 해변 커버
+### 368. 무디한 GQ 해변 커버
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-270#portrait-270)** · [원본 게시물](https://x.com/iamaiistudio/status/2071772854908326260)
 
@@ -1305,7 +1369,7 @@ Cinematic GQ Style magazine cover — male model with a dark beard and messy cur
 ```
 
 <a id="portrait-271"></a>
-### 357. 크롬 바이저 측면 프로필
+### 369. 크롬 바이저 측면 프로필
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-271#portrait-271)** · [원본 게시물](https://x.com/iamaiistudio/status/2071712457262080034)
 
@@ -1315,6 +1379,107 @@ Cinematic GQ Style magazine cover — male model with a dark beard and messy cur
 
 ```text
 Photorealistic sci-fi portrait, young woman in left-facing side profile, dressed in a mirror-finish chrome-blue jacket and a futuristic helmet with a wide glossy visor obscuring her eyes. Helmet features smooth curves, white trim, clear side panels with subtle tech detailing. Visor has a cool blue reflective sheen, cyberpunk meets space-age fashion. Clean, minimal framing against a gradient blue backdrop. Cinematic studio lighting, high contrast, mirror-like reflections across jacket and helmet surfaces. Razor-sharp detail on facial features and material textures, slight bokeh, 8K resolution, hyper-realistic editorial aesthetic.
+```
+
+<a id="portrait-272"></a>
+### 370. 일본 필름 감성 버스 창가 인물 사진
+
+작성자 [@BubbleBrain](https://x.com/BubbleBrain) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-272#portrait-272)** · [원본 게시물](https://x.com/BubbleBrain/status/2047594078695518338)
+
+<a href="https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-272#portrait-272"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/portrait-272.webp" width="320" alt="일본 필름 감성 버스 창가 인물 사진 – GPT Image 2"></a>
+
+**프롬프트:**
+
+```text
+Japanese negative film aesthetic, bus window seat, soft daylight streaming in, slight overexposure highlights on face and window edges, low contrast, muted faded colors, subtle grain  subject leaning lightly against window, head tilted slightly, direct or soft gaze toward camera, calm expression, natural posture  moving light patterns on skin, reflections and glass distortions, imperfect framing, quiet drifting mood, nostalgic everyday realism --2:3
+```
+
+<a id="portrait-273"></a>
+### 371. 차가운 톤의 실내 거울 다중 반사 화보
+
+작성자 [@BubbleBrain](https://x.com/BubbleBrain) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-273#portrait-273)** · [원본 게시물](https://x.com/BubbleBrain/status/2046900795229217063)
+
+<a href="https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-273#portrait-273"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/portrait-273.webp" width="320" alt="차가운 톤의 실내 거울 다중 반사 화보 – GPT Image 2"></a>
+
+**프롬프트:**
+
+```text
+Stunningly beautiful woman with a cool, aloof atmospheric vibe, exquisite and refined facial features, cold and glamorous high-end face, long flowing hair, graceful and alluring figure, (character features completely locked and consistent) Scene: Indoor space with mirrors (bathroom or mirrored wall), multiple reflections, layered depth in the space Pose: Standing in front of the mirror, one hand lightly touching the mirror surface or resting on the countertop, body slightly angled, head gently turned toward the camera Expression: Calm and emotionless, with a hint of cold indifference and detachment Camera angle: Low angle or slight side angle shot, with the mirror reflection clearly visible in the frame Lighting: Cool white light as the main source, with localized shadows, emphasizing structural contours and three-dimensionality Style: High-end fashion editorial, subtle film grain, low contrast Details: Delicately realistic skin texture, clear yet softly layered and slightly blurred mirror reflections Atmosphere: Restrained, rational, distant, with a touch of surreal unreality Quality: Ultra-sharp 8K, extreme details, cinematic lighting and shadows, beautiful depth-of-field bokeh
+```
+
+<a id="portrait-274"></a>
+### 372. 여름 오후 창가 아이스크림 일본 필름 인물 사진
+
+작성자 [@BubbleBrain](https://x.com/BubbleBrain) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-274#portrait-274)** · [원본 게시물](https://x.com/BubbleBrain/status/2047507039417696486)
+
+<a href="https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-274#portrait-274"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/portrait-274.webp" width="320" alt="여름 오후 창가 아이스크림 일본 필름 인물 사진 – GPT Image 2"></a>
+
+**프롬프트:**
+
+```text
+Japanese negative film aesthetic, quiet summer afternoon, natural candid moment, soft sunlight through window, slight overexposure highlights, low contrast but rich tonal layers, muted and slightly faded colors, gentle warm skin tone, realistic texture without retouching, subtle film grain, a young beautiful japanese girl is sitting casually on floor near window, legs loosely folded, eating ice cream, relaxed unfocused gaze, light curtain moving with breeze, imperfect composition, quiet and distant mood, “memory-like realism”， --ar 2:3
+```
+
+<a id="portrait-275"></a>
+### 373. 노을 진 경기장에서 초대형 축구공을 차는 소년
+
+작성자 [@ShamiWeb3](https://x.com/ShamiWeb3) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-275#portrait-275)** · [원본 게시물](https://x.com/ShamiWeb3/status/2048287581868302683)
+
+<a href="https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-275#portrait-275"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/portrait-275.webp" width="480" alt="노을 진 경기장에서 초대형 축구공을 차는 소년 – GPT Image 2"></a>
+
+**프롬프트:**
+
+```text
+A dramatic cinematic action shot of a 12-year-old boy with messy dark hair powerfully kicking a soccer ball on a green grass stadium field at golden hour sunset. The soccer ball is massively oversized and zoomed-in in the foreground, dominating the lower part of the frame like viral "giant object" photos, extremely detailed texture, black and white panels, sharp focus. The boy is captured mid-kick with his right leg extended, dirt and grass particles flying dramatically. He wears a crisp white t-shirt with bold black text "GPT IMAGE 2.0" printed on the chest, black athletic shorts, white socks with black stripes. Dynamic low-angle perspective, vibrant saturated colors, ultra-sharp clarity, high contrast, cinematic lighting with warm golden sun rays breaking through dramatic clouds, shallow depth of field, 8k photorealistic, hyper-detailed, National Geographic style --ar 3:4 --stylize 250 --v 6
+```
+
+<a id="portrait-276"></a>
+### 374. 폭풍우 속 까마귀 떼에 둘러싸인 다크 인물 사진
+
+작성자 [@jzaib4269](https://x.com/jzaib4269) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-276#portrait-276)** · [원본 게시물](https://x.com/jzaib4269/status/2048949396222489081)
+
+<a href="https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-276#portrait-276"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/portrait-276.webp" width="320" alt="폭풍우 속 까마귀 떼에 둘러싸인 다크 인물 사진 – GPT Image 2"></a>
+
+**프롬프트:**
+
+```text
+A highly detailed cinematic portrait of a handsome {argument name="ethnicity" default="South Asian"} man in his late 20s or early 30s, sitting on a metal railing with a soccer goal net behind him. He has sharp facial features, dark styled hair, light stubble, and intense dark eyes. He is wearing a {argument name="clothing" default="black zip-up hoodie, black sweatpants, and white speckled sneakers"}. His hands are clasped together resting on his knees as he looks directly at the viewer with a confident, slightly brooding expression.
+
+He is surrounded by a dramatic flock of large black vultures and ravens. Some vultures are flying with wings spread in a dark stormy sky, while others are perched on the railing and goalpost near him. The atmosphere is {argument name="atmosphere" default="dark, moody, and cinematic"} with heavy storm clouds, dramatic lighting, and a mysterious, powerful vibe. High contrast, moody color grading, ultra-realistic, photorealistic, epic composition, dark fantasy aesthetic.
+```
+
+<a id="portrait-277"></a>
+### 375. 핑크 스튜디오 속 성냥과 케이크를 든 적발 여성
+
+작성자 [@mizq06](https://x.com/mizq06) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-277#portrait-277)** · [원본 게시물](https://x.com/mizq06/status/2049189070732157408)
+
+<a href="https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-277#portrait-277"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/portrait-277.webp" width="320" alt="핑크 스튜디오 속 성냥과 케이크를 든 적발 여성 – GPT Image 2"></a>
+
+**프롬프트:**
+
+```text
+{
+  "prompt": "A woman with long red hair crouching in a minimalist studio setting with a soft pink background. She is wearing a fitted black dress and black high heels. She holds a lit match in one hand, looking at it thoughtfully, while a small decorated cake with a single lit candle sits on the floor in front of her. The lighting is soft and warm, casting gentle highlights and subtle shadows, creating a moody, editorial atmosphere.",
+  "style": "editorial fashion photography, minimalist, moody",
+  "lighting": "soft studio lighting with warm tones, subtle shadows",
+  "environment": "clean studio backdrop, pastel pink background",
+  "camera": "portrait composition, sharp focus, shallow depth of field"
+}
+```
+
+<a id="portrait-278"></a>
+### 376. 연분홍 송나라 한푸 고풍 정원 전신 화보
+
+작성자 [@Shinning1010](https://x.com/Shinning1010) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-278#portrait-278)** · [원본 게시물](https://x.com/Shinning1010/status/2049013833021145235)
+
+<a href="https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-278#portrait-278"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/portrait-278.webp" width="320" alt="연분홍 송나라 한푸 고풍 정원 전신 화보 – GPT Image 2"></a>
+
+**프롬프트:**
+
+```text
+👇🏼
+
+An 18-year-old Chinese Internet celebrity beauty, with a model figure, exquisite facial features, cold and sweet temperament, wearing elegant light pink Song Dynasty Hanfu, exquisite clothing details, with ancient-style buns, exquisite hairpin headdresses and embroidered shoes. The whole body stands in the front, with a natural and elegant posture, slightly showing the curve of the body. The scene is a beautiful ancient-style courtyard, with flowers and trees, cloisters and soft light and shadow. The picture is a high-quality ultra-realistic photography style, the characters are clear, the skin is delicate, the whole is aesthetic and high-end, and the 9:16 vertical composition.
 ```
 
 [← README로 돌아가기](../README_ko.md)

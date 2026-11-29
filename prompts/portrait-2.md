@@ -3,7 +3,7 @@
 <a href="https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-874_cases-111111)](../README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-908_cases-111111)](../README.md#menu)
 [![Try GPT Image 2 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2-on_APIKO-4F46E5)](https://apiko.app/models/gpt-image-2?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2-prompts&utm_content=model_try)
 [![GPT Image 2 API docs](https://img.shields.io/badge/GPT_Image_2-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2/gpt-image-2-image-generation?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2-prompts&utm_content=docs)
 
@@ -11,17 +11,21 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](portrait-2_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](portrait-2_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](portrait-2_ko.md)
+[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](portrait-2_ja.md)
 
 </div>
 
 # 📷 Portraits (2/2) · Awesome GPT Image 2 Prompts
 
-[← Back to the README](../README.md) · 243 cases on this page. The prompts are not translated.
+[← Back to the README](../README.md) · 250 cases on this page. The prompts are not translated.
 
 Pages: [1](portrait.md) · **2**
 
 > Editorial shots, selfies, film looks, idol grids and anime avatars, most of them tied to a named camera or lighting style.
 
+- [Window-Light Cinematic Portrait](#portrait-213)
+- [Futuristic Martial Arts Heroine Portrait](#portrait-214)
+- [Under-Glass Worms-Eye Crowd Shot](#portrait-215)
 - [Black-and-White Identity Collage Grid](#portrait-216)
 - [Plush Mascot Companion Portrait](#portrait-217)
 - [Editorial Y2K Identity Grid](#portrait-218)
@@ -77,9 +81,69 @@ Pages: [1](portrait.md) · **2**
 - [Coastal Daydream Film Portrait](#portrait-269)
 - [Moody GQ Beach Cover](#portrait-270)
 - [Chrome Visor Side Profile](#portrait-271)
+- [Japanese Film Bus Window Seat Portrait](#portrait-272)
+- [Cool-Toned Indoor Mirror Reflection Fashion Portrait](#portrait-273)
+- [Summer Afternoon Window Ice Cream Film Portrait](#portrait-274)
+- [Golden-Hour Boy Kicking Giant Foreground Soccer Ball](#portrait-275)
+- [Moody Stormy Portrait With Vultures and Ravens](#portrait-276)
+- [Red-Haired Woman With Match and Birthday Cake](#portrait-277)
+- [Light Pink Song Dynasty Hanfu Courtyard Portrait](#portrait-278)
+
+<a id="portrait-213"></a>
+### 312. Window-Light Cinematic Portrait
+
+by [@Ozayrr_irl](https://x.com/Ozayrr_irl) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-213#portrait-213)** · [Original post](https://x.com/Ozayrr_irl/status/2061439592549466615)
+
+<a href="https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-213#portrait-213"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/portrait-213.webp" width="320" alt="Window-Light Cinematic Portrait – GPT Image 2"></a>
+
+> 📎 Upload your own reference image for this one.
+
+**Prompt:**
+
+```text
+Use the exact same face from the reference image and generate a Ultra realistic cinematic portrait of that man with defined facial features, dark tousled hair, intense eyes. Shot from mid-chest up. Scene: sitting beside a large old wooden-framed window in a minimal dark room, early morning golden sunlight streaming through the glass in dramatic god rays  visible light beams cutting through floating dust particles in the air. The window light strikes directly across one side of his face, creating razor-sharp light and shadow divide. Half his face brilliantly golden, half consumed in deep natural shadow. The window frame casts a cross-shadow pattern across his chest and shoulder. Dust particles visibly floating and glowing in the light beams. Wearing a simple white linen shirt slightly unbuttoned. Background: dark moody room interior barely visible. Expression: contemplative, lost in thought, gazing toward the window light. Raw, natural, cinematic perfection. Vertical 9:13 format. Ultra photorealistic, 8K, no text overlays, cinematic color grading.
+```
+
+<a id="portrait-214"></a>
+### 313. Futuristic Martial Arts Heroine Portrait
+
+by [@vireonixx](https://x.com/vireonixx) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-214#portrait-214)** · [Original post](https://x.com/vireonixx/status/2062352968364818576)
+
+<a href="https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-214#portrait-214"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/portrait-214.webp" width="320" alt="Futuristic Martial Arts Heroine Portrait – GPT Image 2"></a>
+
+**Prompt:**
+
+```text
+Ultra-photorealistic cinematic portrait of a legendary futuristic martial arts heroine standing in the center of a luxury fashion-editorial composition. She wears an elegant crimson and black combat outfit inspired by contemporary haute couture and advanced athletic armor, featuring intricate embroidered patterns, premium silk textures, carbon-fiber accents, metallic details, and subtle illuminated elements integrated into the design.
+
+The character is captured in a dynamic low stance, one hand extended forward and the other resting near her waist, projecting calm confidence and immense strength. Her facial features are exceptionally realistic with natural beauty, perfectly balanced proportions, visible skin pores, subtle freckles, fine facial hairs, realistic skin translucency, delicate imperfections, soft blush tones, detailed lips with natural moisture, and ultra-sharp eye detail. Deep hazel eyes display complex iris structures, realistic reflections, and cinematic catchlights.
+
+Her long dark hair flows naturally through the frame, with thousands of individually rendered strands, realistic flyaway hairs, subtle movement, and premium salon-quality shine. Decorative fabric ornaments and metallic accessories add visual interest while maintaining realism.
+
+The composition incorporates an artistic mixed-media gallery backdrop featuring fragmented photographic panels, oversized close-up facial details, layered fashion-magazine elements, torn-edge textures, floating geometric shapes, translucent acrylic sheets, and contemporary luxury-brand advertising aesthetics. The background remains predominantly bright and minimalist with sophisticated negative space.
+
+Wardrobe materials showcase extraordinary realism including premium satin, brushed metal, woven fabric, polished leather, textured embroidery, reflective surfaces, and physically accurate material responses. Every fold, stitch, seam, wrinkle, and fabric tension point is visible with microscopic precision.
+
+Captured using a medium-format professional camera system, 110mm portrait lens, ultra-high dynamic range imaging, shallow depth of field, razor-sharp focus on the eyes, cinematic studio lighting with a large diffused key light, subtle rim illumination, controlled fill lighting, realistic shadow transitions, luxury fashion photography quality, and premium commercial advertising aesthetics.
+
+Hyper-detailed skin rendering, subsurface scattering, realistic global illumination, advanced ray tracing, physically based rendering, volumetric atmosphere, ultra-clean composition, museum-quality portrait photography, luxury campaign aesthetics, editorial masterpiece, award-winning fashion photography, extraordinary realism, 32k detail, ultra-high fidelity textures, cinematic depth, breathtaking realism, next-generation rendering quality, photorealistic perfection.
+```
+
+<a id="portrait-215"></a>
+### 314. Under-Glass Worms-Eye Crowd Shot
+
+by [@iamaiistudio](https://x.com/iamaiistudio) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-215#portrait-215)** · [Original post](https://x.com/iamaiistudio/status/2062205313877762389)
+
+<a href="https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-215#portrait-215"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/portrait-215.webp" width="480" alt="Under-Glass Worms-Eye Crowd Shot – GPT Image 2"></a>
+
+**Prompt:**
+
+```text
+Camera placed directly beneath a completely transparent glass floor, pointing straight up. Pedestrians walk across the surface above. Pure blue sky fills the background. No buildings, walls, or edges in frame. The glass is perfectly seamless and nearly imperceptible. Extremely close viewpoint to the underside of the walking figures. People moving mostly left to right. Shoe soles fill the foreground up close.
+```
 
 <a id="portrait-216"></a>
-### 303. Black-and-White Identity Collage Grid
+### 315. Black-and-White Identity Collage Grid
 
 by [@mehvishs25](https://x.com/mehvishs25) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-216#portrait-216)** · [Original post](https://x.com/mehvishs25/status/2063293613514330224)
 
@@ -122,7 +186,7 @@ Final processing should feature a rich monochrome conversion with smooth tonal t
 ```
 
 <a id="portrait-217"></a>
-### 304. Plush Mascot Companion Portrait
+### 316. Plush Mascot Companion Portrait
 
 by [@doctorwasif](https://x.com/doctorwasif) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-217#portrait-217)** · [Original post](https://x.com/doctorwasif/status/2063304967218475072)
 
@@ -137,7 +201,7 @@ Use the uploaded portrait as the identity reference and preserve the person's re
 ```
 
 <a id="portrait-218"></a>
-### 305. Editorial Y2K Identity Grid
+### 317. Editorial Y2K Identity Grid
 
 by [@Ciri_ai](https://x.com/Ciri_ai) · 1:2 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-218#portrait-218)** · [Original post](https://x.com/Ciri_ai/status/2063592048150909396)
 
@@ -152,7 +216,7 @@ A vertical collage of three YZK photos. Using the uploaded selfie as the ONLY an
 ```
 
 <a id="portrait-219"></a>
-### 306. Cool Grey Editorial 3x3
+### 318. Cool Grey Editorial 3x3
 
 by [@Mind_Boticni](https://x.com/Mind_Boticni) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-219#portrait-219)** · [Original post](https://x.com/Mind_Boticni/status/2063587170519314754)
 
@@ -169,7 +233,7 @@ Shots include: 1. tight cheek + neck close-up with blurred finger foreground (85
 ```
 
 <a id="portrait-220"></a>
-### 307. Black-and-White Fashion Grid
+### 319. Black-and-White Fashion Grid
 
 by [@j_smeaton99](https://x.com/j_smeaton99) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-220#portrait-220)** · [Original post](https://x.com/j_smeaton99/status/2063661848478859690)
 
@@ -212,7 +276,7 @@ Final processing should feature a rich monochrome conversion with smooth tonal t
 ```
 
 <a id="portrait-221"></a>
-### 308. Nightlife Restaurant Flash Collage
+### 320. Nightlife Restaurant Flash Collage
 
 by [@ZephyraLeigh](https://x.com/ZephyraLeigh) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-221#portrait-221)** · [Original post](https://x.com/ZephyraLeigh/status/2063656432864842045)
 
@@ -243,7 +307,7 @@ Pinterest aesthetic, Instagram nightlife photography, candid fashion editorial, 
 ```
 
 <a id="portrait-222"></a>
-### 309. Vintage Newsstand Double Exposure
+### 321. Vintage Newsstand Double Exposure
 
 by [@AiwithZohaib](https://x.com/AiwithZohaib) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-222#portrait-222)** · [Original post](https://x.com/AiwithZohaib/status/2063754827017101475)
 
@@ -261,7 +325,7 @@ Follow : @AiwithZohaib
 ```
 
 <a id="portrait-223"></a>
-### 310. Fashion Casting Contact Sheet
+### 322. Fashion Casting Contact Sheet
 
 by [@Ciri_ai](https://x.com/Ciri_ai) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-223#portrait-223)** · [Original post](https://x.com/Ciri_ai/status/2064027400426709259)
 
@@ -274,7 +338,7 @@ Black-and-white fashion casting contact sheet of [HUMAN] with [HAIR], arranged i
 ```
 
 <a id="portrait-224"></a>
-### 311. Identity-Locked Portrait Edit
+### 323. Identity-Locked Portrait Edit
 
 by [@Kashberg_0](https://x.com/Kashberg_0) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-224#portrait-224)** · [Original post](https://x.com/Kashberg_0/status/2064022776600760625)
 
@@ -360,7 +424,7 @@ Negative prompt:
 ```
 
 <a id="portrait-225"></a>
-### 312. High Angle Cinematic Portrait
+### 324. High Angle Cinematic Portrait
 
 by [@AvelyrahnAI](https://x.com/AvelyrahnAI) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-225#portrait-225)** · [Original post](https://x.com/AvelyrahnAI/status/2064547040508662240)
 
@@ -381,7 +445,7 @@ Foto ini memiliki atmosfer yang sangat melankolis, artistik, dan sinematik. Komp
 ```
 
 <a id="portrait-226"></a>
-### 313. Chiaroscuro Hyper-realistic Portrait
+### 325. Chiaroscuro Hyper-realistic Portrait
 
 by [@iamsofiaijaz](https://x.com/iamsofiaijaz) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-226#portrait-226)** · [Original post](https://x.com/iamsofiaijaz/status/2064545265521217953)
 
@@ -397,7 +461,7 @@ The background is solid seamless black. Use strong directional studio lighting w
 ```
 
 <a id="portrait-228"></a>
-### 314. Monochrome Vector Vogue Portrait
+### 326. Monochrome Vector Vogue Portrait
 
 by [@noorlewisx](https://x.com/noorlewisx) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-228#portrait-228)** · [Original post](https://x.com/noorlewisx/status/2064539506305561076)
 
@@ -416,7 +480,7 @@ Set against a pure black background, emphasizing strong contrast and visual impa
 ```
 
 <a id="portrait-229"></a>
-### 315. Minimalist Vogue Editorial Cover
+### 327. Minimalist Vogue Editorial Cover
 
 by [@vireonixx](https://x.com/vireonixx) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-229#portrait-229)** · [Original post](https://x.com/vireonixx/status/2064536416592552092)
 
@@ -446,7 +510,7 @@ Thin silver metal-frame eyeglasses with minimalist design. Luxury wristwatch fea
 ```
 
 <a id="portrait-230"></a>
-### 316. Cinematic Street Photography Portrait
+### 328. Cinematic Street Photography Portrait
 
 by [@frametheory058](https://x.com/frametheory058) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-230#portrait-230)** · [Original post](https://x.com/frametheory058/status/2064536055366480248)
 
@@ -511,7 +575,7 @@ Aspect ratio: 4:5
 ```
 
 <a id="portrait-231"></a>
-### 317. Winter Wolf Cinematic Portrait
+### 329. Winter Wolf Cinematic Portrait
 
 by [@iamaiistudio](https://x.com/iamaiistudio) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-231#portrait-231)** · [Original post](https://x.com/iamaiistudio/status/2064409499906224232)
 
@@ -530,7 +594,7 @@ Cinematic winter portrait of a young pale-skinned woman with long dark snow-dust
 ```
 
 <a id="portrait-232"></a>
-### 318. Full Shot Man White Chair
+### 330. Full Shot Man White Chair
 
 by [@JamilAI55](https://x.com/JamilAI55) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-232#portrait-232)** · [Original post](https://x.com/JamilAI55/status/2064548739419947299)
 
@@ -543,7 +607,7 @@ A full shot of a man sitting on a white chair with his legs crossed, wearing a d
 ```
 
 <a id="portrait-233"></a>
-### 319. Eiffel Tower Low Angle Fashion Portrait
+### 331. Eiffel Tower Low Angle Fashion Portrait
 
 by [@CHAseUnre](https://x.com/CHAseUnre) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-233#portrait-233)** · [Original post](https://x.com/CHAseUnre/status/2064514382756012487)
 
@@ -560,7 +624,7 @@ by [@CHAseUnre](https://x.com/CHAseUnre) · 3:4 · **[▶ Run on APIKO](https://
 ```
 
 <a id="portrait-234"></a>
-### 320. Anime-Inspired Pastel Hoodie Portrait
+### 332. Anime-Inspired Pastel Hoodie Portrait
 
 by [@de_mon010](https://x.com/de_mon010) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-234#portrait-234)** · [Original post](https://x.com/de_mon010/status/2065247896287744162)
 
@@ -573,7 +637,7 @@ Semi-realistic anime-inspired portrait of a stylish man, delicate round-frame gl
 ```
 
 <a id="portrait-235"></a>
-### 321. Italian Summer Afternoon Portrait
+### 333. Italian Summer Afternoon Portrait
 
 by [@iamaiistudio](https://x.com/iamaiistudio) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-235#portrait-235)** · [Original post](https://x.com/iamaiistudio/status/2065209349132501265)
 
@@ -590,7 +654,7 @@ Ultra photorealistic portrait of a young woman with long straight dark brown hai
 ```
 
 <a id="portrait-236"></a>
-### 322. Rainy Night Cinematic Portrait
+### 334. Rainy Night Cinematic Portrait
 
 by [@iamaiistudio](https://x.com/iamaiistudio) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-236#portrait-236)** · [Original post](https://x.com/iamaiistudio/status/2065194222408577258)
 
@@ -607,7 +671,7 @@ Photorealistic cinematic close-up of a young woman in her early 30s, standing in
 ```
 
 <a id="portrait-237"></a>
-### 323. 7-Panel Emotion Grid Portrait
+### 335. 7-Panel Emotion Grid Portrait
 
 by [@iamaiistudio](https://x.com/iamaiistudio) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-237#portrait-237)** · [Original post](https://x.com/iamaiistudio/status/2065179623697306098)
 
@@ -632,7 +696,7 @@ Panel 7: Melancholy (Gray). Gray gradient. Eyes angled slightly downward. Inner 
 ```
 
 <a id="portrait-238"></a>
-### 324. Cozy Pastel Morning Overhead Lifestyle
+### 336. Cozy Pastel Morning Overhead Lifestyle
 
 by [@iamaiistudio](https://x.com/iamaiistudio) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-238#portrait-238)** · [Original post](https://x.com/iamaiistudio/status/2065149291099021650)
 
@@ -651,7 +715,7 @@ Overhead lifestyle photo shot from a slightly tilted high angle, looking down at
 ```
 
 <a id="portrait-239"></a>
-### 325. Stylish Woman Outside Cozy Café Portrait
+### 337. Stylish Woman Outside Cozy Café Portrait
 
 by [@sakshi___007](https://x.com/sakshi___007) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-239#portrait-239)** · [Original post](https://x.com/sakshi___007/status/2065118696788631921)
 
@@ -664,7 +728,7 @@ An ultra-realistic lifestyle portrait of a stylish young woman standing outside 
 ```
 
 <a id="portrait-240"></a>
-### 326. Luxury Streetwear Chrome Chair Portrait
+### 338. Luxury Streetwear Chrome Chair Portrait
 
 by [@AiwithLariab](https://x.com/AiwithLariab) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-240#portrait-240)** · [Original post](https://x.com/AiwithLariab/status/2065115460820218326)
 
@@ -699,7 +763,7 @@ Poster design quality: luxury fashion campaign level.
 ```
 
 <a id="portrait-241"></a>
-### 327. South Korea Graffiti Street Art Portrait
+### 339. South Korea Graffiti Street Art Portrait
 
 by [@Kashberg_0](https://x.com/Kashberg_0) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-241#portrait-241)** · [Original post](https://x.com/Kashberg_0/status/2065112085269504508)
 
@@ -726,7 +790,7 @@ thelifeafptfiti b--'ground,TikTok
 ```
 
 <a id="portrait-242"></a>
-### 328. Korean Webtoon Couple Selfie
+### 340. Korean Webtoon Couple Selfie
 
 by [@Taaruk_](https://x.com/Taaruk_) · 4:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-242#portrait-242)** · [Original post](https://x.com/Taaruk_/status/2065105428862886301)
 
@@ -743,7 +807,7 @@ Transform the uploaded photo into a cute hand-painted Korean webtoon illustratio
 ```
 
 <a id="portrait-243"></a>
-### 329. Non-Existent 1870s Vintage Photograph
+### 341. Non-Existent 1870s Vintage Photograph
 
 by [@Arminn_Ai](https://x.com/Arminn_Ai) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-243#portrait-243)** · [Original post](https://x.com/Arminn_Ai/status/2065104900590109130)
 
@@ -767,7 +831,7 @@ Greatly increase the wear of the photo, including small tears, missing corners, 
 ```
 
 <a id="portrait-244"></a>
-### 330. Doll-ification Concept Portrait
+### 342. Doll-ification Concept Portrait
 
 by [@iamaiistudio](https://x.com/iamaiistudio) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-244#portrait-244)** · [Original post](https://x.com/iamaiistudio/status/2065104023011868884)
 
@@ -790,7 +854,7 @@ Bold blue-and-orange color palette with dramatic lighting throughout. Cyberpunk 
 ```
 
 <a id="portrait-245"></a>
-### 331. Neon Doodle Gallery Snapshot Template
+### 343. Neon Doodle Gallery Snapshot Template
 
 by [@im_shahid7](https://x.com/im_shahid7) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-245#portrait-245)** · [Original post](https://x.com/im_shahid7/status/2065099049938878503)
 
@@ -837,7 +901,7 @@ watermark, username, creator ID, platform logo, app mark, QR code, clean vector 
 ```
 
 <a id="portrait-246"></a>
-### 332. Face-Reference Consistent Portrait
+### 344. Face-Reference Consistent Portrait
 
 by [@john_my07](https://x.com/john_my07) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-246#portrait-246)** · [Original post](https://x.com/john_my07/status/2065092295092051994)
 
@@ -860,7 +924,7 @@ Photographed in the style of an international fashion magazine cover, with warm 
 ```
 
 <a id="portrait-247"></a>
-### 333. Japanese Convenience Store Clerk, Day and Night
+### 345. Japanese Convenience Store Clerk, Day and Night
 
 by [@johnAGI168](https://x.com/johnAGI168) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-247#portrait-247)** · [Original post](https://x.com/johnAGI168/status/2065080792548618431)
 
@@ -888,7 +952,7 @@ Style: realistic live-action Japanese drama still, 3:4 vertical portrait, waist-
 ```
 
 <a id="portrait-248"></a>
-### 334. Dreamlike Cloud Face Portrait
+### 346. Dreamlike Cloud Face Portrait
 
 by [@iamaiistudio](https://x.com/iamaiistudio) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-248#portrait-248)** · [Original post](https://x.com/iamaiistudio/status/2065073375463325883)
 
@@ -914,7 +978,7 @@ Ultra-realistic cloud texture, high resolution, seamless blending, no watermarks
 ```
 
 <a id="portrait-249"></a>
-### 335. Face-Preserved Ultra-Realistic Portrait
+### 347. Face-Preserved Ultra-Realistic Portrait
 
 by [@Rainlanded](https://x.com/Rainlanded) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-249#portrait-249)** · [Original post](https://x.com/Rainlanded/status/2065071103316484451)
 
@@ -929,7 +993,7 @@ low quality, blurry, distorted face, bad anatomy, extra limbs, stiff pose, unnat
 ```
 
 <a id="portrait-250"></a>
-### 336. Sharp Digital Portrait Illustration
+### 348. Sharp Digital Portrait Illustration
 
 by [@JamilAI55](https://x.com/JamilAI55) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-250#portrait-250)** · [Original post](https://x.com/JamilAI55/status/2065060797861023948)
 
@@ -950,7 +1014,7 @@ Ultra-detailed digital portrait illustration of a confident young man with sharp
 ```
 
 <a id="portrait-251"></a>
-### 337. Paris Streetlamp Full-Body Pose
+### 349. Paris Streetlamp Full-Body Pose
 
 by [@CHAseUnre](https://x.com/CHAseUnre) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-251#portrait-251)** · [Original post](https://x.com/CHAseUnre/status/2065240920283398353)
 
@@ -963,7 +1027,7 @@ by [@CHAseUnre](https://x.com/CHAseUnre) · 3:4 · **[▶ Run on APIKO](https://
 ```
 
 <a id="portrait-252"></a>
-### 338. Late-Night Bartender Dark Red Bar Cover
+### 350. Late-Night Bartender Dark Red Bar Cover
 
 by [@liyue_ai](https://x.com/liyue_ai) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-252#portrait-252)** · [Original post](https://x.com/liyue_ai/status/2064965712406556931)
 
@@ -978,7 +1042,7 @@ by [@liyue_ai](https://x.com/liyue_ai) · 3:4 · **[▶ Run on APIKO](https://ap
 ```
 
 <a id="portrait-253"></a>
-### 339. Needle-Felted Wool Miniature
+### 351. Needle-Felted Wool Miniature
 
 by [@iamaiistudio](https://x.com/iamaiistudio) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-253#portrait-253)** · [Original post](https://x.com/iamaiistudio/status/2066206049464660301)
 
@@ -995,7 +1059,7 @@ Camera: macro photography, close-up shot. Soft studio lighting with warm highlig
 ```
 
 <a id="portrait-254"></a>
-### 340. Airy Japanese Window Portrait
+### 352. Airy Japanese Window Portrait
 
 by [@iamaiistudio](https://x.com/iamaiistudio) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-254#portrait-254)** · [Original post](https://x.com/iamaiistudio/status/2066643592366727581)
 
@@ -1008,7 +1072,7 @@ by [@iamaiistudio](https://x.com/iamaiistudio) · 3:4 · **[▶ Run on APIKO](ht
 ```
 
 <a id="portrait-255"></a>
-### 341. Park Bench Iced Coffee Portrait
+### 353. Park Bench Iced Coffee Portrait
 
 by [@saniaspeaks_](https://x.com/saniaspeaks_) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-255#portrait-255)** · [Original post](https://x.com/saniaspeaks_/status/2067451160991084677)
 
@@ -1023,7 +1087,7 @@ Beautiful young Japanese girl with long straight dark brown hair and soft full b
 ```
 
 <a id="portrait-256"></a>
-### 342. Curtain Bang Close-Up Portrait
+### 354. Curtain Bang Close-Up Portrait
 
 by [@iamsofiaijaz](https://x.com/iamsofiaijaz) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-256#portrait-256)** · [Original post](https://x.com/iamsofiaijaz/status/2067450336378544407)
 
@@ -1038,7 +1102,7 @@ A long zip-up hoodie over the one shoulder The composition is intimate and casua
 ```
 
 <a id="portrait-257"></a>
-### 343. Cyborg Prosthetic Close-Up
+### 355. Cyborg Prosthetic Close-Up
 
 by [@iamaiistudio](https://x.com/iamaiistudio) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-257#portrait-257)** · [Original post](https://x.com/iamaiistudio/status/2067732972351222060)
 
@@ -1061,7 +1125,7 @@ Color grade: Muted cool palette, high contrast. Photorealistic digital art style
 ```
 
 <a id="portrait-258"></a>
-### 344. Mediterranean Alley Sunlit Portrait
+### 356. Mediterranean Alley Sunlit Portrait
 
 by [@iamaiistudio](https://x.com/iamaiistudio) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-258#portrait-258)** · [Original post](https://x.com/iamaiistudio/status/2067474399431979223)
 
@@ -1074,7 +1138,7 @@ Ultra-realistic photo of a woman seated on stone steps in a vibrant Mediterranea
 ```
 
 <a id="portrait-259"></a>
-### 345. Toy Camera Balcony Candid
+### 357. Toy Camera Balcony Candid
 
 by [@iamaiistudio](https://x.com/iamaiistudio) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-259#portrait-259)** · [Original post](https://x.com/iamaiistudio/status/2068501129059783072)
 
@@ -1105,7 +1169,7 @@ Negative prompt: beauty filter, modern smartphone quality, DSLR quality, cinemat
 ```
 
 <a id="portrait-260"></a>
-### 346. Emerald Headwrap Editorial Portrait
+### 358. Emerald Headwrap Editorial Portrait
 
 by [@bmx_ai13](https://x.com/bmx_ai13) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-260#portrait-260)** · [Original post](https://x.com/bmx_ai13/status/2068462145319444778)
 
@@ -1120,7 +1184,7 @@ Negative Prompt: text, logo, watermark, extra face paint, messy fabric, distorte
 ```
 
 <a id="portrait-261"></a>
-### 347. Late-Night Office Flash Portrait
+### 359. Late-Night Office Flash Portrait
 
 by [@iamaiistudio](https://x.com/iamaiistudio) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-261#portrait-261)** · [Original post](https://x.com/iamaiistudio/status/2068395305624871253)
 
@@ -1133,7 +1197,7 @@ CCD flash photography style, late-night office setting, whiteboard covered in ma
 ```
 
 <a id="portrait-262"></a>
-### 348. Vintage Motion-Blur Street Portrait
+### 360. Vintage Motion-Blur Street Portrait
 
 by [@iamaiistudio](https://x.com/iamaiistudio) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-262#portrait-262)** · [Original post](https://x.com/iamaiistudio/status/2068887185269616803)
 
@@ -1146,7 +1210,7 @@ A stylish woman standing still with hands in pockets, wearing a loose sage-green
 ```
 
 <a id="portrait-263"></a>
-### 349. Top-Down Aerial Studio Portrait
+### 361. Top-Down Aerial Studio Portrait
 
 by [@iamaiistudio](https://x.com/iamaiistudio) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-263#portrait-263)** · [Original post](https://x.com/iamaiistudio/status/2069568331821318277)
 
@@ -1177,7 +1241,7 @@ Mood: minimalist, modern, contemplative. Strong subject isolation and visual cla
 ```
 
 <a id="portrait-264"></a>
-### 350. Forced-Perspective Sneaker Portrait
+### 362. Forced-Perspective Sneaker Portrait
 
 by [@iamaiistudio](https://x.com/iamaiistudio) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-264#portrait-264)** · [Original post](https://x.com/iamaiistudio/status/2069538312357114324)
 
@@ -1190,7 +1254,7 @@ A cinematic forced-perspective street photography scene where a giant worn-out s
 ```
 
 <a id="portrait-265"></a>
-### 351. Cloud-Bloom Editorial Portrait
+### 363. Cloud-Bloom Editorial Portrait
 
 by [@ChillaiKalan__](https://x.com/ChillaiKalan__) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-265#portrait-265)** · [Original post](https://x.com/ChillaiKalan__/status/2069471846890959183)
 
@@ -1205,7 +1269,7 @@ Photorealistic high-fashion editorial image, vertical 4:5. A young adult fashion
 ```
 
 <a id="portrait-266"></a>
-### 352. Fujifilm Couple Portrait
+### 364. Fujifilm Couple Portrait
 
 by [@iamaiistudio](https://x.com/iamaiistudio) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-266#portrait-266)** · [Original post](https://x.com/iamaiistudio/status/2069961089719353505)
 
@@ -1240,7 +1304,7 @@ Quality: ultra-realistic, analog film character, gentle grain, slight softness, 
 ```
 
 <a id="portrait-267"></a>
-### 353. Lantern Hiker Studio Portrait
+### 365. Lantern Hiker Studio Portrait
 
 by [@iamaiistudio](https://x.com/iamaiistudio) · 1:2 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-267#portrait-267)** · [Original post](https://x.com/iamaiistudio/status/2069812774277087740)
 
@@ -1253,7 +1317,7 @@ by [@iamaiistudio](https://x.com/iamaiistudio) · 1:2 · **[▶ Run on APIKO](ht
 ```
 
 <a id="portrait-268"></a>
-### 354. Monochrome Studio Portrait Grid
+### 366. Monochrome Studio Portrait Grid
 
 by [@harboriis](https://x.com/harboriis) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-268#portrait-268)** · [Original post](https://x.com/harboriis/status/2071068008341262538)
 
@@ -1270,7 +1334,7 @@ Shot on an 85mm full frame lens at f/2.2, shallow depth of field, soft editorial
 ```
 
 <a id="portrait-269"></a>
-### 355. Coastal Daydream Film Portrait
+### 367. Coastal Daydream Film Portrait
 
 by [@mehvishs25](https://x.com/mehvishs25) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-269#portrait-269)** · [Original post](https://x.com/mehvishs25/status/2071043508346183695)
 
@@ -1292,7 +1356,7 @@ no ultra-clean digital sharpness, no CGI appearance, no beauty-retouching, no fa
 ```
 
 <a id="portrait-270"></a>
-### 356. Moody GQ Beach Cover
+### 368. Moody GQ Beach Cover
 
 by [@iamaiistudio](https://x.com/iamaiistudio) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-270#portrait-270)** · [Original post](https://x.com/iamaiistudio/status/2071772854908326260)
 
@@ -1305,7 +1369,7 @@ Cinematic GQ Style magazine cover — male model with a dark beard and messy cur
 ```
 
 <a id="portrait-271"></a>
-### 357. Chrome Visor Side Profile
+### 369. Chrome Visor Side Profile
 
 by [@iamaiistudio](https://x.com/iamaiistudio) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-271#portrait-271)** · [Original post](https://x.com/iamaiistudio/status/2071712457262080034)
 
@@ -1315,6 +1379,107 @@ by [@iamaiistudio](https://x.com/iamaiistudio) · 3:4 · **[▶ Run on APIKO](ht
 
 ```text
 Photorealistic sci-fi portrait, young woman in left-facing side profile, dressed in a mirror-finish chrome-blue jacket and a futuristic helmet with a wide glossy visor obscuring her eyes. Helmet features smooth curves, white trim, clear side panels with subtle tech detailing. Visor has a cool blue reflective sheen, cyberpunk meets space-age fashion. Clean, minimal framing against a gradient blue backdrop. Cinematic studio lighting, high contrast, mirror-like reflections across jacket and helmet surfaces. Razor-sharp detail on facial features and material textures, slight bokeh, 8K resolution, hyper-realistic editorial aesthetic.
+```
+
+<a id="portrait-272"></a>
+### 370. Japanese Film Bus Window Seat Portrait
+
+by [@BubbleBrain](https://x.com/BubbleBrain) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-272#portrait-272)** · [Original post](https://x.com/BubbleBrain/status/2047594078695518338)
+
+<a href="https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-272#portrait-272"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/portrait-272.webp" width="320" alt="Japanese Film Bus Window Seat Portrait – GPT Image 2"></a>
+
+**Prompt:**
+
+```text
+Japanese negative film aesthetic, bus window seat, soft daylight streaming in, slight overexposure highlights on face and window edges, low contrast, muted faded colors, subtle grain  subject leaning lightly against window, head tilted slightly, direct or soft gaze toward camera, calm expression, natural posture  moving light patterns on skin, reflections and glass distortions, imperfect framing, quiet drifting mood, nostalgic everyday realism --2:3
+```
+
+<a id="portrait-273"></a>
+### 371. Cool-Toned Indoor Mirror Reflection Fashion Portrait
+
+by [@BubbleBrain](https://x.com/BubbleBrain) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-273#portrait-273)** · [Original post](https://x.com/BubbleBrain/status/2046900795229217063)
+
+<a href="https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-273#portrait-273"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/portrait-273.webp" width="320" alt="Cool-Toned Indoor Mirror Reflection Fashion Portrait – GPT Image 2"></a>
+
+**Prompt:**
+
+```text
+Stunningly beautiful woman with a cool, aloof atmospheric vibe, exquisite and refined facial features, cold and glamorous high-end face, long flowing hair, graceful and alluring figure, (character features completely locked and consistent) Scene: Indoor space with mirrors (bathroom or mirrored wall), multiple reflections, layered depth in the space Pose: Standing in front of the mirror, one hand lightly touching the mirror surface or resting on the countertop, body slightly angled, head gently turned toward the camera Expression: Calm and emotionless, with a hint of cold indifference and detachment Camera angle: Low angle or slight side angle shot, with the mirror reflection clearly visible in the frame Lighting: Cool white light as the main source, with localized shadows, emphasizing structural contours and three-dimensionality Style: High-end fashion editorial, subtle film grain, low contrast Details: Delicately realistic skin texture, clear yet softly layered and slightly blurred mirror reflections Atmosphere: Restrained, rational, distant, with a touch of surreal unreality Quality: Ultra-sharp 8K, extreme details, cinematic lighting and shadows, beautiful depth-of-field bokeh
+```
+
+<a id="portrait-274"></a>
+### 372. Summer Afternoon Window Ice Cream Film Portrait
+
+by [@BubbleBrain](https://x.com/BubbleBrain) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-274#portrait-274)** · [Original post](https://x.com/BubbleBrain/status/2047507039417696486)
+
+<a href="https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-274#portrait-274"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/portrait-274.webp" width="320" alt="Summer Afternoon Window Ice Cream Film Portrait – GPT Image 2"></a>
+
+**Prompt:**
+
+```text
+Japanese negative film aesthetic, quiet summer afternoon, natural candid moment, soft sunlight through window, slight overexposure highlights, low contrast but rich tonal layers, muted and slightly faded colors, gentle warm skin tone, realistic texture without retouching, subtle film grain, a young beautiful japanese girl is sitting casually on floor near window, legs loosely folded, eating ice cream, relaxed unfocused gaze, light curtain moving with breeze, imperfect composition, quiet and distant mood, “memory-like realism”， --ar 2:3
+```
+
+<a id="portrait-275"></a>
+### 373. Golden-Hour Boy Kicking Giant Foreground Soccer Ball
+
+by [@ShamiWeb3](https://x.com/ShamiWeb3) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-275#portrait-275)** · [Original post](https://x.com/ShamiWeb3/status/2048287581868302683)
+
+<a href="https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-275#portrait-275"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/portrait-275.webp" width="480" alt="Golden-Hour Boy Kicking Giant Foreground Soccer Ball – GPT Image 2"></a>
+
+**Prompt:**
+
+```text
+A dramatic cinematic action shot of a 12-year-old boy with messy dark hair powerfully kicking a soccer ball on a green grass stadium field at golden hour sunset. The soccer ball is massively oversized and zoomed-in in the foreground, dominating the lower part of the frame like viral "giant object" photos, extremely detailed texture, black and white panels, sharp focus. The boy is captured mid-kick with his right leg extended, dirt and grass particles flying dramatically. He wears a crisp white t-shirt with bold black text "GPT IMAGE 2.0" printed on the chest, black athletic shorts, white socks with black stripes. Dynamic low-angle perspective, vibrant saturated colors, ultra-sharp clarity, high contrast, cinematic lighting with warm golden sun rays breaking through dramatic clouds, shallow depth of field, 8k photorealistic, hyper-detailed, National Geographic style --ar 3:4 --stylize 250 --v 6
+```
+
+<a id="portrait-276"></a>
+### 374. Moody Stormy Portrait With Vultures and Ravens
+
+by [@jzaib4269](https://x.com/jzaib4269) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-276#portrait-276)** · [Original post](https://x.com/jzaib4269/status/2048949396222489081)
+
+<a href="https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-276#portrait-276"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/portrait-276.webp" width="320" alt="Moody Stormy Portrait With Vultures and Ravens – GPT Image 2"></a>
+
+**Prompt:**
+
+```text
+A highly detailed cinematic portrait of a handsome {argument name="ethnicity" default="South Asian"} man in his late 20s or early 30s, sitting on a metal railing with a soccer goal net behind him. He has sharp facial features, dark styled hair, light stubble, and intense dark eyes. He is wearing a {argument name="clothing" default="black zip-up hoodie, black sweatpants, and white speckled sneakers"}. His hands are clasped together resting on his knees as he looks directly at the viewer with a confident, slightly brooding expression.
+
+He is surrounded by a dramatic flock of large black vultures and ravens. Some vultures are flying with wings spread in a dark stormy sky, while others are perched on the railing and goalpost near him. The atmosphere is {argument name="atmosphere" default="dark, moody, and cinematic"} with heavy storm clouds, dramatic lighting, and a mysterious, powerful vibe. High contrast, moody color grading, ultra-realistic, photorealistic, epic composition, dark fantasy aesthetic.
+```
+
+<a id="portrait-277"></a>
+### 375. Red-Haired Woman With Match and Birthday Cake
+
+by [@mizq06](https://x.com/mizq06) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-277#portrait-277)** · [Original post](https://x.com/mizq06/status/2049189070732157408)
+
+<a href="https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-277#portrait-277"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/portrait-277.webp" width="320" alt="Red-Haired Woman With Match and Birthday Cake – GPT Image 2"></a>
+
+**Prompt:**
+
+```text
+{
+  "prompt": "A woman with long red hair crouching in a minimalist studio setting with a soft pink background. She is wearing a fitted black dress and black high heels. She holds a lit match in one hand, looking at it thoughtfully, while a small decorated cake with a single lit candle sits on the floor in front of her. The lighting is soft and warm, casting gentle highlights and subtle shadows, creating a moody, editorial atmosphere.",
+  "style": "editorial fashion photography, minimalist, moody",
+  "lighting": "soft studio lighting with warm tones, subtle shadows",
+  "environment": "clean studio backdrop, pastel pink background",
+  "camera": "portrait composition, sharp focus, shallow depth of field"
+}
+```
+
+<a id="portrait-278"></a>
+### 376. Light Pink Song Dynasty Hanfu Courtyard Portrait
+
+by [@Shinning1010](https://x.com/Shinning1010) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-278#portrait-278)** · [Original post](https://x.com/Shinning1010/status/2049013833021145235)
+
+<a href="https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-278#portrait-278"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/portrait-278.webp" width="320" alt="Light Pink Song Dynasty Hanfu Courtyard Portrait – GPT Image 2"></a>
+
+**Prompt:**
+
+```text
+👇🏼
+
+An 18-year-old Chinese Internet celebrity beauty, with a model figure, exquisite facial features, cold and sweet temperament, wearing elegant light pink Song Dynasty Hanfu, exquisite clothing details, with ancient-style buns, exquisite hairpin headdresses and embroidered shoes. The whole body stands in the front, with a natural and elegant posture, slightly showing the curve of the body. The scene is a beautiful ancient-style courtyard, with flowers and trees, cloisters and soft light and shadow. The picture is a high-quality ultra-realistic photography style, the characters are clear, the skin is delicate, the whole is aesthetic and high-end, and the 9:16 vertical composition.
 ```
 
 [← Back to the README](../README.md)

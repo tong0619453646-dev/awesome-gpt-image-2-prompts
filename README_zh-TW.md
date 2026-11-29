@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2-prompts"><img src="assets/banner.jpg" alt="Awesome GPT Image 2 提示詞" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-874_cases-111111)](README_zh-TW.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-908_cases-111111)](README_zh-TW.md#menu)
 [![Try GPT Image 2 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2-on_APIKO-4F46E5)](https://apiko.app/zh-tw/models/gpt-image-2?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2-prompts&utm_content=model_try)
 [![GPT Image 2 API docs](https://img.shields.io/badge/GPT_Image_2-API_docs-111111)](https://apiko.app/zh-tw/docs/api-manual/image-series/gpt-image-2/gpt-image-2-image-generation?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2-prompts&utm_content=docs)
 
@@ -11,6 +11,7 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](README_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-Current-111111)](README_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](README_ko.md)
+[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](README_ja.md)
 
 </div>
 
@@ -19,7 +20,7 @@
 <a id="introduction"></a>
 ## 🌟 簡介
 
-**GPT Image 2 提示詞：874 條可直接複製的免費提示詞，附成圖，涵蓋廣告、角色、電商、人像、海報與 UI。**
+**GPT Image 2 提示詞：908 條可直接複製的免費提示詞，附成圖，涵蓋廣告、角色、電商、人像、海報與 UI。**
 
 附成圖的 GPT Image 2 提示詞，分成七大類。複製一條，或直接送到模型頁執行。
 
@@ -84,13 +85,13 @@ done
 ## 📑 目錄
 
 - [⭐ 精選](#featured) (6)
-- [📣 廣告](prompts/ad-creative_zh-TW.md) (52) — 行銷海報、產品廣告與品牌板，標題、標語和價格文字直接寫進提示詞。
-- [🧩 角色](prompts/character_zh-TW.md) (29) — 角色設定表、遊戲主視覺與動漫卡牌，讓同一個造型在不同姿勢和畫格裡維持一致。
-- [🛍️ 電商](prompts/ecommerce_zh-TW.md) (33) — 商品主圖、棚拍圖與詳情資訊圖，也有同一件商品的廣告分鏡。
-- [📷 人像](prompts/portrait_zh-TW.md) (243) — 雜誌大片、自拍、底片質感、偶像九宮格與二次元頭像，多數寫明了相機或光線風格。
-- [🪧 海報](prompts/poster_zh-TW.md) (323) — 旅遊、電影、美食與星座海報，以及資訊圖和拼貼，版面和字體就是設計本身。
-- [🖥️ UI](prompts/ui_zh-TW.md) (116) — 介面截圖、品牌板、分鏡與資訊圖，都由附標註的分區拼成。
-- [🆚 對比測試](prompts/comparison_zh-TW.md) (78) — 並排的提示詞測試與細節展示，另有分鏡表和截圖仿製。
+- [📣 廣告](prompts/ad-creative_zh-TW.md) (54) — 行銷海報、產品廣告與品牌板，標題、標語和價格文字直接寫進提示詞。
+- [🧩 角色](prompts/character_zh-TW.md) (33) — 角色設定表、遊戲主視覺與動漫卡牌，讓同一個造型在不同姿勢和畫格裡維持一致。
+- [🛍️ 電商](prompts/ecommerce_zh-TW.md) (39) — 商品主圖、棚拍圖與詳情資訊圖，也有同一件商品的廣告分鏡。
+- [📷 人像](prompts/portrait_zh-TW.md) (250) — 雜誌大片、自拍、底片質感、偶像九宮格與二次元頭像，多數寫明了相機或光線風格。
+- [🪧 海報](prompts/poster_zh-TW.md) (331) — 旅遊、電影、美食與星座海報，以及資訊圖和拼貼，版面和字體就是設計本身。
+- [🖥️ UI](prompts/ui_zh-TW.md) (122) — 介面截圖、品牌板、分鏡與資訊圖，都由附標註的分區拼成。
+- [🆚 對比測試](prompts/comparison_zh-TW.md) (79) — 並排的提示詞測試與細節展示，另有分鏡表和截圖仿製。
 - [❓ 常見問題](#faq)
 - [🔗 相關連結](#related)
 
@@ -124,7 +125,7 @@ A hyper-detailed cinematic isometric miniature city model of {argument name="lan
 ```
 
 <a id="poster-95"></a>
-### 443. 跨越兩個世紀的紐約電影海報
+### 462. 跨越兩個世紀的紐約電影海報
 
 作者 [@Shinning1010](https://x.com/Shinning1010) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-95#poster-95)** · [原帖](https://x.com/Shinning1010/status/2049460661109879022)
 
@@ -137,7 +138,7 @@ Create a cinematic 3:4 vertical poster of New York City that feels truly epic an
 ```
 
 <a id="poster-176"></a>
-### 521. 古文明微縮立體場景
+### 540. 古文明微縮立體場景
 
 作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-176#poster-176)** · [原帖](https://x.com/Naiknelofar788/status/2054221110372405534)
 
@@ -152,7 +153,7 @@ Soft cinematic lighting with warm natural sunlight from a nearby window, shallow
 ```
 
 <a id="ui-73"></a>
-### 738. 博物館爆炸組裝圖
+### 765. 博物館爆炸組裝圖
 
 作者 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-73#ui-73)** · [原帖](https://x.com/Gdgtify/status/2052498708521259162)
 
@@ -165,7 +166,7 @@ Soft cinematic lighting with warm natural sunlight from a nearby window, shallow
 ```
 
 <a id="character-16"></a>
-### 67. 風格化 3D 滑板角色
+### 69. 風格化 3D 滑板角色
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-16#character-16)** · [原帖](https://x.com/iamaiistudio/status/2062038112398954712)
 
@@ -202,13 +203,13 @@ Add stickers, embroidered patches, smiley pins, doodles, skate-culture details, 
 Aspect ratio: 4:5 vertical.
 ```
 
-- **[📣 查看「廣告」全部 52 則](prompts/ad-creative_zh-TW.md)**
-- **[🧩 查看「角色」全部 29 則](prompts/character_zh-TW.md)**
-- **[🛍️ 查看「電商」全部 33 則](prompts/ecommerce_zh-TW.md)**
-- **[📷 查看「人像」全部 243 則](prompts/portrait_zh-TW.md)**
-- **[🪧 查看「海報」全部 323 則](prompts/poster_zh-TW.md)**
-- **[🖥️ 查看「UI」全部 116 則](prompts/ui_zh-TW.md)**
-- **[🆚 查看「對比測試」全部 78 則](prompts/comparison_zh-TW.md)**
+- **[📣 查看「廣告」全部 54 則](prompts/ad-creative_zh-TW.md)**
+- **[🧩 查看「角色」全部 33 則](prompts/character_zh-TW.md)**
+- **[🛍️ 查看「電商」全部 39 則](prompts/ecommerce_zh-TW.md)**
+- **[📷 查看「人像」全部 250 則](prompts/portrait_zh-TW.md)**
+- **[🪧 查看「海報」全部 331 則](prompts/poster_zh-TW.md)**
+- **[🖥️ 查看「UI」全部 122 則](prompts/ui_zh-TW.md)**
+- **[🆚 查看「對比測試」全部 79 則](prompts/comparison_zh-TW.md)**
 
 <a id="faq"></a>
 ## ❓ 常見問題

@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-874_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-908_cases-111111)](../README_ko.md#menu)
 [![Try GPT Image 2 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2-on_APIKO-4F46E5)](https://apiko.app/ko/models/gpt-image-2?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2-prompts&utm_content=model_try)
 [![GPT Image 2 API docs](https://img.shields.io/badge/GPT_Image_2-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2/gpt-image-2-image-generation?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2-prompts&utm_content=docs)
 
@@ -11,12 +11,13 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](ad-creative_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](ad-creative_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-Current-111111)](ad-creative_ko.md)
+[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](ad-creative_ja.md)
 
 </div>
 
 # 📣 광고 · Awesome GPT Image 2 프롬프트
 
-[← README로 돌아가기](../README_ko.md) · 이 페이지에 52개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
+[← README로 돌아가기](../README_ko.md) · 이 페이지에 54개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
 
 > 캠페인 포스터, 제품 광고, 브랜드 보드. 헤드라인과 슬로건, 가격 문구까지 프롬프트에 적습니다.
 
@@ -72,6 +73,8 @@
 - [기념비적 타임피스 패션 광고](#ad-creative-52)
 - [두들 이스케이프 스튜디오 스프린트](#ad-creative-53)
 - [지하철 CCTV 스릴러 프레임](#ad-creative-54)
+- [초대형 조각 선글라스 패션 광고](#ad-creative-55)
+- [초대형 레드 립스틱 럭셔리 뷰티 광고](#ad-creative-56)
 
 <a id="ad-creative-01"></a>
 ### 1. 일본풍 4분할 디지털 광고 배너
@@ -1583,6 +1586,32 @@ A secondary zoomed-in facial recognition panel in one corner
 Minimal technical HUD elements and surveillance graphics
 Lighting should be cold and fluorescent, typical of a modern subway station, with realistic reflections on the metallic escalator surfaces and polished handrails. Keep the surrounding crowd slightly blurred while the subject remains sharp and in focus.
 Overall mood: high-end documentary surveillance thriller, ultra-photorealistic, cinematic composition, realistic skin textures, natural crowd behavior, detailed environmental reflections, and professional movie-grade realism.
+```
+
+<a id="ad-creative-55"></a>
+### 53. 초대형 조각 선글라스 패션 광고
+
+작성자 [@AIwithSynthia](https://x.com/AIwithSynthia) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-55#ad-creative-55)** · [원본 게시물](https://x.com/AIwithSynthia/status/2047700936605479334)
+
+<a href="https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-55#ad-creative-55"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/ad-creative-55.webp" width="480" alt="초대형 조각 선글라스 패션 광고 – GPT Image 2"></a>
+
+**프롬프트:**
+
+```text
+Avant-garde fashion advertisement, oversized futuristic sunglasses positioned like sculpture, model casually seated on the frame as if furniture, giant word "VISION" behind in bold white typography, powder blue studio background, reflective floor, luxury eyewear campaign aesthetic, ultra-clean layout, editorial magazine styling, 1:1
+```
+
+<a id="ad-creative-56"></a>
+### 54. 초대형 레드 립스틱 럭셔리 뷰티 광고
+
+작성자 [@AIwithkhan](https://x.com/AIwithkhan) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-56#ad-creative-56)** · [원본 게시물](https://x.com/AIwithkhan/status/2048417098138059174)
+
+<a href="https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-56#ad-creative-56"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/ad-creative-56.webp" width="480" alt="초대형 레드 립스틱 럭셔리 뷰티 광고 – GPT Image 2"></a>
+
+**프롬프트:**
+
+```text
+Avant-garde luxury beauty campaign, oversized sculptural red lipstick posed as monumental pedestal, elegant female model standing atop the lipstick bullet in a dramatic black asymmetrical evening gown with thigh-high slit, one hand on hip in powerful couture pose, giant word “BOLD” in oversized black serif typography behind, monochrome crimson studio backdrop, glossy reflective floor, ultra-clean fashion editorial composition, cinematic luxury beauty advertising lighting, high contrast, museum-like minimalism, premium campaign aesthetic, 1:1
 ```
 
 [← README로 돌아가기](../README_ko.md)

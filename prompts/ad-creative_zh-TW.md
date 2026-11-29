@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2 提示詞" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-874_cases-111111)](../README_zh-TW.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-908_cases-111111)](../README_zh-TW.md#menu)
 [![Try GPT Image 2 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2-on_APIKO-4F46E5)](https://apiko.app/zh-tw/models/gpt-image-2?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2-prompts&utm_content=model_try)
 [![GPT Image 2 API docs](https://img.shields.io/badge/GPT_Image_2-API_docs-111111)](https://apiko.app/zh-tw/docs/api-manual/image-series/gpt-image-2/gpt-image-2-image-generation?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2-prompts&utm_content=docs)
 
@@ -11,12 +11,13 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](ad-creative_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-Current-111111)](ad-creative_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](ad-creative_ko.md)
+[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](ad-creative_ja.md)
 
 </div>
 
 # 📣 廣告 · Awesome GPT Image 2 提示詞
 
-[← 回到 README](../README_zh-TW.md) · 本頁共 52 則。提示詞保持原文，未翻譯。
+[← 回到 README](../README_zh-TW.md) · 本頁共 54 則。提示詞保持原文，未翻譯。
 
 > 行銷海報、產品廣告與品牌板，標題、標語和價格文字直接寫進提示詞。
 
@@ -72,6 +73,8 @@
 - [紀念碑感時計時尚廣告](#ad-creative-52)
 - [塗鴉逃脫工作室衝刺](#ad-creative-53)
 - [地鐵 CCTV 驚悚畫面](#ad-creative-54)
+- [巨型雕塑墨鏡時尚廣告](#ad-creative-55)
+- [巨型紅唇膏奢華美妝廣告](#ad-creative-56)
 
 <a id="ad-creative-01"></a>
 ### 1. 日系四宮格數位廣告橫幅
@@ -1583,6 +1586,32 @@ A secondary zoomed-in facial recognition panel in one corner
 Minimal technical HUD elements and surveillance graphics
 Lighting should be cold and fluorescent, typical of a modern subway station, with realistic reflections on the metallic escalator surfaces and polished handrails. Keep the surrounding crowd slightly blurred while the subject remains sharp and in focus.
 Overall mood: high-end documentary surveillance thriller, ultra-photorealistic, cinematic composition, realistic skin textures, natural crowd behavior, detailed environmental reflections, and professional movie-grade realism.
+```
+
+<a id="ad-creative-55"></a>
+### 53. 巨型雕塑墨鏡時尚廣告
+
+作者 [@AIwithSynthia](https://x.com/AIwithSynthia) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-55#ad-creative-55)** · [原帖](https://x.com/AIwithSynthia/status/2047700936605479334)
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-55#ad-creative-55"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/ad-creative-55.webp" width="480" alt="巨型雕塑墨鏡時尚廣告 – GPT Image 2"></a>
+
+**提示詞:**
+
+```text
+Avant-garde fashion advertisement, oversized futuristic sunglasses positioned like sculpture, model casually seated on the frame as if furniture, giant word "VISION" behind in bold white typography, powder blue studio background, reflective floor, luxury eyewear campaign aesthetic, ultra-clean layout, editorial magazine styling, 1:1
+```
+
+<a id="ad-creative-56"></a>
+### 54. 巨型紅唇膏奢華美妝廣告
+
+作者 [@AIwithkhan](https://x.com/AIwithkhan) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-56#ad-creative-56)** · [原帖](https://x.com/AIwithkhan/status/2048417098138059174)
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-56#ad-creative-56"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/ad-creative-56.webp" width="480" alt="巨型紅唇膏奢華美妝廣告 – GPT Image 2"></a>
+
+**提示詞:**
+
+```text
+Avant-garde luxury beauty campaign, oversized sculptural red lipstick posed as monumental pedestal, elegant female model standing atop the lipstick bullet in a dramatic black asymmetrical evening gown with thigh-high slit, one hand on hip in powerful couture pose, giant word “BOLD” in oversized black serif typography behind, monochrome crimson studio backdrop, glossy reflective floor, ultra-clean fashion editorial composition, cinematic luxury beauty advertising lighting, high contrast, museum-like minimalism, premium campaign aesthetic, 1:1
 ```
 
 [← 回到 README](../README_zh-TW.md)

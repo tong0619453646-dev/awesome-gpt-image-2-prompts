@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2 提示词" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-874_cases-111111)](../README_zh-CN.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-908_cases-111111)](../README_zh-CN.md#menu)
 [![Try GPT Image 2 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2-on_APIKO-4F46E5)](https://apiko.app/zh/models/gpt-image-2?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2-prompts&utm_content=model_try)
 [![GPT Image 2 API docs](https://img.shields.io/badge/GPT_Image_2-API_docs-111111)](https://apiko.app/zh/docs/api-manual/image-series/gpt-image-2/gpt-image-2-image-generation?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2-prompts&utm_content=docs)
 
@@ -11,12 +11,13 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Current-111111)](character_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](character_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](character_ko.md)
+[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](character_ja.md)
 
 </div>
 
 # 🧩 角色 · Awesome GPT Image 2 提示词
 
-[← 返回 README](../README_zh-CN.md) · 本页共 29 条。提示词保持原文，未翻译。
+[← 返回 README](../README_zh-CN.md) · 本页共 33 条。提示词保持原文，未翻译。
 
 > 角色设定表、游戏主视觉和动漫卡牌，让同一个形象在不同姿势和画格里保持一致。
 
@@ -49,9 +50,13 @@
 - [90年代动漫叛逆肖像](#character-29)
 - [世界杯摇头公仔人偶](#character-30)
 - [钻石牙饰夸张公仔](#character-31)
+- [街头人像与卡通涂鸦混合媒介](#character-32)
+- [3D 法国女学生游戏角色设定表](#character-33)
+- [粗线条手绘可爱贴纸风插画](#character-34)
+- [实拍图转真实动画剧照截图](#character-35)
 
 <a id="character-01"></a>
-### 53. 乐高足球收藏人偶
+### 55. 乐高足球收藏人偶
 
 作者 [@ChillaiKalan__](https://x.com/ChillaiKalan__) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-01#character-01)** · [原帖](https://x.com/ChillaiKalan__/status/2068717001145778630)
 
@@ -66,7 +71,7 @@ A highly detailed collectible toy figure inspired by a LEGO-style minifigure, st
 ```
 
 <a id="character-02"></a>
-### 54. 女神异闻录角色设定卡
+### 56. 女神异闻录角色设定卡
 
 作者 [@iamrednightS](https://x.com/iamrednightS) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-02#character-02)** · [原帖](https://x.com/iamrednightS/status/2045075682837836265)
 
@@ -83,7 +88,7 @@ A highly detailed collectible toy figure inspired by a LEGO-style minifigure, st
 ```
 
 <a id="character-03"></a>
-### 55. 美少女游戏角色介绍页
+### 57. 美少女游戏角色介绍页
 
 作者 [@09lyco](https://x.com/09lyco) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-03#character-03)** · [原帖](https://x.com/09lyco/status/2045281845391323175)
 
@@ -106,7 +111,7 @@ A highly detailed collectible toy figure inspired by a LEGO-style minifigure, st
 ```
 
 <a id="character-04"></a>
-### 56. 官方角色设定表（日式）
+### 58. 官方角色设定表（日式）
 
 作者 [@Toshi_nyaruo_AI](https://x.com/Toshi_nyaruo_AI) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-04#character-04)** · [原帖](https://x.com/Toshi_nyaruo_AI/status/2045025277538107420)
 
@@ -126,7 +131,7 @@ A highly detailed collectible toy figure inspired by a LEGO-style minifigure, st
 ```
 
 <a id="character-06"></a>
-### 57. 圣斗士黄金圣斗士卡牌墙
+### 59. 圣斗士黄金圣斗士卡牌墙
 
 作者 [@songguoxiansen](https://x.com/songguoxiansen) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-06#character-06)** · [原帖](https://x.com/songguoxiansen/status/2046476566537080849)
 
@@ -139,7 +144,7 @@ A highly detailed collectible toy figure inspired by a LEGO-style minifigure, st
 ```
 
 <a id="character-07"></a>
-### 58. 混沌笔记隐藏面容角色图
+### 60. 混沌笔记隐藏面容角色图
 
 作者 [@loglogrog](https://x.com/loglogrog) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-07#character-07)** · [原帖](https://x.com/loglogrog/status/2046448773162033240)
 
@@ -186,7 +191,7 @@ A highly detailed collectible toy figure inspired by a LEGO-style minifigure, st
 ```
 
 <a id="character-08"></a>
-### 59. 动漫武打对决插画
+### 61. 动漫武打对决插画
 
 作者 [@Tanemomi_Ver2](https://x.com/Tanemomi_Ver2) · 5:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-08#character-08)** · [原帖](https://x.com/Tanemomi_Ver2/status/2046063806846214265)
 
@@ -199,7 +204,7 @@ An anime-style illustration of a {argument name="action type" default="high-impa
 ```
 
 <a id="character-09"></a>
-### 60. GTA 6 班加罗尔花市场景
+### 62. GTA 6 班加罗尔花市场景
 
 作者 [@ismajc](https://x.com/ismajc) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-09#character-09)** · [原帖](https://x.com/ismajc/status/2048174302164394493)
 
@@ -212,7 +217,7 @@ An anime-style illustration of a {argument name="action type" default="high-impa
 ```
 
 <a id="character-10"></a>
-### 61. GTA 6 新宿酒吧场景
+### 63. GTA 6 新宿酒吧场景
 
 作者 [@ismajc](https://x.com/ismajc) · 5:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-10#character-10)** · [原帖](https://x.com/ismajc/status/2048166630933282995)
 
@@ -225,7 +230,7 @@ An anime-style illustration of a {argument name="action type" default="high-impa
 ```
 
 <a id="character-11"></a>
-### 62. 白猫计划中的埃莉诺
+### 64. 白猫计划中的埃莉诺
 
 作者 [@yume00112211](https://x.com/yume00112211) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-11#character-11)** · [原帖](https://x.com/yume00112211/status/2048309139013853421)
 
@@ -239,7 +244,7 @@ An anime-style illustration of a {argument name="action type" default="high-impa
 ```
 
 <a id="character-12"></a>
-### 63. 剪影拼贴角色主视觉海报
+### 65. 剪影拼贴角色主视觉海报
 
 作者 [@SimplyAnnisa](https://x.com/SimplyAnnisa) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-12#character-12)** · [原帖](https://x.com/SimplyAnnisa/status/2049468867106189319)
 
@@ -252,7 +257,7 @@ A character promotional poster titled “INPUT NAME,” designed in a unified ve
 ```
 
 <a id="character-13"></a>
-### 64. 电视剧题材像素游戏概念板
+### 66. 电视剧题材像素游戏概念板
 
 作者 [@sciencedegens](https://x.com/sciencedegens) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-13#character-13)** · [原帖](https://x.com/sciencedegens/status/2049359171594903856)
 
@@ -269,7 +274,7 @@ A character promotional poster titled “INPUT NAME,” designed in a unified ve
 ```
 
 <a id="character-14"></a>
-### 65. 折叠屏动漫壁纸：缤纷配色
+### 67. 折叠屏动漫壁纸：缤纷配色
 
 作者 [@THX-night](https://x.com/THX-night) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-14#character-14)** · [原帖](https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/issues/18)
 
@@ -282,7 +287,7 @@ A character promotional poster titled “INPUT NAME,” designed in a unified ve
 ```
 
 <a id="character-15"></a>
-### 66. 折叠屏动漫壁纸：暗黑冷调
+### 68. 折叠屏动漫壁纸：暗黑冷调
 
 作者 [@THX-night](https://x.com/THX-night) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-15#character-15)** · [原帖](https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/issues/19)
 
@@ -295,7 +300,7 @@ A character promotional poster titled “INPUT NAME,” designed in a unified ve
 ```
 
 <a id="character-16"></a>
-### 67. 风格化 3D 滑板角色
+### 69. 风格化 3D 滑板角色
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-16#character-16)** · [原帖](https://x.com/iamaiistudio/status/2062038112398954712)
 
@@ -333,7 +338,7 @@ Aspect ratio: 4:5 vertical.
 ```
 
 <a id="character-17"></a>
-### 68. 40K 动力装甲小队群像
+### 70. 40K 动力装甲小队群像
 
 作者 [@EvaGlitchAI](https://x.com/EvaGlitchAI) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-17#character-17)** · [原帖](https://x.com/EvaGlitchAI/status/2065204081363435604)
 
@@ -510,7 +515,7 @@ Do not use photorealism unless specifically requested.
 ```
 
 <a id="character-18"></a>
-### 69. 竖版角色概念设定表
+### 71. 竖版角色概念设定表
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-18#character-18)** · [原帖](https://x.com/iamaiistudio/status/2065118633198829601)
 
@@ -563,7 +568,7 @@ Ultra-detailed, 4K quality, glossy magazine finish, cinematic lighting, sharp fo
 ```
 
 <a id="character-19"></a>
-### 70. 3D 杂技跳跃杂志漫画
+### 72. 3D 杂技跳跃杂志漫画
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-19#character-19)** · [原帖](https://x.com/iamaiistudio/status/2065058228585844954)
 
@@ -598,7 +603,7 @@ Rendered in C4D or Blender: stylized soft-sculpture aesthetic, matte clay finish
 ```
 
 <a id="character-21"></a>
-### 71. 超现实卡通肖像模板
+### 73. 超现实卡通肖像模板
 
 作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-21#character-21)** · [原帖](https://x.com/Goodmanprotocol/status/2066048157805629937)
 
@@ -615,7 +620,7 @@ Vertical bizarre flat cartoon portrait of [SUBJECT from the attached photo] with
 ```
 
 <a id="character-22"></a>
-### 72. 韩式舞蹈动作分解表
+### 74. 韩式舞蹈动作分解表
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-22#character-22)** · [原帖](https://x.com/iamaiistudio/status/2066659127485718574)
 
@@ -655,7 +660,7 @@ no cluttered backgrounds
 ```
 
 <a id="character-23"></a>
-### 73. 辉光档案官角色海报
+### 75. 辉光档案官角色海报
 
 作者 [@92digitalartArt](https://x.com/92digitalartArt) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-23#character-23)** · [原帖](https://x.com/92digitalartArt/status/2066558474650095890)
 
@@ -671,7 +676,7 @@ human-like alien, humanoid face, eyes, nose, mouth, jaw, blue-skinned human, elf
 ```
 
 <a id="character-24"></a>
-### 74. 视觉小说角色档案页
+### 76. 视觉小说角色档案页
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-24#character-24)** · [原帖](https://x.com/iamaiistudio/status/2067308176715001944)
 
@@ -692,7 +697,7 @@ Catchphrase: "(line here)"
 ```
 
 <a id="character-25"></a>
-### 75. 中世纪炼金术士角色设定页
+### 77. 中世纪炼金术士角色设定页
 
 作者 [@itsPixieVerse](https://x.com/itsPixieVerse) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-25#character-25)** · [原帖](https://x.com/itsPixieVerse/status/2067750004178215241)
 
@@ -733,7 +738,7 @@ Ensure complete character and costume consistency across all sections. The Hero 
 ```
 
 <a id="character-26"></a>
-### 76. Pixar 香蕉英雄角色
+### 78. Pixar 香蕉英雄角色
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-26#character-26)** · [原帖](https://x.com/iamaiistudio/status/2068003049600380972)
 
@@ -746,7 +751,7 @@ Pixar-style 3D animated banana character, single fruit brought to life. A charis
 ```
 
 <a id="character-27"></a>
-### 77. 粉彩卡哇伊动物伙伴
+### 79. 粉彩卡哇伊动物伙伴
 
 作者 [@Taaruk_](https://x.com/Taaruk_) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-27#character-27)** · [原帖](https://x.com/Taaruk_/status/2068351521016955098)
 
@@ -759,7 +764,7 @@ Cute minimalist pastel doodle illustration, kawaii character standing side-by-si
 ```
 
 <a id="character-28"></a>
-### 78. 温馨生活贴纸九宫格
+### 80. 温馨生活贴纸九宫格
 
 作者 [@RuzainaMeer](https://x.com/RuzainaMeer) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-28#character-28)** · [原帖](https://x.com/RuzainaMeer/status/2071097968846057649)
 
@@ -782,7 +787,7 @@ Consistent character design across all panels. Soft lineart, warm skin tone, exp
 ```
 
 <a id="character-29"></a>
-### 79. 90年代动漫叛逆肖像
+### 81. 90年代动漫叛逆肖像
 
 作者 [@oggii_0](https://x.com/oggii_0) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-29#character-29)** · [原帖](https://x.com/oggii_0/status/2071084089084613037)
 
@@ -801,7 +806,7 @@ Preserve the person's key facial features and likeness from the original photo, 
 ```
 
 <a id="character-30"></a>
-### 80. 世界杯摇头公仔人偶
+### 82. 世界杯摇头公仔人偶
 
 作者 [@SaasJunctionHQ](https://x.com/SaasJunctionHQ) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-30#character-30)** · [原帖](https://x.com/SaasJunctionHQ/status/2070943717238919211)
 
@@ -837,7 +842,7 @@ Format
 ```
 
 <a id="character-31"></a>
-### 81. 钻石牙饰夸张公仔
+### 83. 钻石牙饰夸张公仔
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-31#character-31)** · [原帖](https://x.com/iamaiistudio/status/2071470936973533271)
 
@@ -859,6 +864,74 @@ Outfit: Match exactly what they wear in [REFERENCE IMAGE]. Fabrics rendered with
 Setting: Clean solid vibrant blue backdrop, soft front-facing softbox lighting. No backlighting, no rim light. Diamonds are the brightest focal points in the frame.
 
 Render: Octane Render quality, cinematic 8K, sharp edges, masterpiece level, no text or watermarks, 4:5 aspect ratio.
+```
+
+<a id="character-32"></a>
+### 84. 街头人像与卡通涂鸦混合媒介
+
+作者 [@Sheldon056](https://x.com/Sheldon056) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-32#character-32)** · [原帖](https://x.com/Sheldon056/status/2047991391763243032)
+
+<a href="https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-32#character-32"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/character-32.webp" width="320" alt="街头人像与卡通涂鸦混合媒介 – GPT Image 2"></a>
+
+**提示词:**
+
+```text
+Full-body fashion editorial shot of a confident young person model sitting casually on a concrete ledge, legs slightly apart, one arm resting on knee, the other relaxed, looking straight at camera with a calm dominant expression.
+
+Wearing a light denim jacket over a plain white t-shirt, neutral shorts, bright socks, and modern sneakers. Clean styling, natural pose, wind slightly moving hair and fabric.
+
+Beside and partially interacting with a stylized cartoon [ANIMAL], positioned naturally as if sharing the same space.
+
+The [ANIMAL] is illustrated in bold cartoon style with thick black outlines, vibrant neon color palette (blue, green, yellow accents), exaggerated proportions, expressive features, playful yet powerful presence.
+
+Background: bright outdoor urban setting with clear blue sky, soft clouds, sunlit concrete textures, strong natural daylight, crisp shadows.
+
+Fusion of hyper-realistic photography and graphic illustration, seamless integration between subject and cartoon.
+
+Add graphic overlay elements: doodle arrows, scribbles, abstract shapes, comic-style symbols, dynamic motion lines.
+
+High contrast, HDR lighting, sharp focus, fashion editorial composition, surreal mixed-media aesthetic, ultra-detailed, 8k resolution.
+```
+
+<a id="character-33"></a>
+### 85. 3D 法国女学生游戏角色设定表
+
+作者 [@OlivioSarikas](https://x.com/OlivioSarikas) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-33#character-33)** · [原帖](https://x.com/OlivioSarikas/status/2048353349960085692)
+
+<a href="https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-33#character-33"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/character-33.webp" width="480" alt="3D 法国女学生游戏角色设定表 – GPT Image 2"></a>
+
+**提示词:**
+
+```text
+a highly detailed 3D gaming character sheet,   
+- on the left side a beautiful female french student ,  head front view + side view, assesoire samples, character front view and back viere,   
+- on the right side details about her: name, age, job, city, size, weight, character descritpion, hobbies, streghts, weaknesses, backstory,
+```
+
+<a id="character-34"></a>
+### 86. 粗线条手绘可爱贴纸风插画
+
+作者 [@aleenaamiir](https://x.com/aleenaamiir) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-34#character-34)** · [原帖](https://x.com/aleenaamiir/status/2048702250856694031)
+
+<a href="https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-34#character-34"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/character-34.webp" width="480" alt="粗线条手绘可爱贴纸风插画 – GPT Image 2"></a>
+
+**提示词:**
+
+```text
+Hand-drawn sticker-style illustration of [Subject/Object], bold clean outlines, vibrant flat colors, expressive and cute design, slightly exaggerated features, fun and modern aesthetic, high contrast, playful personality, minimal but eye-catching
+```
+
+<a id="character-35"></a>
+### 87. 实拍图转真实动画剧照截图
+
+作者 [@Thereallo1026](https://x.com/Thereallo1026) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-35#character-35)** · [原帖](https://x.com/Thereallo1026/status/2044241997163311569)
+
+<a href="https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-35#character-35"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/character-35.webp" width="480" alt="实拍图转真实动画剧照截图 – GPT Image 2"></a>
+
+**提示词:**
+
+```text
+Show me the attached image as a snapshot from an actual anime
 ```
 
 [← 返回 README](../README_zh-CN.md)
