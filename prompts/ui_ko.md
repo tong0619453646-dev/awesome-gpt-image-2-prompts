@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-908_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-1036_cases-111111)](../README_ko.md#menu)
 [![Try GPT Image 2 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2-on_APIKO-4F46E5)](https://apiko.app/ko/models/gpt-image-2?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2-prompts&utm_content=model_try)
 [![GPT Image 2 API docs](https://img.shields.io/badge/GPT_Image_2-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2/gpt-image-2-image-generation?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2-prompts&utm_content=docs)
 
@@ -17,7 +17,7 @@
 
 # 🖥️ UI · Awesome GPT Image 2 프롬프트
 
-[← README로 돌아가기](../README_ko.md) · 이 페이지에 122개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
+[← README로 돌아가기](../README_ko.md) · 이 페이지에 127개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
 
 > 화면 캡처, 브랜드 보드, 스토리보드, 인포그래픽. 이름 붙인 패널을 이어 붙여 구성합니다.
 
@@ -143,9 +143,14 @@
 - [통일된 그리드의 브랜드 UI 아이콘 세트](#ui-137)
 - [16단계 안무 동작 순서 그레이스케일 시트](#ui-138)
 - [캐나다식 지중 열교환기(EAHX) 작동 원리 인포그래픽](#ui-139)
+- [실사 인물 품질 방어 네거티브 목록](#ui-140)
+- [미니멀 스튜디오 파스텔 핑크 원피스 화보](#ui-141)
+- [쇼핑몰 트윈룩 50% 세일 카메라 UI 셀피](#ui-142)
+- [사이버코어 감시 카메라 HUD 스트릿 화보](#ui-143)
+- [세계 9개 도시 여행 다이컷 스티커 시트](#ui-144)
 
 <a id="ui-01"></a>
-### 708. 중국 야생동물 인포그래픽
+### 831. 중국 야생동물 인포그래픽
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-01#ui-01)** · [원본 게시물](https://x.com/iamaiistudio/status/2068852226844664044)
 
@@ -160,7 +165,7 @@ Design a visually rich infographic about an endangered animal using Chinese text
 ```
 
 <a id="ui-03"></a>
-### 709. 손글씨 노트 사진
+### 832. 손글씨 노트 사진
 
 작성자 [@patrickassale](https://x.com/patrickassale) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-03#ui-03)** · [원본 게시물](https://x.com/patrickassale/status/2044569086013718958)
 
@@ -173,7 +178,7 @@ Amateur photo of an open notebook lying flat, filled with handwritten notes in b
 ```
 
 <a id="ui-04"></a>
-### 710. 송나라 소셜 미디어 피드
+### 833. 송나라 소셜 미디어 피드
 
 작성자 [@Panda20230902](https://x.com/Panda20230902) · 1:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-04#ui-04)** · [원본 게시물](https://x.com/Panda20230902/status/2045385588065313057)
 
@@ -186,7 +191,7 @@ Amateur photo of an open notebook lying flat, filled with handwritten notes in b
 ```
 
 <a id="ui-05"></a>
-### 711. 멀티 플랫폼 콘텐츠 스크린샷
+### 834. 멀티 플랫폼 콘텐츠 스크린샷
 
 작성자 [@MrLarus](https://x.com/MrLarus) · 1:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-05#ui-05)** · [원본 게시물](https://x.com/MrLarus/status/2045373105041007013)
 
@@ -202,7 +207,7 @@ Amateur photo of an open notebook lying flat, filled with handwritten notes in b
 ```
 
 <a id="ui-07"></a>
-### 712. 태조 이성계의 X 페이지
+### 835. 태조 이성계의 X 페이지
 
 작성자 [@SKA_Neotype](https://x.com/SKA_Neotype) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-07#ui-07)** · [원본 게시물](https://x.com/SKA_Neotype/status/2044637900978217334)
 
@@ -215,7 +220,7 @@ Amateur photo of an open notebook lying flat, filled with handwritten notes in b
 ```
 
 <a id="ui-08"></a>
-### 713. 스타일에서 UI 디자인 시스템으로
+### 836. 스타일에서 UI 디자인 시스템으로
 
 작성자 [@stark_nico99](https://x.com/stark_nico99) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-08#ui-08)** · [원본 게시물](https://x.com/stark_nico99/status/2045836554451706125)
 
@@ -228,7 +233,7 @@ Amateur photo of an open notebook lying flat, filled with handwritten notes in b
 ```
 
 <a id="ui-09"></a>
-### 714. 모모타로 해설 슬라이드
+### 837. 모모타로 해설 슬라이드
 
 작성자 [@yammamon](https://x.com/yammamon) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-09#ui-09)** · [원본 게시물](https://x.com/yammamon/status/2045778624092254603)
 
@@ -241,7 +246,7 @@ Amateur photo of an open notebook lying flat, filled with handwritten notes in b
 ```
 
 <a id="ui-10"></a>
-### 715. 박물관식 한푸 분해 인포그래픽
+### 838. 박물관식 한푸 분해 인포그래픽
 
 작성자 [@MrLarus](https://x.com/MrLarus) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-10#ui-10)** · [원본 게시물](https://x.com/MrLarus/status/2045504669401653414)
 
@@ -269,7 +274,7 @@ Amateur photo of an open notebook lying flat, filled with handwritten notes in b
 ```
 
 <a id="ui-11"></a>
-### 716. 손금 진단 리포트
+### 839. 손금 진단 리포트
 
 작성자 [@agi_aibusi](https://x.com/agi_aibusi) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-11#ui-11)** · [원본 게시물](https://x.com/agi_aibusi/status/2046530764871696750)
 
@@ -284,7 +289,7 @@ GPT-image-2でこの手相を診断して詳細な鑑定書を作って
 ```
 
 <a id="ui-12"></a>
-### 717. 서예 습자 교본 시트
+### 840. 서예 습자 교본 시트
 
 작성자 [@MrLarus](https://x.com/MrLarus) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-12#ui-12)** · [원본 게시물](https://x.com/MrLarus/status/2046510310253539764)
 
@@ -297,7 +302,7 @@ GPT-image-2でこの手相を診断して詳細な鑑定書を作って
 ```
 
 <a id="ui-13"></a>
-### 718. 돈키호테 프로모션 팝 포스터
+### 841. 돈키호테 프로모션 팝 포스터
 
 작성자 [@loglogrog](https://x.com/loglogrog) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-13#ui-13)** · [원본 게시물](https://x.com/loglogrog/status/2046437230127034774)
 
@@ -312,7 +317,7 @@ GPT Image 2を使って、OpenClawの情報を調べてドンキの広告ポッ�
 ```
 
 <a id="ui-14"></a>
-### 719. 일본 가챠 게임 화면
+### 842. 일본 가챠 게임 화면
 
 작성자 [@the_wheel_2024](https://x.com/the_wheel_2024) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-14#ui-14)** · [원본 게시물](https://x.com/the_wheel_2024/status/2046519658166317160)
 
@@ -325,7 +330,7 @@ GPT Image 2を使って、OpenClawの情報を調べてドンキの広告ポッ�
 ```
 
 <a id="ui-17"></a>
-### 720. 사이버펑크 네온 UI 디자인 시스템
+### 843. 사이버펑크 네온 UI 디자인 시스템
 
 작성자 [@AZLnfvp](https://x.com/AZLnfvp) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-17#ui-17)** · [원본 게시물](https://x.com/AZLnfvp/status/2046468976092533180)
 
@@ -338,7 +343,7 @@ GPT Image 2を使って、OpenClawの情報を調べてドンキの広告ポッ�
 ```
 
 <a id="ui-19"></a>
-### 721. 일본 AI 게임 개발 개요 슬라이드
+### 844. 일본 AI 게임 개발 개요 슬라이드
 
 작성자 [@ailovedirector](https://x.com/ailovedirector) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-19#ui-19)** · [원본 게시물](https://x.com/ailovedirector/status/2046905387274891296)
 
@@ -353,7 +358,7 @@ GPT Image 2を使って、OpenClawの情報を調べてドンキの広告ポッ�
 ```
 
 <a id="ui-20"></a>
-### 722. 젤다풍 PvP 게임 스크린샷
+### 845. 젤다풍 PvP 게임 스크린샷
 
 작성자 [@khaiinit](https://x.com/khaiinit) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-20#ui-20)** · [원본 게시물](https://x.com/khaiinit/status/2047219694130827273)
 
@@ -366,7 +371,7 @@ based on the generated character help me generate a screenshot of screenshot of 
 ```
 
 <a id="ui-21"></a>
-### 723. 참조 이미지 스타일 랜딩 페이지
+### 846. 참조 이미지 스타일 랜딩 페이지
 
 작성자 [@D_studioproject](https://x.com/D_studioproject) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-21#ui-21)** · [원본 게시물](https://x.com/D_studioproject/status/2047212826264211540)
 
@@ -381,7 +386,7 @@ Create a landing page using this image as a reference for style and color gradin
 ```
 
 <a id="ui-23"></a>
-### 724. Apple Pods Pro 3 헤드폰 상세 인포그래픽
+### 847. Apple Pods Pro 3 헤드폰 상세 인포그래픽
 
 작성자 [@meng_dagg695](https://x.com/meng_dagg695) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-23#ui-23)** · [원본 게시물](https://x.com/meng_dagg695/status/2047935217231663186)
 
@@ -485,7 +490,7 @@ Render Quality: Hyperrealistic, clean ad aesthetic,
 ```
 
 <a id="ui-24"></a>
-### 725. Apple Pods Pro 3 이어버드 상세 인포그래픽
+### 848. Apple Pods Pro 3 이어버드 상세 인포그래픽
 
 작성자 [@rovvmut_](https://x.com/rovvmut_) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-24#ui-24)** · [원본 게시물](https://x.com/rovvmut_/status/2047912710365761828)
 
@@ -498,7 +503,7 @@ High-impact e-commerce infographic for "Apple Pods Pro 3" wireless earbuds.
 ```
 
 <a id="ui-25"></a>
-### 726. 뷰티 제품 상업 마케팅 사진
+### 849. 뷰티 제품 상업 마케팅 사진
 
 작성자 [@AIwithSarah_](https://x.com/AIwithSarah_) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-25#ui-25)** · [원본 게시물](https://x.com/AIwithSarah_/status/2047904483359760677)
 
@@ -511,7 +516,7 @@ A high-resolution commercial marketing photograph features a young woman with sl
 ```
 
 <a id="ui-26"></a>
-### 727. AAA 게임 스크린샷 콘셉트 디자인
+### 850. AAA 게임 스크린샷 콘셉트 디자인
 
 작성자 [@ChiefMonkeyMike](https://x.com/ChiefMonkeyMike) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-26#ui-26)** · [원본 게시물](https://x.com/ChiefMonkeyMike/status/2047828814580138156)
 
@@ -524,7 +529,7 @@ generate screenshots from a AAA video game based off what The Sims Castaways seq
 ```
 
 <a id="ui-27"></a>
-### 728. 스페인어 GRWM 모닝 뷰티 썸네일
+### 851. 스페인어 GRWM 모닝 뷰티 썸네일
 
 작성자 [@S0N_IA_](https://x.com/S0N_IA_) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-27#ui-27)** · [원본 게시물](https://x.com/S0N_IA_/status/2047414367243657296)
 
@@ -537,7 +542,7 @@ A vertical 9:16 TikTok-style GRWM beauty thumbnail set in a warm, sunlit Mediter
 ```
 
 <a id="ui-28"></a>
-### 729. 시네마틱 도시 폭발 추격
+### 852. 시네마틱 도시 폭발 추격
 
 작성자 [@Gugombly](https://x.com/Gugombly) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-28#ui-28)** · [원본 게시물](https://x.com/Gugombly/status/2047310862428303636)
 
@@ -550,7 +555,7 @@ A cinematic photorealistic action scene in a rainy downtown city street canyon, 
 ```
 
 <a id="ui-29"></a>
-### 730. 애니 VTuber 마인크래프트 방송 썸네일
+### 853. 애니 VTuber 마인크래프트 방송 썸네일
 
 작성자 [@rerxmsz06](https://x.com/rerxmsz06) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-29#ui-29)** · [원본 게시물](https://x.com/rerxmsz06/status/2047261622121705782)
 
@@ -563,7 +568,7 @@ A vibrant anime-style YouTube thumbnail for a livestream gaming broadcast, in a 
 ```
 
 <a id="ui-30"></a>
-### 731. 포근한 애니 ASMR 귀 마사지 소녀
+### 854. 포근한 애니 ASMR 귀 마사지 소녀
 
 작성자 [@Shion_yamabuki](https://x.com/Shion_yamabuki) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-30#ui-30)** · [원본 게시물](https://x.com/Shion_yamabuki/status/2047232198382964969)
 
@@ -576,7 +581,7 @@ A soft, dreamy anime illustration of a cute young woman doing ASMR in a cozy bed
 ```
 
 <a id="ui-36"></a>
-### 732. 사이버펑크 404 마녀 소환
+### 855. 사이버펑크 404 마녀 소환
 
 작성자 [@Eris_Create_Lab](https://x.com/Eris_Create_Lab) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-36#ui-36)** · [원본 게시물](https://x.com/Eris_Create_Lab/status/2047537707904274795)
 
@@ -589,7 +594,7 @@ A dramatic anime-style cyberpunk witch standing on a dark rooftop high above a d
 ```
 
 <a id="ui-38"></a>
-### 733. 애니 음악 부트캠프 홍보 포스터
+### 856. 애니 음악 부트캠프 홍보 포스터
 
 작성자 [@sorane_aimusic](https://x.com/sorane_aimusic) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-38#ui-38)** · [원본 게시물](https://x.com/sorane_aimusic/status/2047507066697507134)
 
@@ -602,7 +607,7 @@ Create a dramatic Japanese anime-style promotional thumbnail poster for an event
 ```
 
 <a id="ui-39"></a>
-### 734. 트로피컬 앵무새 픽셀 모자이크
+### 857. 트로피컬 앵무새 픽셀 모자이크
 
 작성자 [@erikmackinnon](https://x.com/erikmackinnon) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-39#ui-39)** · [원본 게시물](https://x.com/erikmackinnon/status/2048190288179675290)
 
@@ -615,7 +620,7 @@ A vibrant pixel-art style mosaic of a tropical parrot perched on a small brown b
 ```
 
 <a id="ui-40"></a>
-### 735. 온실 바의 황금빛 칵테일
+### 858. 온실 바의 황금빛 칵테일
 
 작성자 [@FernandesK47117](https://x.com/FernandesK47117) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-40#ui-40)** · [원본 게시물](https://x.com/FernandesK47117/status/2048183925294371147)
 
@@ -628,7 +633,7 @@ A cinematic vertical photo of a hand holding up a large balloon wine glass fille
 ```
 
 <a id="ui-41"></a>
-### 736. 멀티 패널 이미지 보드 템플릿
+### 859. 멀티 패널 이미지 보드 템플릿
 
 작성자 [@aimikoda](https://x.com/aimikoda) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-41#ui-41)** · [원본 게시물](https://x.com/aimikoda/status/2048183782876778821)
 
@@ -641,7 +646,7 @@ Create a {argument name="grid layout" default="4x3"} borderless grid where each 
 ```
 
 <a id="ui-42"></a>
-### 737. 손글씨 사실적 편지
+### 860. 손글씨 사실적 편지
 
 작성자 [@mosthssan](https://x.com/mosthssan) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-42#ui-42)** · [원본 게시물](https://x.com/mosthssan/status/2048160477658980711)
 
@@ -654,7 +659,7 @@ Create a highly realistic image of a handwritten letter containing a ({argument 
 ```
 
 <a id="ui-44"></a>
-### 738. 애니 소녀와 남자의 데이트 사진 콜라주
+### 861. 애니 소녀와 남자의 데이트 사진 콜라주
 
 작성자 [@AIillust_studio](https://x.com/AIillust_studio) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-44#ui-44)** · [원본 게시물](https://x.com/AIillust_studio/status/2048099186214900130)
 
@@ -667,7 +672,7 @@ A 4x4 photo collage of 16 warm, cinematic lifestyle snapshots featuring a real a
 ```
 
 <a id="ui-45"></a>
-### 739. 럭셔리 라이프스타일 머스탱 컷
+### 862. 럭셔리 라이프스타일 머스탱 컷
 
 작성자 [@Just_sharon7](https://x.com/Just_sharon7) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-45#ui-45)** · [원본 게시물](https://x.com/Just_sharon7/status/2048095904138485962)
 
@@ -680,7 +685,7 @@ A stylish young woman with {argument name="hair style" default="long wavy blonde
 ```
 
 <a id="ui-47"></a>
-### 740. 고딕 안드로이드 전사 대성당 키 아트
+### 863. 고딕 안드로이드 전사 대성당 키 아트
 
 작성자 [@yanagihara_0805](https://x.com/yanagihara_0805) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-47#ui-47)** · [원본 게시물](https://x.com/yanagihara_0805/status/2048085829713842405)
 
@@ -693,7 +698,7 @@ A cinematic dark fantasy anime illustration in a ruined gothic cathedral, vertic
 ```
 
 <a id="ui-48"></a>
-### 741. 구름 모양 낙서 생성
+### 864. 구름 모양 낙서 생성
 
 작성자 [@Gorden_Sun](https://x.com/Gorden_Sun) · 5:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-48#ui-48)** · [원본 게시물](https://x.com/Gorden_Sun/status/2048080137149899133)
 
@@ -706,7 +711,7 @@ Based on the shape of the {argument name="subject" default="clouds"} in the imag
 ```
 
 <a id="ui-50"></a>
-### 742. 실제 이자카야 사진 속 애니 캐릭터
+### 865. 실제 이자카야 사진 속 애니 캐릭터
 
 작성자 [@sub_raw_jin](https://x.com/sub_raw_jin) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-50#ui-50)** · [원본 게시물](https://x.com/sub_raw_jin/status/2048066779835220392)
 
@@ -719,7 +724,7 @@ A candid indoor restaurant photo in a realistic anime-inspired style, showing tw
 ```
 
 <a id="ui-51"></a>
-### 743. 겨울 텐트 속 애니 캠퍼들
+### 866. 겨울 텐트 속 애니 캠퍼들
 
 작성자 [@sub_raw_jin](https://x.com/sub_raw_jin) · 2:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-51#ui-51)** · [원본 게시물](https://x.com/sub_raw_jin/status/2048066779835220392)
 
@@ -732,7 +737,7 @@ A cozy winter camping scene inside a large beige canvas tent, rendered as a semi
 ```
 
 <a id="ui-52"></a>
-### 744. BMW 퍼포먼스 소셜 포스터
+### 867. BMW 퍼포먼스 소셜 포스터
 
 작성자 [@harboriis](https://x.com/harboriis) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-52#ui-52)** · [원본 게시물](https://x.com/harboriis/status/2048063332624843046)
 
@@ -747,7 +752,7 @@ Create a 4:5 vertical social poster in ultra high resolution, 8K print quality s
 ```
 
 <a id="ui-53"></a>
-### 745. 시네마틱 치킨 모모 광고 포스터
+### 868. 시네마틱 치킨 모모 광고 포스터
 
 작성자 [@Diplomeme](https://x.com/Diplomeme) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-53#ui-53)** · [원본 게시물](https://x.com/Diplomeme/status/2048060325925470358)
 
@@ -760,7 +765,7 @@ A hyper-realistic cinematic street-food advertisement poster for {argument name=
 ```
 
 <a id="ui-54"></a>
-### 746. 추억의 16장 커플 사진 그리드
+### 869. 추억의 16장 커플 사진 그리드
 
 작성자 [@zenkaiAI](https://x.com/zenkaiAI) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-54#ui-54)** · [원본 게시물](https://x.com/zenkaiAI/status/2048051889460437351)
 
@@ -773,7 +778,7 @@ A hyper-realistic cinematic street-food advertisement poster for {argument name=
 ```
 
 <a id="ui-55"></a>
-### 747. 애니 BL 홍보 썸네일
+### 870. 애니 BL 홍보 썸네일
 
 작성자 [@himukai_an](https://x.com/himukai_an) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-55#ui-55)** · [원본 게시물](https://x.com/himukai_an/status/2047981800535085555)
 
@@ -786,7 +791,7 @@ A bright, polished anime-style promotional thumbnail with a summer romance atmos
 ```
 
 <a id="ui-56"></a>
-### 748. 밤의 예술가와 몽환적인 뮤즈
+### 871. 밤의 예술가와 몽환적인 뮤즈
 
 작성자 [@almimeister](https://x.com/almimeister) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-56#ui-56)** · [원본 게시물](https://x.com/almimeister/status/2048309710118687101)
 
@@ -799,7 +804,7 @@ A cinematic anime-inspired digital illustration set at night inside a cozy artis
 ```
 
 <a id="ui-57"></a>
-### 749. 손그림 스토리보드 시트
+### 872. 손그림 스토리보드 시트
 
 작성자 [@saniaspeaks_](https://x.com/saniaspeaks_) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-57#ui-57)** · [원본 게시물](https://x.com/saniaspeaks_/status/2050465100973191219)
 
@@ -814,7 +819,7 @@ This Storyboard sheet use for this video created with GPT image 2 Storyboard she
 ```
 
 <a id="ui-58"></a>
-### 750. 프런트·백엔드·DB SaaS 인포그래픽
+### 873. 프런트·백엔드·DB SaaS 인포그래픽
 
 작성자 [@alantech_](https://x.com/alantech_) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-58#ui-58)** · [원본 게시물](https://x.com/alantech_/status/2050462324486783060)
 
@@ -829,7 +834,7 @@ gpt image 2生图能力真的恐怖啊，这是我的提示词： 01 前端（�
 ```
 
 <a id="ui-59"></a>
-### 751. 개인 이미지 분석 카드
+### 874. 개인 이미지 분석 카드
 
 작성자 [@you1873118](https://x.com/you1873118) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-59#ui-59)** · [원본 게시물](https://x.com/you1873118/status/2050446427105759269)
 
@@ -842,7 +847,7 @@ GPT-Image-2的一个妙用形象 这个提示词是一个老哥发我的 我试�
 ```
 
 <a id="ui-60"></a>
-### 752. 12컷 스토리보드 포스터
+### 875. 12컷 스토리보드 포스터
 
 작성자 [@bmx_ai13](https://x.com/bmx_ai13) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-60#ui-60)** · [원본 게시물](https://x.com/bmx_ai13/status/2050432594647642414)
 
@@ -857,7 +862,7 @@ A super simple workflow: 2 character images → GPT Image 2.0 storyboard → See
 ```
 
 <a id="ui-61"></a>
-### 753. 브랜드 콜라주 소셜 템플릿
+### 876. 브랜드 콜라주 소셜 템플릿
 
 작성자 [@aiistudiocom](https://x.com/aiistudiocom) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-61#ui-61)** · [원본 게시물](https://x.com/aiistudiocom/status/2051241633921049024)
 
@@ -871,7 +876,7 @@ Act as a Social Media Art Director and Digital Collage Artist specializing in bo
 ```
 
 <a id="ui-62"></a>
-### 754. 코디 분해 차트
+### 877. 코디 분해 차트
 
 작성자 [@Shinning1010](https://x.com/Shinning1010) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-62#ui-62)** · [원본 게시물](https://x.com/Shinning1010/status/2051230882069901713)
 
@@ -892,7 +897,7 @@ Chinese text, long text, messy layout, old parchment background, yellow aged pap
 ```
 
 <a id="ui-63"></a>
-### 755. 레시피 인포그래픽 레이아웃
+### 878. 레시피 인포그래픽 레이아웃
 
 작성자 [@aiistudiocom](https://x.com/aiistudiocom) · 5:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-63#ui-63)** · [원본 게시물](https://x.com/aiistudiocom/status/2051060312351342957)
 
@@ -905,7 +910,7 @@ Create step-by-step recipe infographic for creamy garlic mushroom pasta, top-dow
 ```
 
 <a id="ui-64"></a>
-### 756. 퍼스널 컬러 분석 보드
+### 879. 퍼스널 컬러 분석 보드
 
 작성자 [@ZaraIrahh](https://x.com/ZaraIrahh) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-64#ui-64)** · [원본 게시물](https://x.com/ZaraIrahh/status/2049730770474877234)
 
@@ -918,7 +923,7 @@ Create a personal color analysis graphic using this portrait. Point out which se
 ```
 
 <a id="ui-65"></a>
-### 757. 퓨처리스틱 홀 패션 연속 샷
+### 880. 퓨처리스틱 홀 패션 연속 샷
 
 작성자 [@weiinberg](https://x.com/weiinberg) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-65#ui-65)** · [원본 게시물](https://x.com/weiinberg/status/2049730563393884265)
 
@@ -947,7 +952,7 @@ Aspect Ratio: 3:4
 ```
 
 <a id="ui-66"></a>
-### 758. 주석 달린 커피 테이블 무드 보드
+### 881. 주석 달린 커피 테이블 무드 보드
 
 작성자 [@Ciri_ai](https://x.com/Ciri_ai) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-66#ui-66)** · [원본 게시물](https://x.com/Ciri_ai/status/2049721047696732550)
 
@@ -986,7 +991,7 @@ The final result should look like an emotionally styled version of the original 
 ```
 
 <a id="ui-67"></a>
-### 759. 하이패션 음료 캠페인 보드
+### 882. 하이패션 음료 캠페인 보드
 
 작성자 [@SPEEDAI07](https://x.com/SPEEDAI07) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-67#ui-67)** · [원본 게시물](https://x.com/SPEEDAI07/status/2049713995851202786)
 
@@ -1093,7 +1098,7 @@ Aspect ratio: vertical (9:16 preferred)
 ```
 
 <a id="ui-68"></a>
-### 760. 전 플랫폼 100만 팔로워 챌린지 UI 디자인
+### 883. 전 플랫폼 100만 팔로워 챌린지 UI 디자인
 
 작성자 [@cellinlab](https://x.com/cellinlab) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-68#ui-68)** · [원본 게시물](https://x.com/cellinlab/status/2051865803855630375)
 
@@ -1108,7 +1113,7 @@ Aspect ratio: vertical (9:16 preferred)
 ```
 
 <a id="ui-69"></a>
-### 761. 포근한 일출 책상 플랫레이
+### 884. 포근한 일출 책상 플랫레이
 
 작성자 [@Taaruk_](https://x.com/Taaruk_) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-69#ui-69)** · [원본 게시물](https://x.com/Taaruk_/status/2052422212423196925)
 
@@ -1126,7 +1131,7 @@ Ultra cozy study desk scene during early morning golden hour, cluttered but aest
 ```
 
 <a id="ui-70"></a>
-### 762. 커스텀 카 청사진 스케치 렌더
+### 885. 커스텀 카 청사진 스케치 렌더
 
 작성자 [@ShamiWeb3](https://x.com/ShamiWeb3) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-70#ui-70)** · [원본 게시물](https://x.com/ShamiWeb3/status/2052398818533220652)
 
@@ -1145,7 +1150,7 @@ Blueprint background in soft light-blue or sepia technical-paper texture, ultra-
 ```
 
 <a id="ui-71"></a>
-### 763. 모스크바 맛 음식 인포그래픽
+### 886. 모스크바 맛 음식 인포그래픽
 
 작성자 [@AIwithAliya](https://x.com/AIwithAliya) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-71#ui-71)** · [원본 게시물](https://x.com/AIwithAliya/status/2052412558678905255)
 
@@ -1162,7 +1167,7 @@ Minimal high-end infographic titled "FLAVORS OF MOSCOW", soft off-white backgrou
 ```
 
 <a id="ui-72"></a>
-### 764. 축구 유니폼 치비 피규어
+### 887. 축구 유니폼 치비 피규어
 
 작성자 [@mehvishs25](https://x.com/mehvishs25) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-72#ui-72)** · [원본 게시물](https://x.com/mehvishs25/status/2052558799647703180)
 
@@ -1177,7 +1182,7 @@ Minimal high-end infographic titled "FLAVORS OF MOSCOW", soft off-white backgrou
 ```
 
 <a id="ui-73"></a>
-### 765. 박물관식 분해 조립도
+### 888. 박물관식 분해 조립도
 
 작성자 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-73#ui-73)** · [원본 게시물](https://x.com/Gdgtify/status/2052498708521259162)
 
@@ -1190,7 +1195,7 @@ Minimal high-end infographic titled "FLAVORS OF MOSCOW", soft off-white backgrou
 ```
 
 <a id="ui-74"></a>
-### 766. X 프로필 카드 누끼 소녀
+### 889. X 프로필 카드 누끼 소녀
 
 작성자 [@you1873118](https://x.com/you1873118) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-74#ui-74)** · [원본 게시물](https://x.com/you1873118/status/2052549593100136583)
 
@@ -1203,7 +1208,7 @@ Minimal high-end infographic titled "FLAVORS OF MOSCOW", soft off-white backgrou
 ```
 
 <a id="ui-75"></a>
-### 767. 스마트폰 화면 돌파 광고
+### 890. 스마트폰 화면 돌파 광고
 
 작성자 [@you1873118](https://x.com/you1873118) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-75#ui-75)** · [원본 게시물](https://x.com/you1873118/status/2052624395932455061)
 
@@ -1248,7 +1253,7 @@ Minimal high-end infographic titled "FLAVORS OF MOSCOW", soft off-white backgrou
 ```
 
 <a id="ui-76"></a>
-### 768. 엉뚱한 민속 낙서 일러스트
+### 891. 엉뚱한 민속 낙서 일러스트
 
 작성자 [@john_my07](https://x.com/john_my07) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-76#ui-76)** · [원본 게시물](https://x.com/john_my07/status/2052990299073630400)
 
@@ -1261,7 +1266,7 @@ Reimagine the full image as a whimsical handcrafted folk-art illustration filled
 ```
 
 <a id="ui-77"></a>
-### 769. 차량 레퍼런스 엔지니어링 인포그래픽
+### 892. 차량 레퍼런스 엔지니어링 인포그래픽
 
 작성자 [@mehvishs25](https://x.com/mehvishs25) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-77#ui-77)** · [원본 게시물](https://x.com/mehvishs25/status/2052787699153838452)
 
@@ -1299,7 +1304,7 @@ A stunning ultra-detailed realistic render of the {VEHICLE_NAME} placed at the c
 ```
 
 <a id="ui-78"></a>
-### 770. 윔블던 중계 라이브 화면
+### 893. 윔블던 중계 라이브 화면
 
 작성자 [@egeberkina](https://x.com/egeberkina) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-78#ui-78)** · [원본 게시물](https://x.com/egeberkina/status/2053931249794691081)
 
@@ -1312,7 +1317,7 @@ A screenshot from a live Wimbledon TV broadcast during a packed Centre Court mat
 ```
 
 <a id="ui-79"></a>
-### 771. 손글씨 학습 인포그래픽 포스터
+### 894. 손글씨 학습 인포그래픽 포스터
 
 작성자 [@YaZoraiz](https://x.com/YaZoraiz) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-79#ui-79)** · [원본 게시물](https://x.com/YaZoraiz/status/2054264025178079718)
 
@@ -1332,7 +1337,7 @@ Ultra-detailed, 4K resolution, top-down flat lay perspective, modern stationery 
 ```
 
 <a id="ui-80"></a>
-### 772. 브랜드 아이덴티티 무드보드 시스템
+### 895. 브랜드 아이덴티티 무드보드 시스템
 
 작성자 [@SaasJunctionHQ](https://x.com/SaasJunctionHQ) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-80#ui-80)** · [원본 게시물](https://x.com/SaasJunctionHQ/status/2054666436698845299)
 
@@ -1345,7 +1350,7 @@ Full-blown brand identity system [BRAND NAME] — Brand Identity Moodboard STEP 
 ```
 
 <a id="ui-81"></a>
-### 773. 조경 건축 보드
+### 896. 조경 건축 보드
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-81#ui-81)** · [원본 게시물](https://x.com/iamaiistudio/status/2054654236705845670)
 
@@ -1358,7 +1363,7 @@ Generate a 3:4 vertical, competition-grade landscape architecture presentation b
 ```
 
 <a id="ui-82"></a>
-### 774. 그래픽 디자인 포트폴리오 목업
+### 897. 그래픽 디자인 포트폴리오 목업
 
 작성자 [@abs_uiux](https://x.com/abs_uiux) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-82#ui-82)** · [원본 게시물](https://x.com/abs_uiux/status/2054594512983310572)
 
@@ -1371,7 +1376,7 @@ Create a premium graphic design portfolio mockup in a professional creative stud
 ```
 
 <a id="ui-83"></a>
-### 775. 네오누아르 캐릭터 디자인 보드
+### 898. 네오누아르 캐릭터 디자인 보드
 
 작성자 [@Mind_Boticni](https://x.com/Mind_Boticni) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-83#ui-83)** · [원본 게시물](https://x.com/Mind_Boticni/status/2054542152781431075)
 
@@ -1384,7 +1389,7 @@ Create a cinematic realistic character design board for a high-budget neo-noir f
 ```
 
 <a id="ui-84"></a>
-### 776. 향일성 건축 보드
+### 899. 향일성 건축 보드
 
 작성자 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-84#ui-84)** · [원본 게시물](https://x.com/Gdgtify/status/2055773537257034007)
 
@@ -1397,7 +1402,7 @@ Create a cinematic realistic character design board for a high-budget neo-noir f
 ```
 
 <a id="ui-85"></a>
-### 777. 브랜드 아이덴티티 가이드라인 보드
+### 900. 브랜드 아이덴티티 가이드라인 보드
 
 작성자 [@Shorelyn_](https://x.com/Shorelyn_) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-85#ui-85)** · [원본 게시물](https://x.com/Shorelyn_/status/2055681687284293991)
 
@@ -1512,7 +1517,7 @@ visually consistent and detailed
 ```
 
 <a id="ui-86"></a>
-### 778. 2027 일러스트 탁상 달력
+### 901. 2027 일러스트 탁상 달력
 
 작성자 [@Mind_Boticni](https://x.com/Mind_Boticni) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-86#ui-86)** · [원본 게시물](https://x.com/Mind_Boticni/status/2055663029195575396)
 
@@ -1525,7 +1530,7 @@ use this reference photo to create a desktop calendar for January-December 2027.
 ```
 
 <a id="ui-87"></a>
-### 779. 모노럭스 자동차 포스터 그리드
+### 902. 모노럭스 자동차 포스터 그리드
 
 작성자 [@Ozayrr_irl](https://x.com/Ozayrr_irl) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-87#ui-87)** · [원본 게시물](https://x.com/Ozayrr_irl/status/2056179631389126895)
 
@@ -1546,7 +1551,7 @@ Prompt⤵️
 ```
 
 <a id="ui-88"></a>
-### 780. 차량 분해도
+### 903. 차량 분해도
 
 작성자 [@CharaspowerAI](https://x.com/CharaspowerAI) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-88#ui-88)** · [원본 게시물](https://x.com/CharaspowerAI/status/2056049620753449271)
 
@@ -1560,7 +1565,7 @@ Create an ultra detailed exploded view of the iconic [vehicle name].
 ```
 
 <a id="ui-89"></a>
-### 781. 남성 글로우업 분석 포스터
+### 904. 남성 글로우업 분석 포스터
 
 작성자 [@frametheory058](https://x.com/frametheory058) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-89#ui-89)** · [원본 게시물](https://x.com/frametheory058/status/2056038533962555737)
 
@@ -1723,7 +1728,7 @@ QUALITY:
 ```
 
 <a id="ui-90"></a>
-### 782. 도쿄 핑크 패션 콜라주
+### 905. 도쿄 핑크 패션 콜라주
 
 작성자 [@Mind_Boticni](https://x.com/Mind_Boticni) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-90#ui-90)** · [원본 게시물](https://x.com/Mind_Boticni/status/2056013715892514937)
 
@@ -1742,7 +1747,7 @@ Create a premium 1:1 luxury fashion collage featuring the same stylish Japanese 
 ```
 
 <a id="ui-91"></a>
-### 783. 소니 카메라 레퍼런스 인포그래픽
+### 906. 소니 카메라 레퍼런스 인포그래픽
 
 작성자 [@j_smeaton99](https://x.com/j_smeaton99) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-91#ui-91)** · [원본 게시물](https://x.com/j_smeaton99/status/2056003752927379750)
 
@@ -1841,7 +1846,7 @@ The final result should resemble a professionally published photography-equipmen
 ```
 
 <a id="ui-92"></a>
-### 784. 데스크 셋업 점검 인포그래픽
+### 907. 데스크 셋업 점검 인포그래픽
 
 작성자 [@DilshadAI1](https://x.com/DilshadAI1) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-92#ui-92)** · [원본 게시물](https://x.com/DilshadAI1/status/2055962696936468714)
 
@@ -1856,7 +1861,7 @@ Create a visual-first, editorial-style infographic auditing the desk setup in th
 ```
 
 <a id="ui-93"></a>
-### 785. 국가별 스포츠 인포그래픽
+### 908. 국가별 스포츠 인포그래픽
 
 작성자 [@MrDasOnX](https://x.com/MrDasOnX) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-93#ui-93)** · [원본 게시물](https://x.com/MrDasOnX/status/2055892804744929544)
 
@@ -1900,7 +1905,7 @@ Design rules:
 ```
 
 <a id="ui-94"></a>
-### 786. 다이컷 스티커 일러스트
+### 909. 다이컷 스티커 일러스트
 
 작성자 [@Ciri_ai](https://x.com/Ciri_ai) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-94#ui-94)** · [원본 게시물](https://x.com/Ciri_ai/status/2056616223547548106)
 
@@ -1915,7 +1920,7 @@ Transform the uploaded image into a premium die-cut sticker illustration while k
 ```
 
 <a id="ui-95"></a>
-### 787. 라이더-웨이트 타로 카드
+### 910. 라이더-웨이트 타로 카드
 
 작성자 [@itsphotogptai](https://x.com/itsphotogptai) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-95#ui-95)** · [원본 게시물](https://x.com/itsphotogptai/status/2056400494709690591)
 
@@ -1928,7 +1933,7 @@ Create a Tarot card based on what you know about me, in the classic style of Rid
 ```
 
 <a id="ui-96"></a>
-### 788. 시트콤 인트로 스토리보드 시트
+### 911. 시트콤 인트로 스토리보드 시트
 
 작성자 [@KimAkiyama81](https://x.com/KimAkiyama81) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-96#ui-96)** · [원본 게시물](https://x.com/KimAkiyama81/status/2059390326578511931)
 
@@ -1941,7 +1946,7 @@ Create a professional film production storyboard for a 15-second sitcom intro mo
 ```
 
 <a id="ui-97"></a>
-### 789. 브랜드 아이덴티티 가이드라인 보드
+### 912. 브랜드 아이덴티티 가이드라인 보드
 
 작성자 [@Ciri_ai](https://x.com/Ciri_ai) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-97#ui-97)** · [원본 게시물](https://x.com/Ciri_ai/status/2060938931588472932)
 
@@ -1958,7 +1963,7 @@ variations ---  TYPOGRAPHY SYSTEM (MATCH PERSONALITY) Select typography style ba
 ```
 
 <a id="ui-98"></a>
-### 790. 수집용 과학 백과 카드
+### 913. 수집용 과학 백과 카드
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-98#ui-98)** · [원본 게시물](https://x.com/iamaiistudio/status/2061509471810302050)
 
@@ -1977,7 +1982,7 @@ Use a light clean background, soft coordinated colors, subtle shadows, refined s
 ```
 
 <a id="ui-99"></a>
-### 791. 반려동물 월드컵 스토리보드 시트
+### 914. 반려동물 월드컵 스토리보드 시트
 
 작성자 [@CamikaApp](https://x.com/CamikaApp) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-99#ui-99)** · [원본 게시물](https://x.com/CamikaApp/status/2062355101877231959)
 
@@ -2027,7 +2032,7 @@ No real soccer team logos, no FIFA/Champions League/UEFA/World Cup branding, no 
 ```
 
 <a id="ui-100"></a>
-### 792. 시네마틱 콘택트 시트 생성기
+### 915. 시네마틱 콘택트 시트 생성기
 
 작성자 [@KingNyalTut](https://x.com/KingNyalTut) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-100#ui-100)** · [원본 게시물](https://x.com/KingNyalTut/status/2062330612279611656)
 
@@ -2067,7 +2072,7 @@ A wide cinematic exterior of the Whitmore estate at dusk in Buckhead, Atlanta. T
 ```
 
 <a id="ui-101"></a>
-### 793. 기술 도면풍 음식 주석 인포그래픽
+### 916. 기술 도면풍 음식 주석 인포그래픽
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-101#ui-101)** · [원본 게시물](https://x.com/iamaiistudio/status/2062264967722934629)
 
@@ -2080,7 +2085,7 @@ Generate an infographic image of any food item, combining a realistic photograph
 ```
 
 <a id="ui-102"></a>
-### 794. 바자르 강탈 스토리보드 카드
+### 917. 바자르 강탈 스토리보드 카드
 
 작성자 [@aimikoda](https://x.com/aimikoda) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-102#ui-102)** · [원본 게시물](https://x.com/aimikoda/status/2062223135454249178)
 
@@ -2153,7 +2158,7 @@ Grid: 12 panels in a 4x3 storyboard sheet; fast-cut caper montage with a shared 
 ```
 
 <a id="ui-103"></a>
-### 795. 럭셔리 스타터 팩 비전 보드
+### 918. 럭셔리 스타터 팩 비전 보드
 
 작성자 [@mehvishs25](https://x.com/mehvishs25) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-103#ui-103)** · [원본 게시물](https://x.com/mehvishs25/status/2062355934589108655)
 
@@ -2205,7 +2210,7 @@ Quality: hyper-detailed, ultra-realistic materials, photorealistic objects, cine
 ```
 
 <a id="ui-104"></a>
-### 796. 엠보싱 메탈 로고 부조
+### 919. 엠보싱 메탈 로고 부조
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-104#ui-104)** · [원본 게시물](https://x.com/iamaiistudio/status/2063065673740497022)
 
@@ -2230,7 +2235,7 @@ Render: Ray tracing enabled for self-shadowing. Full sharpness edge to edge. Uni
 ```
 
 <a id="ui-105"></a>
-### 797. 조각 같은 과일 패키지 디자인
+### 920. 조각 같은 과일 패키지 디자인
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-105#ui-105)** · [원본 게시물](https://x.com/iamaiistudio/status/2062959343658754160)
 
@@ -2249,7 +2254,7 @@ Soft diffused studio lighting, gentle drop shadows, set against a solid pastel [
 ```
 
 <a id="ui-106"></a>
-### 798. 럭셔리 향수 인포그래픽 광고
+### 921. 럭셔리 향수 인포그래픽 광고
 
 작성자 [@iamrealsnow](https://x.com/iamrealsnow) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-106#ui-106)** · [원본 게시물](https://x.com/iamrealsnow/status/2062888729023557979)
 
@@ -2275,7 +2280,7 @@ Style references: Chanel, Dior, Tom Ford, Maison Francis Kurkdjian, luxury fashi
 ```
 
 <a id="ui-107"></a>
-### 799. AAA 게임 로딩 화면 인물
+### 922. AAA 게임 로딩 화면 인물
 
 작성자 [@yulikay](https://x.com/yulikay) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-107#ui-107)** · [원본 게시물](https://x.com/yulikay/status/2062850006537953367)
 
@@ -2350,7 +2355,7 @@ Output
 ```
 
 <a id="ui-108"></a>
-### 800. 에너지 드링크 스토리보드 그리드
+### 923. 에너지 드링크 스토리보드 그리드
 
 작성자 [@Strength04_X](https://x.com/Strength04_X) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-108#ui-108)** · [원본 게시물](https://x.com/Strength04_X/status/2063256718902219255)
 
@@ -2365,7 +2370,7 @@ KLING AI 3.0 PROMPT :- This is a storyboard image containing 6 frames arranged i
 ```
 
 <a id="ui-109"></a>
-### 801. 애니 단편 제작 보드
+### 924. 애니 단편 제작 보드
 
 작성자 [@HeyAbhishek](https://x.com/HeyAbhishek) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-109#ui-109)** · [원본 게시물](https://x.com/HeyAbhishek/status/2063271070426435756)
 
@@ -2415,7 +2420,7 @@ Make this a clean, highly polished, premium-quality anime pre-production board w
 ```
 
 <a id="ui-110"></a>
-### 802. 에디토리얼 해부 인포그래픽 포스터
+### 925. 에디토리얼 해부 인포그래픽 포스터
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-110#ui-110)** · [원본 게시물](https://x.com/iamaiistudio/status/2063202176344932732)
 
@@ -2473,7 +2478,7 @@ High-detail 3D illustration of the human liver, showing the Right Lobe, Left Lob
 ```
 
 <a id="ui-111"></a>
-### 803. 흑연 연필 카페 스토리보드
+### 926. 흑연 연필 카페 스토리보드
 
 작성자 [@insmind_com](https://x.com/insmind_com) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-111#ui-111)** · [원본 게시물](https://x.com/insmind_com/status/2063252153612017766)
 
@@ -2492,7 +2497,7 @@ Use rough pencil lines, grayscale shading, sketch texture, cinematic storyboard 
 ```
 
 <a id="ui-112"></a>
-### 804. 베네치아 여행 브이로거 콜라주
+### 927. 베네치아 여행 브이로거 콜라주
 
 작성자 [@ZaraIrahh](https://x.com/ZaraIrahh) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-112#ui-112)** · [원본 게시물](https://x.com/ZaraIrahh/status/2063432414945591594)
 
@@ -2509,7 +2514,7 @@ Style: ultra-realistic travel vlog collage, Venice street photography, handheld 
 ```
 
 <a id="ui-113"></a>
-### 805. 모던 레시피 인포그래픽 보드
+### 928. 모던 레시피 인포그래픽 보드
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-113#ui-113)** · [원본 게시물](https://x.com/iamaiistudio/status/2063724080717783194)
 
@@ -2524,7 +2529,7 @@ Full prompt:
 ```
 
 <a id="ui-114"></a>
-### 806. INNER SIGNAL 브랜드 포스터 시리즈
+### 929. INNER SIGNAL 브랜드 포스터 시리즈
 
 작성자 [@bmx_ai13](https://x.com/bmx_ai13) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-114#ui-114)** · [원본 게시물](https://x.com/bmx_ai13/status/2063726489905123489)
 
@@ -2601,7 +2606,7 @@ Full prompt:
 ```
 
 <a id="ui-115"></a>
-### 807. 산업 패키지 디자인 시트
+### 930. 산업 패키지 디자인 시트
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-115#ui-115)** · [원본 게시물](https://x.com/iamaiistudio/status/2063735848257167383)
 
@@ -2626,7 +2631,7 @@ Background should resemble clean sketchbook paper, combining realistic rendering
 ```
 
 <a id="ui-116"></a>
-### 808. 크롬 로고 에디토리얼 시스템
+### 931. 크롬 로고 에디토리얼 시스템
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-116#ui-116)** · [원본 게시물](https://x.com/iamaiistudio/status/2063644125510217787)
 
@@ -2661,7 +2666,7 @@ Octane Render aesthetic. Ray Tracing: 16+ bounces. Depth of Field: f/11 equivale
 ```
 
 <a id="ui-117"></a>
-### 809. 스킨케어 UGC 스토리보드 보드
+### 932. 스킨케어 UGC 스토리보드 보드
 
 작성자 [@WanderingC76](https://x.com/WanderingC76) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-117#ui-117)** · [원본 게시물](https://x.com/WanderingC76/status/2063797516731294055)
 
@@ -2704,7 +2709,7 @@ watermark, logo, low quality, blurry, bad anatomy, distorted hands, cluttered la
 ```
 
 <a id="ui-118"></a>
-### 810. 초기 인터넷 스타일 포트폴리오 페이지
+### 933. 초기 인터넷 스타일 포트폴리오 페이지
 
 작성자 [@Kashberg_0](https://x.com/Kashberg_0) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-118#ui-118)** · [원본 게시물](https://x.com/Kashberg_0/status/2065992579502747850)
 
@@ -2750,7 +2755,7 @@ Maintain an anti-grid editorial layout with intentionally imperfect spacing and 
 ```
 
 <a id="ui-119"></a>
-### 811. 색연필풍 사진 변환
+### 934. 색연필풍 사진 변환
 
 작성자 [@AIwithSynthia](https://x.com/AIwithSynthia) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-119#ui-119)** · [원본 게시물](https://x.com/AIwithSynthia/status/2066154697828782245)
 
@@ -2771,7 +2776,7 @@ Highly detailed, colored pencil illustration, crayon art style, hand-sketched te
 ```
 
 <a id="ui-120"></a>
-### 812. 마스코트 브랜드 아이덴티티 시트
+### 935. 마스코트 브랜드 아이덴티티 시트
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-120#ui-120)** · [원본 게시물](https://x.com/iamaiistudio/status/2066568983453880412)
 
@@ -2869,7 +2874,7 @@ Highly detailed, colored pencil illustration, crayon art style, hand-sketched te
 ```
 
 <a id="ui-121"></a>
-### 813. 건축 제품 카탈로그 페이지
+### 936. 건축 제품 카탈로그 페이지
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-121#ui-121)** · [원본 게시물](https://x.com/iamaiistudio/status/2066447564132745574)
 
@@ -2894,7 +2899,7 @@ Overall mood: design catalog / product design journal — architectural, premium
 ```
 
 <a id="ui-122"></a>
-### 814. The King Still Breathes 매스트헤드
+### 937. The King Still Breathes 매스트헤드
 
 작성자 [@NeuralAIInsight](https://x.com/NeuralAIInsight) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-122#ui-122)** · [원본 게시물](https://x.com/NeuralAIInsight/status/2067291988953567706)
 
@@ -3086,7 +3091,7 @@ Negatives: no player, face, likeness, body, or silhouette; no Messi depiction; n
 ```
 
 <a id="ui-124"></a>
-### 815. AR 식료품점 오버레이 POV
+### 938. AR 식료품점 오버레이 POV
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-124#ui-124)** · [원본 게시물](https://x.com/iamaiistudio/status/2067987931651068364)
 
@@ -3102,7 +3107,7 @@ A first-person point-of-view (POV) shot inside a modern supermarket aisle. The v
 ```
 
 <a id="ui-125"></a>
-### 816. 스칸디나비아 요리책 레시피 레이아웃
+### 939. 스칸디나비아 요리책 레시피 레이아웃
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-125#ui-125)** · [원본 게시물](https://x.com/iamaiistudio/status/2069197657147638241)
 
@@ -3215,7 +3220,7 @@ A first-person point-of-view (POV) shot inside a modern supermarket aisle. The v
 ```
 
 <a id="ui-126"></a>
-### 817. 모듈형 브랜드 아이콘 시스템
+### 940. 모듈형 브랜드 아이콘 시스템
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-126#ui-126)** · [원본 게시물](https://x.com/iamaiistudio/status/2069150843430215859)
 
@@ -3230,7 +3235,7 @@ Design a unified set of charming, expressive icons for [BRAND NAME], a [BRAND TY
 ```
 
 <a id="ui-127"></a>
-### 818. 원정 계획 커맨드 보드
+### 941. 원정 계획 커맨드 보드
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-127#ui-127)** · [원본 게시물](https://x.com/iamaiistudio/status/2069104692098130014)
 
@@ -3245,7 +3250,7 @@ A strategic command board for an expedition leader planning [JOURNEY / MISSION] 
 ```
 
 <a id="ui-129"></a>
-### 819. Flash Chat 앱 아이콘
+### 942. Flash Chat 앱 아이콘
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-129#ui-129)** · [원본 게시물](https://x.com/iamaiistudio/status/2069900481770737707)
 
@@ -3258,7 +3263,7 @@ Design a macOS App Store icon for an app called 'Flash Chat'. Single squircle ic
 ```
 
 <a id="ui-130"></a>
-### 820. 9컷 제품 캠페인
+### 943. 9컷 제품 캠페인
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-130#ui-130)** · [원본 게시물](https://x.com/iamaiistudio/status/2069628865044254934)
 
@@ -3290,7 +3295,7 @@ Mood: polished, modern, hyperreal, aspirational. Built for brand sites, social g
 ```
 
 <a id="ui-131"></a>
-### 821. 3D 뮤직 플레이어 아이콘 세트
+### 944. 3D 뮤직 플레이어 아이콘 세트
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-131#ui-131)** · [원본 게시물](https://x.com/iamaiistudio/status/2071108428563697756)
 
@@ -3303,7 +3308,7 @@ Design a complete set of 12 music-player homepage category icons in the style of
 ```
 
 <a id="ui-132"></a>
-### 822. Y2K 하라주쿠 브랜드 배지
+### 945. Y2K 하라주쿠 브랜드 배지
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-132#ui-132)** · [원본 게시물](https://x.com/iamaiistudio/status/2071683274725028140)
 
@@ -3344,7 +3349,7 @@ Flat vector only. Zero gradients, effects, blur, or rendering. Clean crisp edges
 ```
 
 <a id="ui-133"></a>
-### 823. 향수 어린 메모리 그리드 레이아웃
+### 946. 향수 어린 메모리 그리드 레이아웃
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-133#ui-133)** · [원본 게시물](https://x.com/iamaiistudio/status/2071561442013118600)
 
@@ -3357,7 +3362,7 @@ Generate a {argument name="grid layout" default="4x3"} seamless grid layout wher
 ```
 
 <a id="ui-134"></a>
-### 824. 16컷 그레이스케일 3D 댄스 동작 가이드 시트
+### 947. 16컷 그레이스케일 3D 댄스 동작 가이드 시트
 
 작성자 [@ChillaiKalan__](https://x.com/ChillaiKalan__) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-134#ui-134)** · [원본 게시물](https://x.com/ChillaiKalan__/status/2049007457918198128)
 
@@ -3397,7 +3402,7 @@ No cluttered or complex backgrounds.
 ```
 
 <a id="ui-135"></a>
-### 825. 16컷 모노크롬 3D 캐릭터 포즈 분해도 시트
+### 948. 16컷 모노크롬 3D 캐릭터 포즈 분해도 시트
 
 작성자 [@iamsofiaijaz](https://x.com/iamsofiaijaz) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-135#ui-135)** · [원본 게시물](https://x.com/iamsofiaijaz/status/2049045776001564680)
 
@@ -3436,7 +3441,7 @@ No background scenery, no color tones, no additional characters, no complex back
 ```
 
 <a id="ui-136"></a>
-### 826. 스포츠 액티브웨어 랜딩 페이지 UI 디자인
+### 949. 스포츠 액티브웨어 랜딩 페이지 UI 디자인
 
 작성자 [@AIwithSynthia](https://x.com/AIwithSynthia) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-136#ui-136)** · [원본 게시물](https://x.com/AIwithSynthia/status/2048407209693118861)
 
@@ -3449,7 +3454,7 @@ Premium activewear landing page, female model in sleek gym set mid-motion, “Pi
 ```
 
 <a id="ui-137"></a>
-### 827. 통일된 그리드의 브랜드 UI 아이콘 세트
+### 950. 통일된 그리드의 브랜드 UI 아이콘 세트
 
 작성자 [@aleenaamiir](https://x.com/aleenaamiir) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-137#ui-137)** · [원본 게시물](https://x.com/aleenaamiir/status/2047546614257221653)
 
@@ -3462,7 +3467,7 @@ Create a cohesive collection of playful icons for [BRAND NAME], a [BRAND TYPE/IN
 ```
 
 <a id="ui-138"></a>
-### 828. 16단계 안무 동작 순서 그레이스케일 시트
+### 951. 16단계 안무 동작 순서 그레이스케일 시트
 
 작성자 [@mehvishs25](https://x.com/mehvishs25) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-138#ui-138)** · [원본 게시물](https://x.com/mehvishs25/status/2049119394723459336)
 
@@ -3476,7 +3481,7 @@ Dance Sequence Instruction Sheet [VISUAL STYLE] {argument name="visual style" de
 ```
 
 <a id="ui-139"></a>
-### 829. 캐나다식 지중 열교환기(EAHX) 작동 원리 인포그래픽
+### 952. 캐나다식 지중 열교환기(EAHX) 작동 원리 인포그래픽
 
 작성자 [@ai_for_success](https://x.com/ai_for_success) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-139#ui-139)** · [원본 게시물](https://x.com/ai_for_success/status/2049186357168488883)
 
@@ -3486,6 +3491,93 @@ Dance Sequence Instruction Sheet [VISUAL STYLE] {argument name="visual style" de
 
 ```text
 Create a detailed infographic explaining how a {argument name="topic" default="Canadian well (EAHX)"} works.
+```
+
+<a id="ui-140"></a>
+### 953. 실사 인물 품질 방어 네거티브 목록
+
+작성자 [@jiwooteasing](https://x.com/jiwooteasing) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-140#ui-140)** · [원본 게시물](https://x.com/jiwooteasing/status/2076573360436469885)
+
+플라스틱 피부, 얼굴 왜곡, 과도한 보정, 손가락 기형, 워터마크, UI 요소와 애니메이션 화풍을 차단하는 실사 전용 네거티브 목록입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-140#ui-140"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/ui-140.webp" width="320" alt="실사 인물 품질 방어 네거티브 목록 – GPT Image 2"></a>
+
+**프롬프트:**
+
+```text
+Different face, altered facial proportions, long hair, childlike appearance, unrealistic anatomy, exaggerated curves, plastic skin, excessive beauty filters, CGI, illustration, anime, extra fingers, fused limbs, distorted hands or feet, unrealistic water physics, blurry image, low quality, watermark, logo, text, UI elements, oversaturated colors, overprocessed skin.
+```
+
+<a id="ui-141"></a>
+### 954. 미니멀 스튜디오 파스텔 핑크 원피스 화보
+
+작성자 [@ToroJushiAi](https://x.com/ToroJushiAi) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-141#ui-141)** · [원본 게시물](https://x.com/ToroJushiAi/status/2076635226248216911)
+
+부드러운 베이지 톤의 모던한 실내 스튜디오에서 파스텔 핑크 슬리브리스 원피스를 입고 환하게 미소 짓는 패션 포트레이트입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-141#ui-141"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/ui-141.webp" width="320" alt="미니멀 스튜디오 파스텔 핑크 원피스 화보 – GPT Image 2"></a>
+
+**프롬프트:**
+
+```text
+创作一幅写实的竖幅时尚生活肖像，描绘一位21岁以上的东亚成年女性，她站在室内柔和简约的工作室或现代公寓环境中。画面中心，从大腿中部到头部，她面向镜头，面带温暖灿烂的笑容，眼神温柔而直接。她的姿势略微前倾，双手置于身后，双肩放松，展现出友好自信的气质。
+
+她拥有一头栗棕色的长卷发，侧分，自然垂落在肩上，蓬松轻盈。妆容精致清新：光滑透亮的肌肤，柔和的眉形，淡雅的眼线，纤长的睫毛，淡淡的腮红，以及水润的粉色唇彩。一条精致的银色项链，吊坠小巧的花朵垂落在锁骨处。
+
+她身着一件修身的淡粉色无袖紧身迷你连衣裙，配有纤细的可调节肩带和精致的金属滑扣。这条裙子采用圆领设计，面料光滑弹力，腰部和臀部周围有精致的水平褶皱。面料应呈现柔软、哑光且贴合身形的效果，同时保持优雅时尚的风格。
+
+背景是明亮的中性色调室内，浅米灰色墙面，柔和模糊的置物架，少量简约的装饰品，以及简洁现代的风格。灯光应为柔和的漫射日光，从正面照射，在模特的脸部、头发、肩膀、项链、裙子面料和手臂上营造柔和的高光。使用浅景深、逼真的皮肤纹理、清晰锐利的时尚感，以及干净明亮的色彩。
+
+风格：写实室内时尚人像，成人模特，淡粉色修身迷你连衣裙，花朵吊坠项链，温暖的笑容，极简中性背景，柔和的日光，浅景深，高细节，竖幅比例，无文字，无水印，无标志，无社交媒体界面，无手机截图界面，无其他人物，无扭曲的人体结构，无卡通风格，无刺眼闪光灯，无杂物。
+```
+
+<a id="ui-142"></a>
+### 955. 쇼핑몰 트윈룩 50% 세일 카메라 UI 셀피
+
+작성자 [@saniaspeaks_](https://x.com/saniaspeaks_) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-142#ui-142)** · [원본 게시물](https://x.com/saniaspeaks_/status/2074335534659375550)
+
+옷가게 세일 간판 아래에서 똑같은 크림 니트를 입은 두 여성이 웃으며 브이 포즈를 취하는 순간을 스마트폰 카메라 UI로 담은 8K 스냅입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-142#ui-142"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/ui-142.webp" width="320" alt="쇼핑몰 트윈룩 50% 세일 카메라 UI 셀피 – GPT Image 2"></a>
+
+**프롬프트:**
+
+```text
+Ultra-realistic cinematic smartphone selfie. Beautiful young woman in an oversized off-shoulder cream knit sweater, denim shorts, white sneakers, and a small crossbody bag, soft Korean glam makeup.
+Inside a modern mall clothing store, happily posing beside another girl wearing the exact same outfit like a fashion twin. Both lean shoulder-to-shoulder making double peace signs with bright smiles.
+Large red "50% OFF" sign above them, polished floor, warm store lighting, blurred shoppers in the background. One employee facepalms while another hides laughter, and a shopper secretly records the moment.
+Smartphone camera UI visible, HDR, realistic skin, slight wide-angle distortion, photorealistic, cinematic, 8K.
+Negative: anime, CGI, blur, bad anatomy, extra fingers, watermark, logo.
+```
+
+<a id="ui-143"></a>
+### 956. 사이버코어 감시 카메라 HUD 스트릿 화보
+
+작성자 [@codewithhajra](https://x.com/codewithhajra) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-143#ui-143)** · [원본 게시물](https://x.com/codewithhajra/status/2074473336327802940)
+
+약간 높은 감시 카메라 시점의 거리 스냅 위에 세련된 안면 인식 프레임, 생체 데이터 패널, 타임스탬프 HUD를 얹은 4:5 미래적 화보입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-143#ui-143"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/ui-143.webp" width="320" alt="사이버코어 감시 카메라 HUD 스트릿 화보 – GPT Image 2"></a>
+
+**프롬프트:**
+
+```text
+Cyber-core editorial photography of [your details] wearing [clothing], walking through [location] with [animal]. A realistic candid street photograph captured from a slightly elevated surveillance-style angle, featuring natural movement, stylish everyday fashion, and a calm cinematic atmosphere. Add elegant digital interface elements, including a facial detection frame, object labels, an identity card panel, subtle scan lines, thin HUD boxes, small data text, tracking points, a timestamp, and minimal biometric graphics. Keep the interface clean, refined, and well-spaced. All visible interface text, labels, captions, ID panel content, biometric data, object tags, timestamps, and digital overlay elements must be written entirely in Russian. Do not use any English text anywhere in the image. Use a [color palette] with realistic lighting, polished editorial photography, soft contrast, sharp details, and a sophisticated futuristic design language. Beautiful, minimal, and uncluttered. Aspect ratio: 4:5.
+```
+
+<a id="ui-144"></a>
+### 957. 세계 9개 도시 여행 다이컷 스티커 시트
+
+작성자 [@aiwithlumi](https://x.com/aiwithlumi) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-144#ui-144)** · [원본 게시물](https://x.com/aiwithlumi/status/2074579795271365065)
+
+도쿄, 뉴욕, 런던, 산토리니 등 세계 9개 명소의 랜드마크를 두꺼운 흰 테두리의 화려한 일러스트 비닐 스티커로 구성한 3×3 컬렉션입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-144#ui-144"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/ui-144.webp" width="480" alt="세계 9개 도시 여행 다이컷 스티커 시트 – GPT Image 2"></a>
+
+**프롬프트:**
+
+```text
+Create a premium 3×3 travel sticker sheet on a solid black background, featuring nine colorful die-cut vinyl stickers with thick white borders in a vibrant, detailed, semi-cartoon illustrated style. Each sticker represents a famous city—**Tokyo, New York, London, Dubai, Sydney, Istanbul, Santorini, Rio, and Rome**—showcasing their iconic landmarks, cultural symbols, and scenic elements with stylish city-name typography. Use bold colors, layered compositions, glossy sticker textures, intricate details, and a clean, symmetrical layout for a high-quality collectible travel souvenir aesthetic in 8K.
 ```
 
 [← README로 돌아가기](../README_ko.md)

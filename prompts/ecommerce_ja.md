@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ja/gpt-image-2-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2 プロンプト集" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-908_cases-111111)](../README_ja.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-1036_cases-111111)](../README_ja.md#menu)
 [![Try GPT Image 2 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2-on_APIKO-4F46E5)](https://apiko.app/ja/models/gpt-image-2?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2-prompts&utm_content=model_try)
 [![GPT Image 2 API docs](https://img.shields.io/badge/GPT_Image_2-API_docs-111111)](https://apiko.app/ja/docs/api-manual/image-series/gpt-image-2/gpt-image-2-image-generation?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2-prompts&utm_content=docs)
 
@@ -62,7 +62,7 @@
 - [海辺の岩場の日焼け止めミニマル商品写真](#ecommerce-40)
 
 <a id="ecommerce-01"></a>
-### 88. 高級アンバー香水の広告
+### 144. 高級アンバー香水の広告
 
 作成者 [@Polanco_IA](https://x.com/Polanco_IA) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-01#ecommerce-01)** · [元の投稿](https://x.com/Polanco_IA/status/2047689647967609037)
 
@@ -75,7 +75,7 @@ A luxurious cinematic product photograph of a classic rectangular perfume bottle
 ```
 
 <a id="ecommerce-02"></a>
-### 89. スキンケア商品のスタジオ写真
+### 145. スキンケア商品のスタジオ写真
 
 作成者 [@Strength04_X](https://x.com/Strength04_X) · 4:5 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-02#ecommerce-02)** · [元の投稿](https://x.com/Strength04_X/status/2047636636847231222)
 
@@ -88,7 +88,7 @@ A soft {argument name="bottle color" default="cream-colored"} bottle with a {arg
 ```
 
 <a id="ecommerce-03"></a>
-### 90. トロピカルシトラスソーダの広告ポスター
+### 146. トロピカルシトラスソーダの広告ポスター
 
 作成者 [@edimakorfr](https://x.com/edimakorfr) · 2:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-03#ecommerce-03)** · [元の投稿](https://x.com/edimakorfr/status/2047635133466124726)
 
@@ -101,7 +101,7 @@ Create a vibrant tropical commercial poster for a citrus soda bottle, in a brigh
 ```
 
 <a id="ecommerce-04"></a>
-### 91. インダストリアルデザインのプレゼンシート
+### 147. インダストリアルデザインのプレゼンシート
 
 作成者 [@ShamsAmin56](https://x.com/ShamsAmin56) · 2:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-04#ecommerce-04)** · [元の投稿](https://x.com/ShamsAmin56/status/2047627860752621647)
 
@@ -128,7 +128,7 @@ Style & Finish: Matte textures, clean silhouettes, and sharp edges. Leave design
 ```
 
 <a id="ecommerce-05"></a>
-### 92. 高級ファー付きローファーのライフスタイル写真
+### 148. 高級ファー付きローファーのライフスタイル写真
 
 作成者 [@dynamicwangs](https://x.com/dynamicwangs) · 4:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-05#ecommerce-05)** · [元の投稿](https://x.com/dynamicwangs/status/2047580984342925545)
 
@@ -141,7 +141,7 @@ A warm, editorial-style lifestyle product photo shot indoors from a low close-up
 ```
 
 <a id="ecommerce-06"></a>
-### 93. 大理石のドレッサーに置いた高級香水の広告
+### 149. 大理石のドレッサーに置いた高級香水の広告
 
 作成者 [@MiguelMaestroIA](https://x.com/MiguelMaestroIA) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-06#ecommerce-06)** · [元の投稿](https://x.com/MiguelMaestroIA/status/2047555836252151831)
 
@@ -154,7 +154,7 @@ A luxury e-commerce advertising photo of a premium perfume bottle on a polished 
 ```
 
 <a id="ecommerce-07"></a>
-### 94. ミニチュアジオラマのスキンケア広告
+### 150. ミニチュアジオラマのスキンケア広告
 
 作成者 [@Strength04_X](https://x.com/Strength04_X) · 3:4 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-07#ecommerce-07)** · [元の投稿](https://x.com/Strength04_X/status/2048074514278563949)
 
@@ -167,7 +167,7 @@ A hyper-realistic miniature diorama product advertisement featuring an oversized
 ```
 
 <a id="ecommerce-08"></a>
-### 95. 中国の伝統美術と磁器の花瓶
+### 151. 中国の伝統美術と磁器の花瓶
 
 作成者 [@songguoxiansen](https://x.com/songguoxiansen) · 3:2 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-08#ecommerce-08)** · [元の投稿](https://x.com/songguoxiansen/status/2048046906585280977)
 
@@ -182,7 +182,7 @@ A famille rose porcelain vase featuring Lady Yang Guifei enjoying flowers, with 
 ```
 
 <a id="ecommerce-09"></a>
-### 96. 高級ゲーミングマザーボードのスタジオ写真
+### 152. 高級ゲーミングマザーボードのスタジオ写真
 
 作成者 [@rojassartorio](https://x.com/rojassartorio) · 4:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-09#ecommerce-09)** · [元の投稿](https://x.com/rojassartorio/status/2048019666816163867)
 
@@ -195,7 +195,7 @@ A high-end enthusiast ATX gaming motherboard product photo on a dark studio back
 ```
 
 <a id="ecommerce-10"></a>
-### 97. 高級穀物パウダーの広告ボード
+### 153. 高級穀物パウダーの広告ボード
 
 作成者 [@WooGabriel76263](https://x.com/WooGabriel76263) · 2:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-10#ecommerce-10)** · [元の投稿](https://x.com/WooGabriel76263/status/2047988112094101770)
 
@@ -208,7 +208,7 @@ A high-end enthusiast ATX gaming motherboard product photo on a dark studio back
 ```
 
 <a id="ecommerce-11"></a>
-### 98. イヤホンの EC 用インフォグラフィック
+### 154. イヤホンの EC 用インフォグラフィック
 
 作成者 [@SPEEDAI07](https://x.com/SPEEDAI07) · 3:2 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-11#ecommerce-11)** · [元の投稿](https://x.com/SPEEDAI07/status/2047981795552153860)
 
@@ -242,7 +242,7 @@ Style: Ultra-realistic, commercial product photography, 8k resolution, sharp foc
 ```
 
 <a id="ecommerce-12"></a>
-### 99. 植えられるタグ付きサステナブル T シャツの広告
+### 155. 植えられるタグ付きサステナブル T シャツの広告
 
 作成者 [@Diplomeme](https://x.com/Diplomeme) · 4:5 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-12#ecommerce-12)** · [元の投稿](https://x.com/Diplomeme/status/2047957339974828092)
 
@@ -255,7 +255,7 @@ A premium eco-conscious fashion advertisement, shot as a refined editorial produ
 ```
 
 <a id="ecommerce-13"></a>
-### 100. 上品なコスメポスターのプロンプト
+### 156. 上品なコスメポスターのプロンプト
 
 作成者 [@Adam38363368936](https://x.com/Adam38363368936) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-13#ecommerce-13)** · [元の投稿](https://x.com/Adam38363368936/status/2047917266361360682)
 
@@ -268,7 +268,7 @@ An image in a {argument name="reference style" default="similar style"}, a produ
 ```
 
 <a id="ecommerce-14"></a>
-### 101. ミニマルな商品広告：PURE CRUNCH
+### 157. ミニマルな商品広告：PURE CRUNCH
 
 作成者 [@Strength04_X](https://x.com/Strength04_X) · 3:4 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-14#ecommerce-14)** · [元の投稿](https://x.com/Strength04_X/status/2047917220165231011)
 
@@ -291,7 +291,7 @@ Style: ultra clean, editorial minimal, high-end branding, 8K.
 ```
 
 <a id="ecommerce-15"></a>
-### 102. パステルブルーの Crocs のファッション広告
+### 158. パステルブルーの Crocs のファッション広告
 
 作成者 [@SPEEDAI07](https://x.com/SPEEDAI07) · 3:4 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-15#ecommerce-15)** · [元の投稿](https://x.com/SPEEDAI07/status/2047907058079650035)
 
@@ -304,7 +304,7 @@ A high-end studio advertising poster for {argument name="brand name" default="cr
 ```
 
 <a id="ecommerce-16"></a>
-### 103. 9コマの商品 CM 絵コンテ
+### 159. 9コマの商品 CM 絵コンテ
 
 作成者 [@Magncsans](https://x.com/Magncsans) · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-16#ecommerce-16)** · [元の投稿](https://x.com/Magncsans/status/2047876253898903594)
 
@@ -319,7 +319,7 @@ Using the provided reference image, transform the single casual product photo in
 ```
 
 <a id="ecommerce-18"></a>
-### 104. 高級感のある商品スタジオ写真のテンプレート
+### 160. 高級感のある商品スタジオ写真のテンプレート
 
 作成者 [@PrometheanAIX](https://x.com/PrometheanAIX) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-18#ecommerce-18)** · [元の投稿](https://x.com/PrometheanAIX/status/2049141839882522707)
 
@@ -332,7 +332,7 @@ Create a premium product studio image of a [PRODUCT] for [BRAND], designed in li
 ```
 
 <a id="ecommerce-19"></a>
-### 105. 高級感のある料理写真のテンプレート
+### 161. 高級感のある料理写真のテンプレート
 
 作成者 [@PrometheanAIX](https://x.com/PrometheanAIX) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-19#ecommerce-19)** · [元の投稿](https://x.com/PrometheanAIX/status/2049122713722106161)
 
@@ -345,7 +345,7 @@ Create a square [ASPECT RATIO] premium food photography image of a steaming [FOO
 ```
 
 <a id="ecommerce-20"></a>
-### 106. ハンバーガーのメイン画像と9コマ広告絵コンテ
+### 162. ハンバーガーのメイン画像と9コマ広告絵コンテ
 
 作成者 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-20#ecommerce-20)** · [元の投稿](https://x.com/Gdgtify/status/2049449869530775877)
 
@@ -360,7 +360,7 @@ Prompt 2: Create a 9-cell hybrid keyframe-to-transition storyboard sheet for a 1
 ```
 
 <a id="ecommerce-21"></a>
-### 107. ドネルケバブの広告用料理写真セット
+### 163. ドネルケバブの広告用料理写真セット
 
 作成者 [@iamaiistudio](https://x.com/iamaiistudio) · 3:4 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-21#ecommerce-21)** · [元の投稿](https://x.com/iamaiistudio/status/2063094917774086510)
 
@@ -389,7 +389,7 @@ Global: controlled studio lighting emphasizing meat texture and char marks, shal
 ```
 
 <a id="ecommerce-22"></a>
-### 108. 食べ物を 3D ドット絵に変える
+### 164. 食べ物を 3D ドット絵に変える
 
 作成者 [@iamaiistudio](https://x.com/iamaiistudio) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-22#ecommerce-22)** · [元の投稿](https://x.com/iamaiistudio/status/2063171137685569561)
 
@@ -404,7 +404,7 @@ Full prompt:
 ```
 
 <a id="ecommerce-23"></a>
-### 109. 古代の宮殿を舞台にした香水広告
+### 165. 古代の宮殿を舞台にした香水広告
 
 作成者 [@iamaiistudio](https://x.com/iamaiistudio) · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-23#ecommerce-23)** · [元の投稿](https://x.com/iamaiistudio/status/2063187221730185227)
 
@@ -421,7 +421,7 @@ Ancient Chinese palace perfume advertisement inspired by the legendary dancer Zh
 ```
 
 <a id="ecommerce-24"></a>
-### 110. ぬいぐるみのソーダ缶の商品写真
+### 166. ぬいぐるみのソーダ缶の商品写真
 
 作成者 [@iamaiistudio](https://x.com/iamaiistudio) · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-24#ecommerce-24)** · [元の投稿](https://x.com/iamaiistudio/status/2063261665207239055)
 
@@ -444,7 +444,7 @@ Razor-sharp focus, vivid color saturation, clean shadows, sleek commercial produ
 ```
 
 <a id="ecommerce-25"></a>
-### 111. VOLT のゴールセレブレーション広告
+### 167. VOLT のゴールセレブレーション広告
 
 作成者 [@RuzainaMeer](https://x.com/RuzainaMeer) · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-25#ecommerce-25)** · [元の投稿](https://x.com/RuzainaMeer/status/2063513621754491039)
 
@@ -463,7 +463,7 @@ A beautiful young woman in a green and white football jersey is sitting in a pac
 ```
 
 <a id="ecommerce-26"></a>
-### 112. 雷雨の中のスーパーカー広告
+### 168. 雷雨の中のスーパーカー広告
 
 作成者 [@iamrealsnow](https://x.com/iamrealsnow) · 3:2 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-26#ecommerce-26)** · [元の投稿](https://x.com/iamrealsnow/status/2063649073819959502)
 
@@ -479,7 +479,7 @@ Prompt: Supercar emerging from a storm cloud, body formed entirely from blue lig
 ```
 
 <a id="ecommerce-27"></a>
-### 113. 対比で見せる高級ジュエリーのキャンペーン
+### 169. 対比で見せる高級ジュエリーのキャンペーン
 
 作成者 [@aziz4ai](https://x.com/aziz4ai) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-27#ecommerce-27)** · [元の投稿](https://x.com/aziz4ai/status/2063737218003333288)
 
@@ -510,7 +510,7 @@ Avoid repeated concepts, repeated props, repeated backgrounds, flat lighting, we
 ```
 
 <a id="ecommerce-28"></a>
-### 114. ミニチュアのブランド世界を収めた靴
+### 170. ミニチュアのブランド世界を収めた靴
 
 作成者 [@AIwithAliya](https://x.com/AIwithAliya) · 2:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-28#ecommerce-28)** · [元の投稿](https://x.com/AIwithAliya/status/2064034557352202253)
 
@@ -523,7 +523,7 @@ A high-performance running shoe transformed into a miniature brand universe. The
 ```
 
 <a id="ecommerce-29"></a>
-### 115. カップルの場面で見せるスマートフォンの商品写真
+### 171. カップルの場面で見せるスマートフォンの商品写真
 
 作成者 [@hmontilla_](https://x.com/hmontilla_) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-29#ecommerce-29)** · [元の投稿](https://x.com/hmontilla_/status/2065072437398589669)
 
@@ -558,7 +558,7 @@ Distorted hands, extra fingers, broken anatomy, duplicated limbs, unrealistic re
 ```
 
 <a id="ecommerce-30"></a>
-### 116. 花をあしらった美容液の商品写真
+### 172. 花をあしらった美容液の商品写真
 
 作成者 [@iamaiistudio](https://x.com/iamaiistudio) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-30#ecommerce-30)** · [元の投稿](https://x.com/iamaiistudio/status/2067413876564795743)
 
@@ -575,7 +575,7 @@ full prompt:
 ```
 
 <a id="ecommerce-31"></a>
-### 117. 原材料を注記したアイスクリーム広告
+### 173. 原材料を注記したアイスクリーム広告
 
 作成者 [@iamaiistudio](https://x.com/iamaiistudio) · 2:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-31#ecommerce-31)** · [元の投稿](https://x.com/iamaiistudio/status/2067465624683700642)
 
@@ -696,7 +696,7 @@ full prompt:
 ```
 
 <a id="ecommerce-32"></a>
-### 118. 辛口チリチャツネの商品写真
+### 174. 辛口チリチャツネの商品写真
 
 作成者 [@iamaiistudio](https://x.com/iamaiistudio) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-32#ecommerce-32)** · [元の投稿](https://x.com/iamaiistudio/status/2068032837610356989)
 
@@ -711,7 +711,7 @@ Overhead shot of a glass jar of spicy tomato chili chutney on a dark stone surfa
 ```
 
 <a id="ecommerce-33"></a>
-### 119. 宙に浮く料理写真セット
+### 175. 宙に浮く料理写真セット
 
 作成者 [@iamaiistudio](https://x.com/iamaiistudio) · 4:5 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-33#ecommerce-33)** · [元の投稿](https://x.com/iamaiistudio/status/2067851560168931394)
 
@@ -726,7 +726,7 @@ A professional studio food photography series showcasing deconstructed dishes ca
 ```
 
 <a id="ecommerce-34"></a>
-### 120. VOLT Rush Citrus Burst
+### 176. VOLT Rush Citrus Burst
 
 作成者 [@iamaiistudio](https://x.com/iamaiistudio) · 2:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-34#ecommerce-34)** · [元の投稿](https://x.com/iamaiistudio/status/2071742565339320451)
 
@@ -741,7 +741,7 @@ Ultra-cinematic product photography of a neon-green energy drink can labeled "VO
 ```
 
 <a id="ecommerce-35"></a>
-### 121. ミニマルスタジオのスマホ風4分割ファッション写真
+### 177. ミニマルスタジオのスマホ風4分割ファッション写真
 
 作成者 [@craftian_keskin](https://x.com/craftian_keskin) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-35#ecommerce-35)** · [元の投稿](https://x.com/craftian_keskin/status/2048848908999135645)
 
@@ -820,7 +820,7 @@ Ultra-cinematic product photography of a neon-green energy drink can labeled "VO
 ```
 
 <a id="ecommerce-36"></a>
-### 122. 黒手袋とオレンジジュースの商業広告ポスター
+### 178. 黒手袋とオレンジジュースの商業広告ポスター
 
 作成者 [@ZaraIrahh](https://x.com/ZaraIrahh) · 2:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-36#ecommerce-36)** · [元の投稿](https://x.com/ZaraIrahh/status/2047543188626264483)
 
@@ -877,7 +877,7 @@ Sharp focus, rich contrast, high dynamic range
 ```
 
 <a id="ecommerce-37"></a>
-### 123. ダークスタジオのストリートジャージ販促ポスター
+### 179. ダークスタジオのストリートジャージ販促ポスター
 
 作成者 [@rovvmut_](https://x.com/rovvmut_) · 3:4 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-37#ecommerce-37)** · [元の投稿](https://x.com/rovvmut_/status/2048341136427950561)
 
@@ -890,7 +890,7 @@ Create a premium high-fashion streetwear promotional poster featuring a confiden
 ```
 
 <a id="ecommerce-38"></a>
-### 124. ビューティースプレーと機能タグの商品広告
+### 180. ビューティースプレーと機能タグの商品広告
 
 作成者 [@j_smeaton99](https://x.com/j_smeaton99) · 4:5 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-38#ecommerce-38)** · [元の投稿](https://x.com/j_smeaton99/status/2048961423531991526)
 
@@ -903,7 +903,7 @@ A polished, high-end product photography scene showcases a confident young woman
 ```
 
 <a id="ecommerce-39"></a>
-### 125. カフェブランドのアパレルと袋の2分割ルック
+### 181. カフェブランドのアパレルと袋の2分割ルック
 
 作成者 [@im_shahid7](https://x.com/im_shahid7) · 2:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-39#ecommerce-39)** · [元の投稿](https://x.com/im_shahid7/status/2048976229626499285)
 
@@ -922,7 +922,7 @@ Only the lower torso and hand should be visible for a stylish editorial composit
 ```
 
 <a id="ecommerce-40"></a>
-### 126. 海辺の岩場の日焼け止めミニマル商品写真
+### 182. 海辺の岩場の日焼け止めミニマル商品写真
 
 作成者 [@Strength04_X](https://x.com/Strength04_X) · 2:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-40#ecommerce-40)** · [元の投稿](https://x.com/Strength04_X/status/2048792190948938130)
 

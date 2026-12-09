@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ja/gpt-image-2-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2-prompts"><img src="assets/banner.jpg" alt="Awesome GPT Image 2 プロンプト集" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-908_cases-111111)](README_ja.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-1036_cases-111111)](README_ja.md#menu)
 [![Try GPT Image 2 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2-on_APIKO-4F46E5)](https://apiko.app/ja/models/gpt-image-2?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2-prompts&utm_content=model_try)
 [![GPT Image 2 API docs](https://img.shields.io/badge/GPT_Image_2-API_docs-111111)](https://apiko.app/ja/docs/api-manual/image-series/gpt-image-2/gpt-image-2-image-generation?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2-prompts&utm_content=docs)
 
@@ -20,7 +20,7 @@
 <a id="introduction"></a>
 ## 🌟 はじめに
 
-**GPT Image 2 のプロンプト集。そのままコピーできる無料プロンプト908件を生成画像付きで掲載。広告、キャラクター、EC、ポートレート、ポスター、UI まで揃えています。**
+**GPT Image 2 のプロンプト集。そのままコピーできる無料プロンプト1036件を生成画像付きで掲載。広告、キャラクター、EC、ポートレート、ポスター、UI まで揃えています。**
 
 そのままコピーできる GPT Image 2 のプロンプトを、生成された画像と一緒に7つのカテゴリに分けています。コピーするか、モデルページに送って使えます。
 
@@ -85,12 +85,12 @@ done
 ## 📑 目次
 
 - [⭐ おすすめ](#featured) (6)
-- [📣 広告](prompts/ad-creative_ja.md) (54) — 見出し、キャッチコピー、価格の文言までプロンプトに書いた、キャンペーンポスター、商品広告、ブランドボードです。
-- [🧩 キャラクター](prompts/character_ja.md) (33) — ポーズやコマが変わっても1つのデザインを保つ、設定画、ゲームのキーアート、アニメカードです。
+- [📣 広告](prompts/ad-creative_ja.md) (99) — 見出し、キャッチコピー、価格の文言までプロンプトに書いた、キャンペーンポスター、商品広告、ブランドボードです。
+- [🧩 キャラクター](prompts/character_ja.md) (44) — ポーズやコマが変わっても1つのデザインを保つ、設定画、ゲームのキーアート、アニメカードです。
 - [🛍️ EC](prompts/ecommerce_ja.md) (39) — 商品ページ向けのメイン画像、スタジオ写真、商品の詳細を伝えるインフォグラフィックと、同じ商品の広告用絵コンテです。
-- [📷 ポートレート](prompts/portrait_ja.md) (250) — エディトリアル写真、自撮り、フィルム風、アイドルのグリッド、アニメアバター。多くはカメラやライティングを指定しています。
-- [🪧 ポスター](prompts/poster_ja.md) (331) — 旅行、映画、料理、星座のポスター、インフォグラフィック、コラージュなど、レイアウトと文字がデザインの要になるものです。
-- [🖥️ UI](prompts/ui_ja.md) (122) — ラベル付きのパネルで構成したインターフェース画面、ブランドボード、絵コンテ、情報グラフィックです。
+- [📷 ポートレート](prompts/portrait_ja.md) (283) — エディトリアル写真、自撮り、フィルム風、アイドルのグリッド、アニメアバター。多くはカメラやライティングを指定しています。
+- [🪧 ポスター](prompts/poster_ja.md) (365) — 旅行、映画、料理、星座のポスター、インフォグラフィック、コラージュなど、レイアウトと文字がデザインの要になるものです。
+- [🖥️ UI](prompts/ui_ja.md) (127) — ラベル付きのパネルで構成したインターフェース画面、ブランドボード、絵コンテ、情報グラフィックです。
 - [🆚 比較](prompts/comparison_ja.md) (79) — プロンプトの比較テストや細部のショーケースに加え、絵コンテシートやスクリーンショットの模写も集めています。
 - [❓ よくある質問](#faq)
 - [🔗 関連リンク](#related)
@@ -125,7 +125,7 @@ A hyper-detailed cinematic isometric miniature city model of {argument name="lan
 ```
 
 <a id="poster-95"></a>
-### 462. 2つの世紀をまたぐニューヨークのシネマティックポスター
+### 551. 2つの世紀をまたぐニューヨークのシネマティックポスター
 
 作成者 [@Shinning1010](https://x.com/Shinning1010) · 3:4 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-95#poster-95)** · [元の投稿](https://x.com/Shinning1010/status/2049460661109879022)
 
@@ -138,7 +138,7 @@ Create a cinematic 3:4 vertical poster of New York City that feels truly epic an
 ```
 
 <a id="poster-176"></a>
-### 540. 古代文明のミニチュアジオラマ
+### 629. 古代文明のミニチュアジオラマ
 
 作成者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 2:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-176#poster-176)** · [元の投稿](https://x.com/Naiknelofar788/status/2054221110372405534)
 
@@ -153,7 +153,7 @@ Soft cinematic lighting with warm natural sunlight from a nearby window, shallow
 ```
 
 <a id="ui-73"></a>
-### 765. 博物館の展示物の分解組立図
+### 888. 博物館の展示物の分解組立図
 
 作成者 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-73#ui-73)** · [元の投稿](https://x.com/Gdgtify/status/2052498708521259162)
 
@@ -166,7 +166,7 @@ Soft cinematic lighting with warm natural sunlight from a nearby window, shallow
 ```
 
 <a id="character-16"></a>
-### 69. デフォルメした 3D スケーターキャラクター
+### 114. デフォルメした 3D スケーターキャラクター
 
 作成者 [@iamaiistudio](https://x.com/iamaiistudio) · 4:5 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-16#character-16)** · [元の投稿](https://x.com/iamaiistudio/status/2062038112398954712)
 
@@ -203,12 +203,12 @@ Add stickers, embroidered patches, smiley pins, doodles, skate-culture details, 
 Aspect ratio: 4:5 vertical.
 ```
 
-- **[📣 「広告」の全 54 件を見る](prompts/ad-creative_ja.md)**
-- **[🧩 「キャラクター」の全 33 件を見る](prompts/character_ja.md)**
+- **[📣 「広告」の全 99 件を見る](prompts/ad-creative_ja.md)**
+- **[🧩 「キャラクター」の全 44 件を見る](prompts/character_ja.md)**
 - **[🛍️ 「EC」の全 39 件を見る](prompts/ecommerce_ja.md)**
-- **[📷 「ポートレート」の全 250 件を見る](prompts/portrait_ja.md)**
-- **[🪧 「ポスター」の全 331 件を見る](prompts/poster_ja.md)**
-- **[🖥️ 「UI」の全 122 件を見る](prompts/ui_ja.md)**
+- **[📷 「ポートレート」の全 283 件を見る](prompts/portrait_ja.md)**
+- **[🪧 「ポスター」の全 365 件を見る](prompts/poster_ja.md)**
+- **[🖥️ 「UI」の全 127 件を見る](prompts/ui_ja.md)**
 - **[🆚 「比較」の全 79 件を見る](prompts/comparison_ja.md)**
 
 <a id="faq"></a>

@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2 提示词" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-908_cases-111111)](../README_zh-CN.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-1036_cases-111111)](../README_zh-CN.md#menu)
 [![Try GPT Image 2 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2-on_APIKO-4F46E5)](https://apiko.app/zh/models/gpt-image-2?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2-prompts&utm_content=model_try)
 [![GPT Image 2 API docs](https://img.shields.io/badge/GPT_Image_2-API_docs-111111)](https://apiko.app/zh/docs/api-manual/image-series/gpt-image-2/gpt-image-2-image-generation?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2-prompts&utm_content=docs)
 
@@ -17,7 +17,7 @@
 
 # 🖥️ UI · Awesome GPT Image 2 提示词
 
-[← 返回 README](../README_zh-CN.md) · 本页共 122 条。提示词保持原文，未翻译。
+[← 返回 README](../README_zh-CN.md) · 本页共 127 条。提示词保持原文，未翻译。
 
 > 界面截图、品牌板、分镜和信息图，都由带标注的分区拼成。
 
@@ -143,9 +143,14 @@
 - [统一网格趣味品牌 UI 图标套件](#ui-137)
 - [16 步编舞动作顺序灰度指导图](#ui-138)
 - [加拿大井地热风道原理科普信息图](#ui-139)
+- [真人写实人像防塑料感负面词](#ui-140)
+- [极简中性工作室淡粉连衣裙人像](#ui-141)
+- [商场撞衫趣拍相机界面自拍人像](#ui-142)
+- [赛博监控视角生物识别UI街拍模板](#ui-143)
+- [九大世界名城旅行白边贴纸套装](#ui-144)
 
 <a id="ui-01"></a>
-### 708. 中文野生动物信息图
+### 831. 中文野生动物信息图
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-01#ui-01)** · [原帖](https://x.com/iamaiistudio/status/2068852226844664044)
 
@@ -160,7 +165,7 @@ Design a visually rich infographic about an endangered animal using Chinese text
 ```
 
 <a id="ui-03"></a>
-### 709. 手写笔记本照片
+### 832. 手写笔记本照片
 
 作者 [@patrickassale](https://x.com/patrickassale) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-03#ui-03)** · [原帖](https://x.com/patrickassale/status/2044569086013718958)
 
@@ -173,7 +178,7 @@ Amateur photo of an open notebook lying flat, filled with handwritten notes in b
 ```
 
 <a id="ui-04"></a>
-### 710. 宋朝社交媒体动态
+### 833. 宋朝社交媒体动态
 
 作者 [@Panda20230902](https://x.com/Panda20230902) · 1:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-04#ui-04)** · [原帖](https://x.com/Panda20230902/status/2045385588065313057)
 
@@ -186,7 +191,7 @@ Amateur photo of an open notebook lying flat, filled with handwritten notes in b
 ```
 
 <a id="ui-05"></a>
-### 711. 多平台内容截图
+### 834. 多平台内容截图
 
 作者 [@MrLarus](https://x.com/MrLarus) · 1:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-05#ui-05)** · [原帖](https://x.com/MrLarus/status/2045373105041007013)
 
@@ -202,7 +207,7 @@ Amateur photo of an open notebook lying flat, filled with handwritten notes in b
 ```
 
 <a id="ui-07"></a>
-### 712. 太祖李成桂的 X 主页
+### 835. 太祖李成桂的 X 主页
 
 作者 [@SKA_Neotype](https://x.com/SKA_Neotype) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-07#ui-07)** · [原帖](https://x.com/SKA_Neotype/status/2044637900978217334)
 
@@ -215,7 +220,7 @@ Amateur photo of an open notebook lying flat, filled with handwritten notes in b
 ```
 
 <a id="ui-08"></a>
-### 713. 风格转界面设计系统
+### 836. 风格转界面设计系统
 
 作者 [@stark_nico99](https://x.com/stark_nico99) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-08#ui-08)** · [原帖](https://x.com/stark_nico99/status/2045836554451706125)
 
@@ -228,7 +233,7 @@ Amateur photo of an open notebook lying flat, filled with handwritten notes in b
 ```
 
 <a id="ui-09"></a>
-### 714. 桃太郎讲解幻灯片
+### 837. 桃太郎讲解幻灯片
 
 作者 [@yammamon](https://x.com/yammamon) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-09#ui-09)** · [原帖](https://x.com/yammamon/status/2045778624092254603)
 
@@ -241,7 +246,7 @@ Amateur photo of an open notebook lying flat, filled with handwritten notes in b
 ```
 
 <a id="ui-10"></a>
-### 715. 博物馆风汉服拆解信息图
+### 838. 博物馆风汉服拆解信息图
 
 作者 [@MrLarus](https://x.com/MrLarus) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-10#ui-10)** · [原帖](https://x.com/MrLarus/status/2045504669401653414)
 
@@ -269,7 +274,7 @@ Amateur photo of an open notebook lying flat, filled with handwritten notes in b
 ```
 
 <a id="ui-11"></a>
-### 716. 手相诊断报告
+### 839. 手相诊断报告
 
 作者 [@agi_aibusi](https://x.com/agi_aibusi) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-11#ui-11)** · [原帖](https://x.com/agi_aibusi/status/2046530764871696750)
 
@@ -284,7 +289,7 @@ GPT-image-2でこの手相を診断して詳細な鑑定書を作って
 ```
 
 <a id="ui-12"></a>
-### 717. 书法字帖页
+### 840. 书法字帖页
 
 作者 [@MrLarus](https://x.com/MrLarus) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-12#ui-12)** · [原帖](https://x.com/MrLarus/status/2046510310253539764)
 
@@ -297,7 +302,7 @@ GPT-image-2でこの手相を診断して詳細な鑑定書を作って
 ```
 
 <a id="ui-13"></a>
-### 718. 唐吉诃德促销波普海报
+### 841. 唐吉诃德促销波普海报
 
 作者 [@loglogrog](https://x.com/loglogrog) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-13#ui-13)** · [原帖](https://x.com/loglogrog/status/2046437230127034774)
 
@@ -312,7 +317,7 @@ GPT Image 2を使って、OpenClawの情報を調べてドンキの広告ポッ�
 ```
 
 <a id="ui-14"></a>
-### 719. 日本抽卡手游界面
+### 842. 日本抽卡手游界面
 
 作者 [@the_wheel_2024](https://x.com/the_wheel_2024) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-14#ui-14)** · [原帖](https://x.com/the_wheel_2024/status/2046519658166317160)
 
@@ -325,7 +330,7 @@ GPT Image 2を使って、OpenClawの情報を調べてドンキの広告ポッ�
 ```
 
 <a id="ui-17"></a>
-### 720. 赛博朋克霓虹界面设计系统
+### 843. 赛博朋克霓虹界面设计系统
 
 作者 [@AZLnfvp](https://x.com/AZLnfvp) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-17#ui-17)** · [原帖](https://x.com/AZLnfvp/status/2046468976092533180)
 
@@ -338,7 +343,7 @@ GPT Image 2を使って、OpenClawの情報を調べてドンキの広告ポッ�
 ```
 
 <a id="ui-19"></a>
-### 721. 日本 AI 游戏开发概览幻灯片
+### 844. 日本 AI 游戏开发概览幻灯片
 
 作者 [@ailovedirector](https://x.com/ailovedirector) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-19#ui-19)** · [原帖](https://x.com/ailovedirector/status/2046905387274891296)
 
@@ -353,7 +358,7 @@ GPT Image 2を使って、OpenClawの情報を調べてドンキの広告ポッ�
 ```
 
 <a id="ui-20"></a>
-### 722. 塞尔达风 PvP 游戏截图
+### 845. 塞尔达风 PvP 游戏截图
 
 作者 [@khaiinit](https://x.com/khaiinit) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-20#ui-20)** · [原帖](https://x.com/khaiinit/status/2047219694130827273)
 
@@ -366,7 +371,7 @@ based on the generated character help me generate a screenshot of screenshot of 
 ```
 
 <a id="ui-21"></a>
-### 723. 参考图风格的落地页
+### 846. 参考图风格的落地页
 
 作者 [@D_studioproject](https://x.com/D_studioproject) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-21#ui-21)** · [原帖](https://x.com/D_studioproject/status/2047212826264211540)
 
@@ -381,7 +386,7 @@ Create a landing page using this image as a reference for style and color gradin
 ```
 
 <a id="ui-23"></a>
-### 724. Apple Pods Pro 3 耳机电商信息图
+### 847. Apple Pods Pro 3 耳机电商信息图
 
 作者 [@meng_dagg695](https://x.com/meng_dagg695) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-23#ui-23)** · [原帖](https://x.com/meng_dagg695/status/2047935217231663186)
 
@@ -485,7 +490,7 @@ Render Quality: Hyperrealistic, clean ad aesthetic,
 ```
 
 <a id="ui-24"></a>
-### 725. Apple Pods Pro 3 耳塞电商信息图
+### 848. Apple Pods Pro 3 耳塞电商信息图
 
 作者 [@rovvmut_](https://x.com/rovvmut_) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-24#ui-24)** · [原帖](https://x.com/rovvmut_/status/2047912710365761828)
 
@@ -498,7 +503,7 @@ High-impact e-commerce infographic for "Apple Pods Pro 3" wireless earbuds.
 ```
 
 <a id="ui-25"></a>
-### 726. 美妆产品商业营销摄影
+### 849. 美妆产品商业营销摄影
 
 作者 [@AIwithSarah_](https://x.com/AIwithSarah_) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-25#ui-25)** · [原帖](https://x.com/AIwithSarah_/status/2047904483359760677)
 
@@ -511,7 +516,7 @@ A high-resolution commercial marketing photograph features a young woman with sl
 ```
 
 <a id="ui-26"></a>
-### 727. 3A 游戏截图概念设计
+### 850. 3A 游戏截图概念设计
 
 作者 [@ChiefMonkeyMike](https://x.com/ChiefMonkeyMike) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-26#ui-26)** · [原帖](https://x.com/ChiefMonkeyMike/status/2047828814580138156)
 
@@ -524,7 +529,7 @@ generate screenshots from a AAA video game based off what The Sims Castaways seq
 ```
 
 <a id="ui-27"></a>
-### 728. 西班牙语晨间美妆缩略图
+### 851. 西班牙语晨间美妆缩略图
 
 作者 [@S0N_IA_](https://x.com/S0N_IA_) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-27#ui-27)** · [原帖](https://x.com/S0N_IA_/status/2047414367243657296)
 
@@ -537,7 +542,7 @@ A vertical 9:16 TikTok-style GRWM beauty thumbnail set in a warm, sunlit Mediter
 ```
 
 <a id="ui-28"></a>
-### 729. 电影感城市爆炸追逐
+### 852. 电影感城市爆炸追逐
 
 作者 [@Gugombly](https://x.com/Gugombly) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-28#ui-28)** · [原帖](https://x.com/Gugombly/status/2047310862428303636)
 
@@ -550,7 +555,7 @@ A cinematic photorealistic action scene in a rainy downtown city street canyon, 
 ```
 
 <a id="ui-29"></a>
-### 730. 动漫虚拟主播我的世界直播缩略图
+### 853. 动漫虚拟主播我的世界直播缩略图
 
 作者 [@rerxmsz06](https://x.com/rerxmsz06) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-29#ui-29)** · [原帖](https://x.com/rerxmsz06/status/2047261622121705782)
 
@@ -563,7 +568,7 @@ A vibrant anime-style YouTube thumbnail for a livestream gaming broadcast, in a 
 ```
 
 <a id="ui-30"></a>
-### 731. 治愈动漫 ASMR 采耳少女
+### 854. 治愈动漫 ASMR 采耳少女
 
 作者 [@Shion_yamabuki](https://x.com/Shion_yamabuki) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-30#ui-30)** · [原帖](https://x.com/Shion_yamabuki/status/2047232198382964969)
 
@@ -576,7 +581,7 @@ A soft, dreamy anime illustration of a cute young woman doing ASMR in a cozy bed
 ```
 
 <a id="ui-36"></a>
-### 732. 赛博朋克 404 女巫召唤
+### 855. 赛博朋克 404 女巫召唤
 
 作者 [@Eris_Create_Lab](https://x.com/Eris_Create_Lab) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-36#ui-36)** · [原帖](https://x.com/Eris_Create_Lab/status/2047537707904274795)
 
@@ -589,7 +594,7 @@ A dramatic anime-style cyberpunk witch standing on a dark rooftop high above a d
 ```
 
 <a id="ui-38"></a>
-### 733. 动漫音乐集训宣传海报
+### 856. 动漫音乐集训宣传海报
 
 作者 [@sorane_aimusic](https://x.com/sorane_aimusic) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-38#ui-38)** · [原帖](https://x.com/sorane_aimusic/status/2047507066697507134)
 
@@ -602,7 +607,7 @@ Create a dramatic Japanese anime-style promotional thumbnail poster for an event
 ```
 
 <a id="ui-39"></a>
-### 734. 热带鹦鹉像素马赛克
+### 857. 热带鹦鹉像素马赛克
 
 作者 [@erikmackinnon](https://x.com/erikmackinnon) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-39#ui-39)** · [原帖](https://x.com/erikmackinnon/status/2048190288179675290)
 
@@ -615,7 +620,7 @@ A vibrant pixel-art style mosaic of a tropical parrot perched on a small brown b
 ```
 
 <a id="ui-40"></a>
-### 735. 温室酒吧里的金色鸡尾酒
+### 858. 温室酒吧里的金色鸡尾酒
 
 作者 [@FernandesK47117](https://x.com/FernandesK47117) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-40#ui-40)** · [原帖](https://x.com/FernandesK47117/status/2048183925294371147)
 
@@ -628,7 +633,7 @@ A cinematic vertical photo of a hand holding up a large balloon wine glass fille
 ```
 
 <a id="ui-41"></a>
-### 736. 多格图板模板
+### 859. 多格图板模板
 
 作者 [@aimikoda](https://x.com/aimikoda) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-41#ui-41)** · [原帖](https://x.com/aimikoda/status/2048183782876778821)
 
@@ -641,7 +646,7 @@ Create a {argument name="grid layout" default="4x3"} borderless grid where each 
 ```
 
 <a id="ui-42"></a>
-### 737. 手写逼真信件
+### 860. 手写逼真信件
 
 作者 [@mosthssan](https://x.com/mosthssan) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-42#ui-42)** · [原帖](https://x.com/mosthssan/status/2048160477658980711)
 
@@ -654,7 +659,7 @@ Create a highly realistic image of a handwritten letter containing a ({argument 
 ```
 
 <a id="ui-44"></a>
-### 738. 动漫少女与男子约会拼贴照
+### 861. 动漫少女与男子约会拼贴照
 
 作者 [@AIillust_studio](https://x.com/AIillust_studio) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-44#ui-44)** · [原帖](https://x.com/AIillust_studio/status/2048099186214900130)
 
@@ -667,7 +672,7 @@ A 4x4 photo collage of 16 warm, cinematic lifestyle snapshots featuring a real a
 ```
 
 <a id="ui-45"></a>
-### 739. 奢华生活野马照片
+### 862. 奢华生活野马照片
 
 作者 [@Just_sharon7](https://x.com/Just_sharon7) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-45#ui-45)** · [原帖](https://x.com/Just_sharon7/status/2048095904138485962)
 
@@ -680,7 +685,7 @@ A stylish young woman with {argument name="hair style" default="long wavy blonde
 ```
 
 <a id="ui-47"></a>
-### 740. 哥特机器人战士大教堂主视觉
+### 863. 哥特机器人战士大教堂主视觉
 
 作者 [@yanagihara_0805](https://x.com/yanagihara_0805) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-47#ui-47)** · [原帖](https://x.com/yanagihara_0805/status/2048085829713842405)
 
@@ -693,7 +698,7 @@ A cinematic dark fantasy anime illustration in a ruined gothic cathedral, vertic
 ```
 
 <a id="ui-48"></a>
-### 741. 云朵形状涂鸦生成
+### 864. 云朵形状涂鸦生成
 
 作者 [@Gorden_Sun](https://x.com/Gorden_Sun) · 5:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-48#ui-48)** · [原帖](https://x.com/Gorden_Sun/status/2048080137149899133)
 
@@ -706,7 +711,7 @@ Based on the shape of the {argument name="subject" default="clouds"} in the imag
 ```
 
 <a id="ui-50"></a>
-### 742. 居酒屋实景里的动漫角色
+### 865. 居酒屋实景里的动漫角色
 
 作者 [@sub_raw_jin](https://x.com/sub_raw_jin) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-50#ui-50)** · [原帖](https://x.com/sub_raw_jin/status/2048066779835220392)
 
@@ -719,7 +724,7 @@ A candid indoor restaurant photo in a realistic anime-inspired style, showing tw
 ```
 
 <a id="ui-51"></a>
-### 743. 冬季帐篷里的动漫露营者
+### 866. 冬季帐篷里的动漫露营者
 
 作者 [@sub_raw_jin](https://x.com/sub_raw_jin) · 2:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-51#ui-51)** · [原帖](https://x.com/sub_raw_jin/status/2048066779835220392)
 
@@ -732,7 +737,7 @@ A cozy winter camping scene inside a large beige canvas tent, rendered as a semi
 ```
 
 <a id="ui-52"></a>
-### 744. 宝马性能社交海报
+### 867. 宝马性能社交海报
 
 作者 [@harboriis](https://x.com/harboriis) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-52#ui-52)** · [原帖](https://x.com/harboriis/status/2048063332624843046)
 
@@ -747,7 +752,7 @@ Create a 4:5 vertical social poster in ultra high resolution, 8K print quality s
 ```
 
 <a id="ui-53"></a>
-### 745. 电影感鸡肉馍馍广告海报
+### 868. 电影感鸡肉馍馍广告海报
 
 作者 [@Diplomeme](https://x.com/Diplomeme) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-53#ui-53)** · [原帖](https://x.com/Diplomeme/status/2048060325925470358)
 
@@ -760,7 +765,7 @@ A hyper-realistic cinematic street-food advertisement poster for {argument name=
 ```
 
 <a id="ui-54"></a>
-### 746. 怀旧 16 张情侣照片网格
+### 869. 怀旧 16 张情侣照片网格
 
 作者 [@zenkaiAI](https://x.com/zenkaiAI) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-54#ui-54)** · [原帖](https://x.com/zenkaiAI/status/2048051889460437351)
 
@@ -773,7 +778,7 @@ A hyper-realistic cinematic street-food advertisement poster for {argument name=
 ```
 
 <a id="ui-55"></a>
-### 747. 动漫 BL 宣传缩略图
+### 870. 动漫 BL 宣传缩略图
 
 作者 [@himukai_an](https://x.com/himukai_an) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-55#ui-55)** · [原帖](https://x.com/himukai_an/status/2047981800535085555)
 
@@ -786,7 +791,7 @@ A bright, polished anime-style promotional thumbnail with a summer romance atmos
 ```
 
 <a id="ui-56"></a>
-### 748. 夜晚的艺术家与空灵缪斯
+### 871. 夜晚的艺术家与空灵缪斯
 
 作者 [@almimeister](https://x.com/almimeister) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-56#ui-56)** · [原帖](https://x.com/almimeister/status/2048309710118687101)
 
@@ -799,7 +804,7 @@ A cinematic anime-inspired digital illustration set at night inside a cozy artis
 ```
 
 <a id="ui-57"></a>
-### 749. 手绘分镜表
+### 872. 手绘分镜表
 
 作者 [@saniaspeaks_](https://x.com/saniaspeaks_) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-57#ui-57)** · [原帖](https://x.com/saniaspeaks_/status/2050465100973191219)
 
@@ -814,7 +819,7 @@ This Storyboard sheet use for this video created with GPT image 2 Storyboard she
 ```
 
 <a id="ui-58"></a>
-### 750. 前后端数据库 SaaS 信息图
+### 873. 前后端数据库 SaaS 信息图
 
 作者 [@alantech_](https://x.com/alantech_) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-58#ui-58)** · [原帖](https://x.com/alantech_/status/2050462324486783060)
 
@@ -829,7 +834,7 @@ gpt image 2生图能力真的恐怖啊，这是我的提示词： 01 前端（�
 ```
 
 <a id="ui-59"></a>
-### 751. 个人形象分析图卡
+### 874. 个人形象分析图卡
 
 作者 [@you1873118](https://x.com/you1873118) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-59#ui-59)** · [原帖](https://x.com/you1873118/status/2050446427105759269)
 
@@ -842,7 +847,7 @@ GPT-Image-2的一个妙用形象 这个提示词是一个老哥发我的 我试�
 ```
 
 <a id="ui-60"></a>
-### 752. 12 格分镜海报
+### 875. 12 格分镜海报
 
 作者 [@bmx_ai13](https://x.com/bmx_ai13) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-60#ui-60)** · [原帖](https://x.com/bmx_ai13/status/2050432594647642414)
 
@@ -857,7 +862,7 @@ A super simple workflow: 2 character images → GPT Image 2.0 storyboard → See
 ```
 
 <a id="ui-61"></a>
-### 753. 品牌拼贴社交模板
+### 876. 品牌拼贴社交模板
 
 作者 [@aiistudiocom](https://x.com/aiistudiocom) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-61#ui-61)** · [原帖](https://x.com/aiistudiocom/status/2051241633921049024)
 
@@ -871,7 +876,7 @@ Act as a Social Media Art Director and Digital Collage Artist specializing in bo
 ```
 
 <a id="ui-62"></a>
-### 754. 穿搭拆解图表
+### 877. 穿搭拆解图表
 
 作者 [@Shinning1010](https://x.com/Shinning1010) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-62#ui-62)** · [原帖](https://x.com/Shinning1010/status/2051230882069901713)
 
@@ -892,7 +897,7 @@ Chinese text, long text, messy layout, old parchment background, yellow aged pap
 ```
 
 <a id="ui-63"></a>
-### 755. 食谱信息图版式
+### 878. 食谱信息图版式
 
 作者 [@aiistudiocom](https://x.com/aiistudiocom) · 5:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-63#ui-63)** · [原帖](https://x.com/aiistudiocom/status/2051060312351342957)
 
@@ -905,7 +910,7 @@ Create step-by-step recipe infographic for creamy garlic mushroom pasta, top-dow
 ```
 
 <a id="ui-64"></a>
-### 756. 个人色彩分析图板
+### 879. 个人色彩分析图板
 
 作者 [@ZaraIrahh](https://x.com/ZaraIrahh) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-64#ui-64)** · [原帖](https://x.com/ZaraIrahh/status/2049730770474877234)
 
@@ -918,7 +923,7 @@ Create a personal color analysis graphic using this portrait. Point out which se
 ```
 
 <a id="ui-65"></a>
-### 757. 未来大厅时装连拍序列
+### 880. 未来大厅时装连拍序列
 
 作者 [@weiinberg](https://x.com/weiinberg) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-65#ui-65)** · [原帖](https://x.com/weiinberg/status/2049730563393884265)
 
@@ -947,7 +952,7 @@ Aspect Ratio: 3:4
 ```
 
 <a id="ui-66"></a>
-### 758. 带标注的咖啡桌情绪板
+### 881. 带标注的咖啡桌情绪板
 
 作者 [@Ciri_ai](https://x.com/Ciri_ai) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-66#ui-66)** · [原帖](https://x.com/Ciri_ai/status/2049721047696732550)
 
@@ -986,7 +991,7 @@ The final result should look like an emotionally styled version of the original 
 ```
 
 <a id="ui-67"></a>
-### 759. 高级时装饮料营销板
+### 882. 高级时装饮料营销板
 
 作者 [@SPEEDAI07](https://x.com/SPEEDAI07) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-67#ui-67)** · [原帖](https://x.com/SPEEDAI07/status/2049713995851202786)
 
@@ -1093,7 +1098,7 @@ Aspect ratio: vertical (9:16 preferred)
 ```
 
 <a id="ui-68"></a>
-### 760. 全网百万关注挑战界面设计
+### 883. 全网百万关注挑战界面设计
 
 作者 [@cellinlab](https://x.com/cellinlab) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-68#ui-68)** · [原帖](https://x.com/cellinlab/status/2051865803855630375)
 
@@ -1108,7 +1113,7 @@ Aspect ratio: vertical (9:16 preferred)
 ```
 
 <a id="ui-69"></a>
-### 761. 舒适日出书桌平铺图
+### 884. 舒适日出书桌平铺图
 
 作者 [@Taaruk_](https://x.com/Taaruk_) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-69#ui-69)** · [原帖](https://x.com/Taaruk_/status/2052422212423196925)
 
@@ -1126,7 +1131,7 @@ Ultra cozy study desk scene during early morning golden hour, cluttered but aest
 ```
 
 <a id="ui-70"></a>
-### 762. 定制汽车蓝图草图渲染
+### 885. 定制汽车蓝图草图渲染
 
 作者 [@ShamiWeb3](https://x.com/ShamiWeb3) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-70#ui-70)** · [原帖](https://x.com/ShamiWeb3/status/2052398818533220652)
 
@@ -1145,7 +1150,7 @@ Blueprint background in soft light-blue or sepia technical-paper texture, ultra-
 ```
 
 <a id="ui-71"></a>
-### 763. 莫斯科风味美食信息图
+### 886. 莫斯科风味美食信息图
 
 作者 [@AIwithAliya](https://x.com/AIwithAliya) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-71#ui-71)** · [原帖](https://x.com/AIwithAliya/status/2052412558678905255)
 
@@ -1162,7 +1167,7 @@ Minimal high-end infographic titled "FLAVORS OF MOSCOW", soft off-white backgrou
 ```
 
 <a id="ui-72"></a>
-### 764. 足球球衣 Q 版手办
+### 887. 足球球衣 Q 版手办
 
 作者 [@mehvishs25](https://x.com/mehvishs25) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-72#ui-72)** · [原帖](https://x.com/mehvishs25/status/2052558799647703180)
 
@@ -1177,7 +1182,7 @@ Minimal high-end infographic titled "FLAVORS OF MOSCOW", soft off-white backgrou
 ```
 
 <a id="ui-73"></a>
-### 765. 博物馆爆炸组装图
+### 888. 博物馆爆炸组装图
 
 作者 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-73#ui-73)** · [原帖](https://x.com/Gdgtify/status/2052498708521259162)
 
@@ -1190,7 +1195,7 @@ Minimal high-end infographic titled "FLAVORS OF MOSCOW", soft off-white backgrou
 ```
 
 <a id="ui-74"></a>
-### 766. X 个人资料卡抠图女孩
+### 889. X 个人资料卡抠图女孩
 
 作者 [@you1873118](https://x.com/you1873118) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-74#ui-74)** · [原帖](https://x.com/you1873118/status/2052549593100136583)
 
@@ -1203,7 +1208,7 @@ Minimal high-end infographic titled "FLAVORS OF MOSCOW", soft off-white backgrou
 ```
 
 <a id="ui-75"></a>
-### 767. 手机屏幕破屏广告
+### 890. 手机屏幕破屏广告
 
 作者 [@you1873118](https://x.com/you1873118) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-75#ui-75)** · [原帖](https://x.com/you1873118/status/2052624395932455061)
 
@@ -1248,7 +1253,7 @@ Minimal high-end infographic titled "FLAVORS OF MOSCOW", soft off-white backgrou
 ```
 
 <a id="ui-76"></a>
-### 768. 异想天开的民俗涂鸦插画
+### 891. 异想天开的民俗涂鸦插画
 
 作者 [@john_my07](https://x.com/john_my07) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-76#ui-76)** · [原帖](https://x.com/john_my07/status/2052990299073630400)
 
@@ -1261,7 +1266,7 @@ Reimagine the full image as a whimsical handcrafted folk-art illustration filled
 ```
 
 <a id="ui-77"></a>
-### 769. 车辆参考工程信息图
+### 892. 车辆参考工程信息图
 
 作者 [@mehvishs25](https://x.com/mehvishs25) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-77#ui-77)** · [原帖](https://x.com/mehvishs25/status/2052787699153838452)
 
@@ -1299,7 +1304,7 @@ A stunning ultra-detailed realistic render of the {VEHICLE_NAME} placed at the c
 ```
 
 <a id="ui-78"></a>
-### 770. 温网直播转播截图
+### 893. 温网直播转播截图
 
 作者 [@egeberkina](https://x.com/egeberkina) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-78#ui-78)** · [原帖](https://x.com/egeberkina/status/2053931249794691081)
 
@@ -1312,7 +1317,7 @@ A screenshot from a live Wimbledon TV broadcast during a packed Centre Court mat
 ```
 
 <a id="ui-79"></a>
-### 771. 手写学习信息图海报
+### 894. 手写学习信息图海报
 
 作者 [@YaZoraiz](https://x.com/YaZoraiz) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-79#ui-79)** · [原帖](https://x.com/YaZoraiz/status/2054264025178079718)
 
@@ -1332,7 +1337,7 @@ Ultra-detailed, 4K resolution, top-down flat lay perspective, modern stationery 
 ```
 
 <a id="ui-80"></a>
-### 772. 品牌形象情绪板系统
+### 895. 品牌形象情绪板系统
 
 作者 [@SaasJunctionHQ](https://x.com/SaasJunctionHQ) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-80#ui-80)** · [原帖](https://x.com/SaasJunctionHQ/status/2054666436698845299)
 
@@ -1345,7 +1350,7 @@ Full-blown brand identity system [BRAND NAME] — Brand Identity Moodboard STEP 
 ```
 
 <a id="ui-81"></a>
-### 773. 景观建筑图板
+### 896. 景观建筑图板
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-81#ui-81)** · [原帖](https://x.com/iamaiistudio/status/2054654236705845670)
 
@@ -1358,7 +1363,7 @@ Generate a 3:4 vertical, competition-grade landscape architecture presentation b
 ```
 
 <a id="ui-82"></a>
-### 774. 平面设计作品集样机
+### 897. 平面设计作品集样机
 
 作者 [@abs_uiux](https://x.com/abs_uiux) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-82#ui-82)** · [原帖](https://x.com/abs_uiux/status/2054594512983310572)
 
@@ -1371,7 +1376,7 @@ Create a premium graphic design portfolio mockup in a professional creative stud
 ```
 
 <a id="ui-83"></a>
-### 775. 新黑色电影角色设计板
+### 898. 新黑色电影角色设计板
 
 作者 [@Mind_Boticni](https://x.com/Mind_Boticni) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-83#ui-83)** · [原帖](https://x.com/Mind_Boticni/status/2054542152781431075)
 
@@ -1384,7 +1389,7 @@ Create a cinematic realistic character design board for a high-budget neo-noir f
 ```
 
 <a id="ui-84"></a>
-### 776. 向日性建筑图板
+### 899. 向日性建筑图板
 
 作者 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-84#ui-84)** · [原帖](https://x.com/Gdgtify/status/2055773537257034007)
 
@@ -1397,7 +1402,7 @@ Create a cinematic realistic character design board for a high-budget neo-noir f
 ```
 
 <a id="ui-85"></a>
-### 777. 品牌形象规范图板
+### 900. 品牌形象规范图板
 
 作者 [@Shorelyn_](https://x.com/Shorelyn_) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-85#ui-85)** · [原帖](https://x.com/Shorelyn_/status/2055681687284293991)
 
@@ -1512,7 +1517,7 @@ visually consistent and detailed
 ```
 
 <a id="ui-86"></a>
-### 778. 2027 插画桌历
+### 901. 2027 插画桌历
 
 作者 [@Mind_Boticni](https://x.com/Mind_Boticni) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-86#ui-86)** · [原帖](https://x.com/Mind_Boticni/status/2055663029195575396)
 
@@ -1525,7 +1530,7 @@ use this reference photo to create a desktop calendar for January-December 2027.
 ```
 
 <a id="ui-87"></a>
-### 779. 单色奢华汽车海报网格
+### 902. 单色奢华汽车海报网格
 
 作者 [@Ozayrr_irl](https://x.com/Ozayrr_irl) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-87#ui-87)** · [原帖](https://x.com/Ozayrr_irl/status/2056179631389126895)
 
@@ -1546,7 +1551,7 @@ Prompt⤵️
 ```
 
 <a id="ui-88"></a>
-### 780. 车辆爆炸视图
+### 903. 车辆爆炸视图
 
 作者 [@CharaspowerAI](https://x.com/CharaspowerAI) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-88#ui-88)** · [原帖](https://x.com/CharaspowerAI/status/2056049620753449271)
 
@@ -1560,7 +1565,7 @@ Create an ultra detailed exploded view of the iconic [vehicle name].
 ```
 
 <a id="ui-89"></a>
-### 781. 男士变帅分析海报
+### 904. 男士变帅分析海报
 
 作者 [@frametheory058](https://x.com/frametheory058) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-89#ui-89)** · [原帖](https://x.com/frametheory058/status/2056038533962555737)
 
@@ -1723,7 +1728,7 @@ QUALITY:
 ```
 
 <a id="ui-90"></a>
-### 782. 东京粉色时尚拼贴
+### 905. 东京粉色时尚拼贴
 
 作者 [@Mind_Boticni](https://x.com/Mind_Boticni) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-90#ui-90)** · [原帖](https://x.com/Mind_Boticni/status/2056013715892514937)
 
@@ -1742,7 +1747,7 @@ Create a premium 1:1 luxury fashion collage featuring the same stylish Japanese 
 ```
 
 <a id="ui-91"></a>
-### 783. 索尼相机参考信息图
+### 906. 索尼相机参考信息图
 
 作者 [@j_smeaton99](https://x.com/j_smeaton99) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-91#ui-91)** · [原帖](https://x.com/j_smeaton99/status/2056003752927379750)
 
@@ -1841,7 +1846,7 @@ The final result should resemble a professionally published photography-equipmen
 ```
 
 <a id="ui-92"></a>
-### 784. 桌面配置盘点信息图
+### 907. 桌面配置盘点信息图
 
 作者 [@DilshadAI1](https://x.com/DilshadAI1) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-92#ui-92)** · [原帖](https://x.com/DilshadAI1/status/2055962696936468714)
 
@@ -1856,7 +1861,7 @@ Create a visual-first, editorial-style infographic auditing the desk setup in th
 ```
 
 <a id="ui-93"></a>
-### 785. 各国体育信息图
+### 908. 各国体育信息图
 
 作者 [@MrDasOnX](https://x.com/MrDasOnX) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-93#ui-93)** · [原帖](https://x.com/MrDasOnX/status/2055892804744929544)
 
@@ -1900,7 +1905,7 @@ Design rules:
 ```
 
 <a id="ui-94"></a>
-### 786. 模切贴纸插画
+### 909. 模切贴纸插画
 
 作者 [@Ciri_ai](https://x.com/Ciri_ai) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-94#ui-94)** · [原帖](https://x.com/Ciri_ai/status/2056616223547548106)
 
@@ -1915,7 +1920,7 @@ Transform the uploaded image into a premium die-cut sticker illustration while k
 ```
 
 <a id="ui-95"></a>
-### 787. 韦特塔罗牌
+### 910. 韦特塔罗牌
 
 作者 [@itsphotogptai](https://x.com/itsphotogptai) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-95#ui-95)** · [原帖](https://x.com/itsphotogptai/status/2056400494709690591)
 
@@ -1928,7 +1933,7 @@ Create a Tarot card based on what you know about me, in the classic style of Rid
 ```
 
 <a id="ui-96"></a>
-### 788. 情景喜剧片头分镜表
+### 911. 情景喜剧片头分镜表
 
 作者 [@KimAkiyama81](https://x.com/KimAkiyama81) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-96#ui-96)** · [原帖](https://x.com/KimAkiyama81/status/2059390326578511931)
 
@@ -1941,7 +1946,7 @@ Create a professional film production storyboard for a 15-second sitcom intro mo
 ```
 
 <a id="ui-97"></a>
-### 789. 品牌形象规范图板
+### 912. 品牌形象规范图板
 
 作者 [@Ciri_ai](https://x.com/Ciri_ai) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-97#ui-97)** · [原帖](https://x.com/Ciri_ai/status/2060938931588472932)
 
@@ -1958,7 +1963,7 @@ variations ---  TYPOGRAPHY SYSTEM (MATCH PERSONALITY) Select typography style ba
 ```
 
 <a id="ui-98"></a>
-### 790. 可收藏科学百科卡片
+### 913. 可收藏科学百科卡片
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-98#ui-98)** · [原帖](https://x.com/iamaiistudio/status/2061509471810302050)
 
@@ -1977,7 +1982,7 @@ Use a light clean background, soft coordinated colors, subtle shadows, refined s
 ```
 
 <a id="ui-99"></a>
-### 791. 宠物世界杯分镜表
+### 914. 宠物世界杯分镜表
 
 作者 [@CamikaApp](https://x.com/CamikaApp) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-99#ui-99)** · [原帖](https://x.com/CamikaApp/status/2062355101877231959)
 
@@ -2027,7 +2032,7 @@ No real soccer team logos, no FIFA/Champions League/UEFA/World Cup branding, no 
 ```
 
 <a id="ui-100"></a>
-### 792. 电影感联系表生成器
+### 915. 电影感联系表生成器
 
 作者 [@KingNyalTut](https://x.com/KingNyalTut) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-100#ui-100)** · [原帖](https://x.com/KingNyalTut/status/2062330612279611656)
 
@@ -2067,7 +2072,7 @@ A wide cinematic exterior of the Whitmore estate at dusk in Buckhead, Atlanta. T
 ```
 
 <a id="ui-101"></a>
-### 793. 技术风食物标注信息图
+### 916. 技术风食物标注信息图
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-101#ui-101)** · [原帖](https://x.com/iamaiistudio/status/2062264967722934629)
 
@@ -2080,7 +2085,7 @@ Generate an infographic image of any food item, combining a realistic photograph
 ```
 
 <a id="ui-102"></a>
-### 794. 巴扎劫案分镜卡
+### 917. 巴扎劫案分镜卡
 
 作者 [@aimikoda](https://x.com/aimikoda) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-102#ui-102)** · [原帖](https://x.com/aimikoda/status/2062223135454249178)
 
@@ -2153,7 +2158,7 @@ Grid: 12 panels in a 4x3 storyboard sheet; fast-cut caper montage with a shared 
 ```
 
 <a id="ui-103"></a>
-### 795. 奢华新手包愿景板
+### 918. 奢华新手包愿景板
 
 作者 [@mehvishs25](https://x.com/mehvishs25) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-103#ui-103)** · [原帖](https://x.com/mehvishs25/status/2062355934589108655)
 
@@ -2205,7 +2210,7 @@ Quality: hyper-detailed, ultra-realistic materials, photorealistic objects, cine
 ```
 
 <a id="ui-104"></a>
-### 796. 压印金属 Logo 浮雕
+### 919. 压印金属 Logo 浮雕
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-104#ui-104)** · [原帖](https://x.com/iamaiistudio/status/2063065673740497022)
 
@@ -2230,7 +2235,7 @@ Render: Ray tracing enabled for self-shadowing. Full sharpness edge to edge. Uni
 ```
 
 <a id="ui-105"></a>
-### 797. 雕塑感水果包装设计
+### 920. 雕塑感水果包装设计
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-105#ui-105)** · [原帖](https://x.com/iamaiistudio/status/2062959343658754160)
 
@@ -2249,7 +2254,7 @@ Soft diffused studio lighting, gentle drop shadows, set against a solid pastel [
 ```
 
 <a id="ui-106"></a>
-### 798. 奢华香水信息图广告
+### 921. 奢华香水信息图广告
 
 作者 [@iamrealsnow](https://x.com/iamrealsnow) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-106#ui-106)** · [原帖](https://x.com/iamrealsnow/status/2062888729023557979)
 
@@ -2275,7 +2280,7 @@ Style references: Chanel, Dior, Tom Ford, Maison Francis Kurkdjian, luxury fashi
 ```
 
 <a id="ui-107"></a>
-### 799. 3A 游戏加载画面人像
+### 922. 3A 游戏加载画面人像
 
 作者 [@yulikay](https://x.com/yulikay) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-107#ui-107)** · [原帖](https://x.com/yulikay/status/2062850006537953367)
 
@@ -2350,7 +2355,7 @@ Output
 ```
 
 <a id="ui-108"></a>
-### 800. 能量饮料分镜网格
+### 923. 能量饮料分镜网格
 
 作者 [@Strength04_X](https://x.com/Strength04_X) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-108#ui-108)** · [原帖](https://x.com/Strength04_X/status/2063256718902219255)
 
@@ -2365,7 +2370,7 @@ KLING AI 3.0 PROMPT :- This is a storyboard image containing 6 frames arranged i
 ```
 
 <a id="ui-109"></a>
-### 801. 动漫短片开发板
+### 924. 动漫短片开发板
 
 作者 [@HeyAbhishek](https://x.com/HeyAbhishek) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-109#ui-109)** · [原帖](https://x.com/HeyAbhishek/status/2063271070426435756)
 
@@ -2415,7 +2420,7 @@ Make this a clean, highly polished, premium-quality anime pre-production board w
 ```
 
 <a id="ui-110"></a>
-### 802. 杂志风解剖信息图海报
+### 925. 杂志风解剖信息图海报
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-110#ui-110)** · [原帖](https://x.com/iamaiistudio/status/2063202176344932732)
 
@@ -2473,7 +2478,7 @@ High-detail 3D illustration of the human liver, showing the Right Lobe, Left Lob
 ```
 
 <a id="ui-111"></a>
-### 803. 石墨咖啡馆分镜
+### 926. 石墨咖啡馆分镜
 
 作者 [@insmind_com](https://x.com/insmind_com) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-111#ui-111)** · [原帖](https://x.com/insmind_com/status/2063252153612017766)
 
@@ -2492,7 +2497,7 @@ Use rough pencil lines, grayscale shading, sketch texture, cinematic storyboard 
 ```
 
 <a id="ui-112"></a>
-### 804. 威尼斯旅行博主拼贴
+### 927. 威尼斯旅行博主拼贴
 
 作者 [@ZaraIrahh](https://x.com/ZaraIrahh) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-112#ui-112)** · [原帖](https://x.com/ZaraIrahh/status/2063432414945591594)
 
@@ -2509,7 +2514,7 @@ Style: ultra-realistic travel vlog collage, Venice street photography, handheld 
 ```
 
 <a id="ui-113"></a>
-### 805. 现代食谱信息图板
+### 928. 现代食谱信息图板
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-113#ui-113)** · [原帖](https://x.com/iamaiistudio/status/2063724080717783194)
 
@@ -2524,7 +2529,7 @@ Full prompt:
 ```
 
 <a id="ui-114"></a>
-### 806. INNER SIGNAL 品牌海报系列
+### 929. INNER SIGNAL 品牌海报系列
 
 作者 [@bmx_ai13](https://x.com/bmx_ai13) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-114#ui-114)** · [原帖](https://x.com/bmx_ai13/status/2063726489905123489)
 
@@ -2601,7 +2606,7 @@ Full prompt:
 ```
 
 <a id="ui-115"></a>
-### 807. 工业包装设计稿
+### 930. 工业包装设计稿
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-115#ui-115)** · [原帖](https://x.com/iamaiistudio/status/2063735848257167383)
 
@@ -2626,7 +2631,7 @@ Background should resemble clean sketchbook paper, combining realistic rendering
 ```
 
 <a id="ui-116"></a>
-### 808. 镀铬 Logo 杂志视觉系统
+### 931. 镀铬 Logo 杂志视觉系统
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-116#ui-116)** · [原帖](https://x.com/iamaiistudio/status/2063644125510217787)
 
@@ -2661,7 +2666,7 @@ Octane Render aesthetic. Ray Tracing: 16+ bounces. Depth of Field: f/11 equivale
 ```
 
 <a id="ui-117"></a>
-### 809. 护肤 UGC 分镜板
+### 932. 护肤 UGC 分镜板
 
 作者 [@WanderingC76](https://x.com/WanderingC76) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-117#ui-117)** · [原帖](https://x.com/WanderingC76/status/2063797516731294055)
 
@@ -2704,7 +2709,7 @@ watermark, logo, low quality, blurry, bad anatomy, distorted hands, cluttered la
 ```
 
 <a id="ui-118"></a>
-### 810. 早期互联网作品集页面
+### 933. 早期互联网作品集页面
 
 作者 [@Kashberg_0](https://x.com/Kashberg_0) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-118#ui-118)** · [原帖](https://x.com/Kashberg_0/status/2065992579502747850)
 
@@ -2750,7 +2755,7 @@ Maintain an anti-grid editorial layout with intentionally imperfect spacing and 
 ```
 
 <a id="ui-119"></a>
-### 811. 彩铅照片转绘
+### 934. 彩铅照片转绘
 
 作者 [@AIwithSynthia](https://x.com/AIwithSynthia) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-119#ui-119)** · [原帖](https://x.com/AIwithSynthia/status/2066154697828782245)
 
@@ -2771,7 +2776,7 @@ Highly detailed, colored pencil illustration, crayon art style, hand-sketched te
 ```
 
 <a id="ui-120"></a>
-### 812. 吉祥物品牌识别设计表
+### 935. 吉祥物品牌识别设计表
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-120#ui-120)** · [原帖](https://x.com/iamaiistudio/status/2066568983453880412)
 
@@ -2869,7 +2874,7 @@ Highly detailed, colored pencil illustration, crayon art style, hand-sketched te
 ```
 
 <a id="ui-121"></a>
-### 813. 建筑风产品目录页
+### 936. 建筑风产品目录页
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-121#ui-121)** · [原帖](https://x.com/iamaiistudio/status/2066447564132745574)
 
@@ -2894,7 +2899,7 @@ Overall mood: design catalog / product design journal — architectural, premium
 ```
 
 <a id="ui-122"></a>
-### 814. 王者仍在呼吸题头版式
+### 937. 王者仍在呼吸题头版式
 
 作者 [@NeuralAIInsight](https://x.com/NeuralAIInsight) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-122#ui-122)** · [原帖](https://x.com/NeuralAIInsight/status/2067291988953567706)
 
@@ -3086,7 +3091,7 @@ Negatives: no player, face, likeness, body, or silhouette; no Messi depiction; n
 ```
 
 <a id="ui-124"></a>
-### 815. AR 超市购物 POV 界面
+### 938. AR 超市购物 POV 界面
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-124#ui-124)** · [原帖](https://x.com/iamaiistudio/status/2067987931651068364)
 
@@ -3102,7 +3107,7 @@ A first-person point-of-view (POV) shot inside a modern supermarket aisle. The v
 ```
 
 <a id="ui-125"></a>
-### 816. 北欧食谱书配方版式
+### 939. 北欧食谱书配方版式
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-125#ui-125)** · [原帖](https://x.com/iamaiistudio/status/2069197657147638241)
 
@@ -3215,7 +3220,7 @@ A first-person point-of-view (POV) shot inside a modern supermarket aisle. The v
 ```
 
 <a id="ui-126"></a>
-### 817. 模块化品牌图标系统
+### 940. 模块化品牌图标系统
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-126#ui-126)** · [原帖](https://x.com/iamaiistudio/status/2069150843430215859)
 
@@ -3230,7 +3235,7 @@ Design a unified set of charming, expressive icons for [BRAND NAME], a [BRAND TY
 ```
 
 <a id="ui-127"></a>
-### 818. 远征规划指挥板
+### 941. 远征规划指挥板
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-127#ui-127)** · [原帖](https://x.com/iamaiistudio/status/2069104692098130014)
 
@@ -3245,7 +3250,7 @@ A strategic command board for an expedition leader planning [JOURNEY / MISSION] 
 ```
 
 <a id="ui-129"></a>
-### 819. Flash Chat 应用图标
+### 942. Flash Chat 应用图标
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-129#ui-129)** · [原帖](https://x.com/iamaiistudio/status/2069900481770737707)
 
@@ -3258,7 +3263,7 @@ Design a macOS App Store icon for an app called 'Flash Chat'. Single squircle ic
 ```
 
 <a id="ui-130"></a>
-### 820. 九宫格产品企划
+### 943. 九宫格产品企划
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-130#ui-130)** · [原帖](https://x.com/iamaiistudio/status/2069628865044254934)
 
@@ -3290,7 +3295,7 @@ Mood: polished, modern, hyperreal, aspirational. Built for brand sites, social g
 ```
 
 <a id="ui-131"></a>
-### 821. 3D 音乐播放器图标套组
+### 944. 3D 音乐播放器图标套组
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-131#ui-131)** · [原帖](https://x.com/iamaiistudio/status/2071108428563697756)
 
@@ -3303,7 +3308,7 @@ Design a complete set of 12 music-player homepage category icons in the style of
 ```
 
 <a id="ui-132"></a>
-### 822. Y2K 原宿品牌徽章
+### 945. Y2K 原宿品牌徽章
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-132#ui-132)** · [原帖](https://x.com/iamaiistudio/status/2071683274725028140)
 
@@ -3344,7 +3349,7 @@ Flat vector only. Zero gradients, effects, blur, or rendering. Clean crisp edges
 ```
 
 <a id="ui-133"></a>
-### 823. 怀旧记忆网格布局
+### 946. 怀旧记忆网格布局
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-133#ui-133)** · [原帖](https://x.com/iamaiistudio/status/2071561442013118600)
 
@@ -3357,7 +3362,7 @@ Generate a {argument name="grid layout" default="4x3"} seamless grid layout wher
 ```
 
 <a id="ui-134"></a>
-### 824. 16 格灰度 3D 舞蹈动作指南
+### 947. 16 格灰度 3D 舞蹈动作指南
 
 作者 [@ChillaiKalan__](https://x.com/ChillaiKalan__) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-134#ui-134)** · [原帖](https://x.com/ChillaiKalan__/status/2049007457918198128)
 
@@ -3397,7 +3402,7 @@ No cluttered or complex backgrounds.
 ```
 
 <a id="ui-135"></a>
-### 825. 16 格单色 3D 角色动作分解图
+### 948. 16 格单色 3D 角色动作分解图
 
 作者 [@iamsofiaijaz](https://x.com/iamsofiaijaz) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-135#ui-135)** · [原帖](https://x.com/iamsofiaijaz/status/2049045776001564680)
 
@@ -3436,7 +3441,7 @@ No background scenery, no color tones, no additional characters, no complex back
 ```
 
 <a id="ui-136"></a>
-### 826. 运动服饰品牌落地页与悬浮卡片界面
+### 949. 运动服饰品牌落地页与悬浮卡片界面
 
 作者 [@AIwithSynthia](https://x.com/AIwithSynthia) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-136#ui-136)** · [原帖](https://x.com/AIwithSynthia/status/2048407209693118861)
 
@@ -3449,7 +3454,7 @@ Premium activewear landing page, female model in sleek gym set mid-motion, “Pi
 ```
 
 <a id="ui-137"></a>
-### 827. 统一网格趣味品牌 UI 图标套件
+### 950. 统一网格趣味品牌 UI 图标套件
 
 作者 [@aleenaamiir](https://x.com/aleenaamiir) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-137#ui-137)** · [原帖](https://x.com/aleenaamiir/status/2047546614257221653)
 
@@ -3462,7 +3467,7 @@ Create a cohesive collection of playful icons for [BRAND NAME], a [BRAND TYPE/IN
 ```
 
 <a id="ui-138"></a>
-### 828. 16 步编舞动作顺序灰度指导图
+### 951. 16 步编舞动作顺序灰度指导图
 
 作者 [@mehvishs25](https://x.com/mehvishs25) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-138#ui-138)** · [原帖](https://x.com/mehvishs25/status/2049119394723459336)
 
@@ -3476,7 +3481,7 @@ Dance Sequence Instruction Sheet [VISUAL STYLE] {argument name="visual style" de
 ```
 
 <a id="ui-139"></a>
-### 829. 加拿大井地热风道原理科普信息图
+### 952. 加拿大井地热风道原理科普信息图
 
 作者 [@ai_for_success](https://x.com/ai_for_success) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-139#ui-139)** · [原帖](https://x.com/ai_for_success/status/2049186357168488883)
 
@@ -3486,6 +3491,93 @@ Dance Sequence Instruction Sheet [VISUAL STYLE] {argument name="visual style" de
 
 ```text
 Create a detailed infographic explaining how a {argument name="topic" default="Canadian well (EAHX)"} works.
+```
+
+<a id="ui-140"></a>
+### 953. 真人写实人像防塑料感负面词
+
+作者 [@jiwooteasing](https://x.com/jiwooteasing) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-140#ui-140)** · [原帖](https://x.com/jiwooteasing/status/2076573360436469885)
+
+专用于真人写实人像的负面提示词列表，排除人脸走形、过度美颜塑料肌、多指畸形、水体失真、水印及界面元素。
+
+<a href="https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-140#ui-140"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/ui-140.webp" width="320" alt="真人写实人像防塑料感负面词 – GPT Image 2"></a>
+
+**提示词:**
+
+```text
+Different face, altered facial proportions, long hair, childlike appearance, unrealistic anatomy, exaggerated curves, plastic skin, excessive beauty filters, CGI, illustration, anime, extra fingers, fused limbs, distorted hands or feet, unrealistic water physics, blurry image, low quality, watermark, logo, text, UI elements, oversaturated colors, overprocessed skin.
+```
+
+<a id="ui-141"></a>
+### 954. 极简中性工作室淡粉连衣裙人像
+
+作者 [@ToroJushiAi](https://x.com/ToroJushiAi) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-141#ui-141)** · [原帖](https://x.com/ToroJushiAi/status/2076635226248216911)
+
+明亮通透的竖版室内时尚人像，栗棕长卷发女性身穿褶皱修身淡粉吊带连衣裙搭配花朵银链，在漫射日光中温暖微笑。
+
+<a href="https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-141#ui-141"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/ui-141.webp" width="320" alt="极简中性工作室淡粉连衣裙人像 – GPT Image 2"></a>
+
+**提示词:**
+
+```text
+创作一幅写实的竖幅时尚生活肖像，描绘一位21岁以上的东亚成年女性，她站在室内柔和简约的工作室或现代公寓环境中。画面中心，从大腿中部到头部，她面向镜头，面带温暖灿烂的笑容，眼神温柔而直接。她的姿势略微前倾，双手置于身后，双肩放松，展现出友好自信的气质。
+
+她拥有一头栗棕色的长卷发，侧分，自然垂落在肩上，蓬松轻盈。妆容精致清新：光滑透亮的肌肤，柔和的眉形，淡雅的眼线，纤长的睫毛，淡淡的腮红，以及水润的粉色唇彩。一条精致的银色项链，吊坠小巧的花朵垂落在锁骨处。
+
+她身着一件修身的淡粉色无袖紧身迷你连衣裙，配有纤细的可调节肩带和精致的金属滑扣。这条裙子采用圆领设计，面料光滑弹力，腰部和臀部周围有精致的水平褶皱。面料应呈现柔软、哑光且贴合身形的效果，同时保持优雅时尚的风格。
+
+背景是明亮的中性色调室内，浅米灰色墙面，柔和模糊的置物架，少量简约的装饰品，以及简洁现代的风格。灯光应为柔和的漫射日光，从正面照射，在模特的脸部、头发、肩膀、项链、裙子面料和手臂上营造柔和的高光。使用浅景深、逼真的皮肤纹理、清晰锐利的时尚感，以及干净明亮的色彩。
+
+风格：写实室内时尚人像，成人模特，淡粉色修身迷你连衣裙，花朵吊坠项链，温暖的笑容，极简中性背景，柔和的日光，浅景深，高细节，竖幅比例，无文字，无水印，无标志，无社交媒体界面，无手机截图界面，无其他人物，无扭曲的人体结构，无卡通风格，无刺眼闪光灯，无杂物。
+```
+
+<a id="ui-142"></a>
+### 955. 商场撞衫趣拍相机界面自拍人像
+
+作者 [@saniaspeaks_](https://x.com/saniaspeaks_) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-142#ui-142)** · [原帖](https://x.com/saniaspeaks_/status/2074335534659375550)
+
+带真实手机取景框UI的搞笑抓拍自拍，两名穿同款奶白露肩针织衫的女孩在商场红字半价牌下搭肩比耶，店员与路人忍俊不禁。
+
+<a href="https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-142#ui-142"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/ui-142.webp" width="320" alt="商场撞衫趣拍相机界面自拍人像 – GPT Image 2"></a>
+
+**提示词:**
+
+```text
+Ultra-realistic cinematic smartphone selfie. Beautiful young woman in an oversized off-shoulder cream knit sweater, denim shorts, white sneakers, and a small crossbody bag, soft Korean glam makeup.
+Inside a modern mall clothing store, happily posing beside another girl wearing the exact same outfit like a fashion twin. Both lean shoulder-to-shoulder making double peace signs with bright smiles.
+Large red "50% OFF" sign above them, polished floor, warm store lighting, blurred shoppers in the background. One employee facepalms while another hides laughter, and a shopper secretly records the moment.
+Smartphone camera UI visible, HDR, realistic skin, slight wide-angle distortion, photorealistic, cinematic, 8K.
+Negative: anime, CGI, blur, bad anatomy, extra fingers, watermark, logo.
+```
+
+<a id="ui-143"></a>
+### 956. 赛博监控视角生物识别UI街拍模板
+
+作者 [@codewithhajra](https://x.com/codewithhajra) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-143#ui-143)** · [原帖](https://x.com/codewithhajra/status/2074473336327802940)
+
+4:5微俯视监控视角街拍创意模板，在日常时尚出行画面上叠加精致的人脸识别框、生物信息卡、扫描线与时间戳HUD界面元素。
+
+<a href="https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-143#ui-143"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/ui-143.webp" width="320" alt="赛博监控视角生物识别UI街拍模板 – GPT Image 2"></a>
+
+**提示词:**
+
+```text
+Cyber-core editorial photography of [your details] wearing [clothing], walking through [location] with [animal]. A realistic candid street photograph captured from a slightly elevated surveillance-style angle, featuring natural movement, stylish everyday fashion, and a calm cinematic atmosphere. Add elegant digital interface elements, including a facial detection frame, object labels, an identity card panel, subtle scan lines, thin HUD boxes, small data text, tracking points, a timestamp, and minimal biometric graphics. Keep the interface clean, refined, and well-spaced. All visible interface text, labels, captions, ID panel content, biometric data, object tags, timestamps, and digital overlay elements must be written entirely in Russian. Do not use any English text anywhere in the image. Use a [color palette] with realistic lighting, polished editorial photography, soft contrast, sharp details, and a sophisticated futuristic design language. Beautiful, minimal, and uncluttered. Aspect ratio: 4:5.
+```
+
+<a id="ui-144"></a>
+### 957. 九大世界名城旅行白边贴纸套装
+
+作者 [@aiwithlumi](https://x.com/aiwithlumi) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-144#ui-144)** · [原帖](https://x.com/aiwithlumi/status/2074579795271365065)
+
+纯黑底色8K 3×3九宫格文创旅行贴纸合集，涵盖东京、纽约、伦敦、迪拜等九座名城地标与城市英文艺术字，带厚白模切描边。
+
+<a href="https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-144#ui-144"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/ui-144.webp" width="480" alt="九大世界名城旅行白边贴纸套装 – GPT Image 2"></a>
+
+**提示词:**
+
+```text
+Create a premium 3×3 travel sticker sheet on a solid black background, featuring nine colorful die-cut vinyl stickers with thick white borders in a vibrant, detailed, semi-cartoon illustrated style. Each sticker represents a famous city—**Tokyo, New York, London, Dubai, Sydney, Istanbul, Santorini, Rio, and Rome**—showcasing their iconic landmarks, cultural symbols, and scenic elements with stylish city-name typography. Use bold colors, layered compositions, glossy sticker textures, intricate details, and a clean, symmetrical layout for a high-quality collectible travel souvenir aesthetic in 8K.
 ```
 
 [← 返回 README](../README_zh-CN.md)
