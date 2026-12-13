@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2 提示词" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-1036_cases-111111)](../README_zh-CN.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-1133_cases-111111)](../README_zh-CN.md#menu)
 [![Try GPT Image 2 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2-on_APIKO-4F46E5)](https://apiko.app/zh/models/gpt-image-2?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2-prompts&utm_content=model_try)
 [![GPT Image 2 API docs](https://img.shields.io/badge/GPT_Image_2-API_docs-111111)](https://apiko.app/zh/docs/api-manual/image-series/gpt-image-2/gpt-image-2-image-generation?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2-prompts&utm_content=docs)
 
@@ -11,13 +11,12 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Current-111111)](portrait_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](portrait_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](portrait_ko.md)
-[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](portrait_ja.md)
 
 </div>
 
 # 📷 人像 (1/2) · Awesome GPT Image 2 提示词
 
-[← 返回 README](../README_zh-CN.md) · 本页共 283 条。提示词保持原文，未翻译。
+[← 返回 README](../README_zh-CN.md) · 本页共 305 条。提示词保持原文，未翻译。
 
 分页: **1** · [2](portrait-2_zh-CN.md)
 
@@ -208,9 +207,12 @@
 - [格伦杰时尚杂志拼贴](#portrait-209)
 - [流行时尚大头贴条](#portrait-210)
 - [水墨手稿侧脸人像](#portrait-212)
+- [窗光电影感人像](#portrait-213)
+- [未来武侠女主角人像](#portrait-214)
+- [玻璃下虫眼视角人群镜头](#portrait-215)
 
 <a id="portrait-01"></a>
-### 183. 深夜地铁CCD人像
+### 207. 深夜地铁CCD人像
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-01#portrait-01)** · [原帖](https://x.com/iamaiistudio/status/2068516066679283984)
 
@@ -233,7 +235,7 @@ Aspect ratio: 9:16
 ```
 
 <a id="portrait-02"></a>
-### 184. 电影感极简人像
+### 208. 电影感极简人像
 
 作者 [@iam_miharbi](https://x.com/iam_miharbi) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-02#portrait-02)** · [原帖](https://x.com/iam_miharbi/status/2045151354679665101)
 
@@ -246,7 +248,7 @@ Generate a cinematic minimal portrait of a solitary man standing in an intense o
 ```
 
 <a id="portrait-05"></a>
-### 185. 卧室镜子自拍人像
+### 209. 卧室镜子自拍人像
 
 作者 [@Shinning1010](https://x.com/Shinning1010) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-05#portrait-05)** · [原帖](https://x.com/Shinning1010/status/2045002808903020962)
 
@@ -260,7 +262,7 @@ Negative Prompts: no extra limbs, no deformed hands, no blur, no noise, no water
 ```
 
 <a id="portrait-06"></a>
-### 186. 柔和通透 35mm 人像
+### 210. 柔和通透 35mm 人像
 
 作者 [@BubbleBrain](https://x.com/BubbleBrain) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-06#portrait-06)** · [原帖](https://x.com/BubbleBrain/status/2046115431144902732)
 
@@ -273,7 +275,7 @@ Analog 35mm film photography, soft airy Japanese-style aesthetic, gentle diffuse
 ```
 
 <a id="portrait-07"></a>
-### 187. 奢华闪耀美妆人像
+### 211. 奢华闪耀美妆人像
 
 作者 [@patrickassale](https://x.com/patrickassale) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-07#portrait-07)** · [原帖](https://x.com/patrickassale/status/2044581766309060765)
 
@@ -286,7 +288,7 @@ Luxury Glam Beauty Portrait:, Beautiful Black woman, youthful spirit, creamy van
 ```
 
 <a id="portrait-08"></a>
-### 188. 9:16 Cosplayer 人像截图
+### 212. 9:16 Cosplayer 人像截图
 
 作者 [@Zoulinshen](https://x.com/Zoulinshen) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-08#portrait-08)** · [原帖](https://x.com/Zoulinshen/status/2045082518089810073)
 
@@ -299,7 +301,7 @@ Luxury Glam Beauty Portrait:, Beautiful Black woman, youthful spirit, creamy van
 ```
 
 <a id="portrait-11"></a>
-### 189. 韩系爱豆九宫格人像
+### 213. 韩系爱豆九宫格人像
 
 作者 [@BubbleBrain](https://x.com/BubbleBrain) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-11#portrait-11)** · [原帖](https://x.com/BubbleBrain/status/2046268941941850575)
 
@@ -312,7 +314,7 @@ Luxury Glam Beauty Portrait:, Beautiful Black woman, youthful spirit, creamy van
 ```
 
 <a id="portrait-12"></a>
-### 190. CCD 相机闪光韩系爱豆
+### 214. CCD 相机闪光韩系爱豆
 
 作者 [@BubbleBrain](https://x.com/BubbleBrain) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-12#portrait-12)** · [原帖](https://x.com/BubbleBrain/status/2046190539213885806)
 
@@ -325,7 +327,7 @@ mobile phone photo, old CCD camera aesthetic, harsh flash, grainy, dim messy ind
 ```
 
 <a id="portrait-13"></a>
-### 191. 韩系爱豆 3x3 拼贴人像
+### 215. 韩系爱豆 3x3 拼贴人像
 
 作者 [@BubbleBrain](https://x.com/BubbleBrain) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-13#portrait-13)** · [原帖](https://x.com/BubbleBrain/status/2046151898621993364)
 
@@ -338,7 +340,7 @@ mobile phone photo, old CCD camera aesthetic, harsh flash, grainy, dim messy ind
 ```
 
 <a id="portrait-15"></a>
-### 192. 富士草莓校园人像
+### 216. 富士草莓校园人像
 
 作者 [@BubbleBrain](https://x.com/BubbleBrain) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-15#portrait-15)** · [原帖](https://x.com/BubbleBrain/status/2046483268019884384)
 
@@ -351,7 +353,7 @@ mobile phone photo, old CCD camera aesthetic, harsh flash, grainy, dim messy ind
 ```
 
 <a id="portrait-17"></a>
-### 193. 富士胶片情侣人像
+### 217. 富士胶片情侣人像
 
 作者 [@BubbleBrain](https://x.com/BubbleBrain) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-17#portrait-17)** · [原帖](https://x.com/BubbleBrain/status/2046502288102170757)
 
@@ -364,7 +366,7 @@ mobile phone photo, old CCD camera aesthetic, harsh flash, grainy, dim messy ind
 ```
 
 <a id="portrait-18"></a>
-### 194. AI 自我认知人像
+### 218. AI 自我认知人像
 
 作者 [@80vul](https://x.com/80vul) · 5:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-18#portrait-18)** · [原帖](https://x.com/80vul/status/2046218165961753047)
 
@@ -377,7 +379,7 @@ mobile phone photo, old CCD camera aesthetic, harsh flash, grainy, dim messy ind
 ```
 
 <a id="portrait-19"></a>
-### 195. 复古报纸头版人物肖像
+### 219. 复古报纸头版人物肖像
 
 作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-19#portrait-19)** · [原帖](https://x.com/Naiknelofar788/status/2047207812800147647)
 
@@ -407,7 +409,7 @@ High-detail, ultra-realistic hybrid of editorial photography and print design.
 ```
 
 <a id="portrait-20"></a>
-### 196. 杂志旅行指南专题报道
+### 220. 杂志旅行指南专题报道
 
 作者 [@andis13](https://x.com/andis13) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-20#portrait-20)** · [原帖](https://x.com/andis13/status/2047204384811921764)
 
@@ -420,7 +422,7 @@ Create image of Magazine feature article [travel] guide page, cute, information 
 ```
 
 <a id="portrait-21"></a>
-### 197. 照片转 JSON 提示词复刻
+### 221. 照片转 JSON 提示词复刻
 
 作者 [@pavellaslov](https://x.com/pavellaslov) · 1:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-21#portrait-21)** · [原帖](https://x.com/pavellaslov/status/2047182214304055339)
 
@@ -451,7 +453,7 @@ the #1 tell on AI photos is flat colors and a grainy look. this method removes b
 ```
 
 <a id="portrait-22"></a>
-### 198. 舒缓绿茶胶片套装包装
+### 222. 舒缓绿茶胶片套装包装
 
 作者 [@ZaraIrahh](https://x.com/ZaraIrahh) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-22#portrait-22)** · [原帖](https://x.com/ZaraIrahh/status/2047180061657452601)
 
@@ -464,7 +466,7 @@ CALMING GREEN TEA Film Kit displayed frontally, the open box shows soft sage-gre
 ```
 
 <a id="portrait-23"></a>
-### 199. 草莓软冰淇淋产品图
+### 223. 草莓软冰淇淋产品图
 
 作者 [@ZaraIrahh](https://x.com/ZaraIrahh) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-23#portrait-23)** · [原帖](https://x.com/ZaraIrahh/status/2047179916161212542)
 
@@ -487,7 +489,7 @@ Mood: fresh, premium, modern, and inviting — aligned with upscale U.S. dessert
 ```
 
 <a id="portrait-24"></a>
-### 200. 笔记本电脑 SaaS 仪表盘样机
+### 224. 笔记本电脑 SaaS 仪表盘样机
 
 作者 [@ZaraIrahh](https://x.com/ZaraIrahh) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-24#portrait-24)** · [原帖](https://x.com/ZaraIrahh/status/2047179669011616172)
 
@@ -500,7 +502,7 @@ A hyper-realistic UI/UX mockup displayed on a slim modern laptop placed on a min
 ```
 
 <a id="portrait-25"></a>
-### 201. 蓝色野马旁的青年航拍照
+### 225. 蓝色野马旁的青年航拍照
 
 作者 [@harboriis](https://x.com/harboriis) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-25#portrait-25)** · [原帖](https://x.com/harboriis/status/2047175250761433416)
 
@@ -525,7 +527,7 @@ face changed, different identity, beautified face, edited face, smooth plastic s
 ```
 
 <a id="portrait-26"></a>
-### 202. 随性卧室自拍写实人像
+### 226. 随性卧室自拍写实人像
 
 作者 [@charliejhills](https://x.com/charliejhills) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-26#portrait-26)** · [原帖](https://x.com/charliejhills/status/2047969988368314526)
 
@@ -538,7 +540,7 @@ Candid selfie of a young woman with shoulder-length honey-blonde hair with light
 ```
 
 <a id="portrait-27"></a>
-### 203. 夜晚走出便利店的音乐人电影人像
+### 227. 夜晚走出便利店的音乐人电影人像
 
 作者 [@commanderdgr8](https://x.com/commanderdgr8) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-27#portrait-27)** · [原帖](https://x.com/commanderdgr8/status/2047934886124867684)
 
@@ -551,7 +553,7 @@ A candid, magazine-cover quality documentary photograph of a young musician with
 ```
 
 <a id="portrait-28"></a>
-### 204. 德里老城糖果店纪实照
+### 228. 德里老城糖果店纪实照
 
 作者 [@commanderdgr8](https://x.com/commanderdgr8) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-28#portrait-28)** · [原帖](https://x.com/commanderdgr8/status/2047889839123521635)
 
@@ -564,7 +566,7 @@ Create a photorealistic travel-documentary image of a small sweet-shop storefron
 ```
 
 <a id="portrait-29"></a>
-### 205. 赛博朋克科幻侧脸人像
+### 229. 赛博朋克科幻侧脸人像
 
 作者 [@iamsofiaijaz](https://x.com/iamsofiaijaz) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-29#portrait-29)** · [原帖](https://x.com/iamsofiaijaz/status/2047882171336253928)
 
@@ -577,7 +579,7 @@ A cinematic side-profile portrait of a rugged man with a tied-back bun and full 
 ```
 
 <a id="portrait-30"></a>
-### 206. 写实随拍卧室录制人像
+### 230. 写实随拍卧室录制人像
 
 作者 [@ChillaiKalan__](https://x.com/ChillaiKalan__) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-30#portrait-30)** · [原帖](https://x.com/ChillaiKalan__/status/2047862141894681076)
 
@@ -604,7 +606,7 @@ Style: ultra-realistic, looks like a real phone recording, slightly grainy, not 
 ```
 
 <a id="portrait-35"></a>
-### 207. 复古版画风卫衣人像
+### 231. 复古版画风卫衣人像
 
 作者 [@gdb](https://x.com/gdb) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-35#portrait-35)** · [原帖](https://x.com/gdb/status/2048184698195870102)
 
@@ -617,7 +619,7 @@ A centered black-and-white vintage engraved portrait of a bearded man wearing a 
 ```
 
 <a id="portrait-37"></a>
-### 208. 3D 卡通角色渲染
+### 232. 3D 卡通角色渲染
 
 作者 [@Inshrah_ali_](https://x.com/Inshrah_ali_) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-37#portrait-37)** · [原帖](https://x.com/Inshrah_ali_/status/2048121503367995753)
 
@@ -630,7 +632,7 @@ High-quality 3D CGI render of {argument name="character" default="[character]"} 
 ```
 
 <a id="portrait-38"></a>
-### 209. 亮片裙女子楼梯人像
+### 233. 亮片裙女子楼梯人像
 
 作者 [@XSydneyFan](https://x.com/XSydneyFan) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-38#portrait-38)** · [原帖](https://x.com/XSydneyFan/status/2048114180906217566)
 
@@ -643,7 +645,7 @@ Vertical 2:3 format. {argument name="subject" default="Young woman"} hair in mes
 ```
 
 <a id="portrait-39"></a>
-### 210. 奢华棚拍造型变身
+### 234. 奢华棚拍造型变身
 
 作者 [@Abdullah__Ai7](https://x.com/Abdullah__Ai7) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-39#portrait-39)** · [原帖](https://x.com/Abdullah__Ai7/status/2048083022315159595)
 
@@ -656,7 +658,7 @@ Using REFERENCE_0 as the subject base, transform the casual desert snapshot into
 ```
 
 <a id="portrait-40"></a>
-### 211. 温暖咖啡馆里的金发女仆
+### 235. 温暖咖啡馆里的金发女仆
 
 作者 [@yume00112211](https://x.com/yume00112211) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-40#portrait-40)** · [原帖](https://x.com/yume00112211/status/2048072808606089230)
 
@@ -669,7 +671,7 @@ A polished anime-style portrait of {argument name="character" default="a blonde 
 ```
 
 <a id="portrait-41"></a>
-### 212. 梦幻东方女性人像提示词
+### 236. 梦幻东方女性人像提示词
 
 作者 [@liyue_ai](https://x.com/liyue_ai) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-41#portrait-41)** · [原帖](https://x.com/liyue_ai/status/2048046253842559183)
 
@@ -682,7 +684,7 @@ A polished anime-style portrait of {argument name="character" default="a blonde 
 ```
 
 <a id="portrait-42"></a>
-### 213. 爱马仕风单色头像
+### 237. 爱马仕风单色头像
 
 作者 [@jiajia232016](https://x.com/jiajia232016) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-42#portrait-42)** · [原帖](https://x.com/jiajia232016/status/2048044100793032976)
 
@@ -695,7 +697,7 @@ Create a minimalist black-and-white vector avatar logo of a mythic anime woman s
 ```
 
 <a id="portrait-43"></a>
-### 214. 赛博水晶动漫少女人像
+### 238. 赛博水晶动漫少女人像
 
 作者 [@libearal](https://x.com/libearal) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-43#portrait-43)** · [原帖](https://x.com/libearal/status/2048026376645861799)
 
@@ -708,7 +710,7 @@ A highly detailed anime-style full-body character portrait of {argument name="ch
 ```
 
 <a id="portrait-45"></a>
-### 215. 记忆空间里的薰衣草 AI 少女
+### 239. 记忆空间里的薰衣草 AI 少女
 
 作者 [@libearal](https://x.com/libearal) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-45#portrait-45)** · [原帖](https://x.com/libearal/status/2048026376645861799)
 
@@ -721,7 +723,7 @@ A dreamy anime portrait of {argument name="character name" default="Kotori"}, a 
 ```
 
 <a id="portrait-46"></a>
-### 216. 粉彩 AI 助手动漫人像
+### 240. 粉彩 AI 助手动漫人像
 
 作者 [@libearal](https://x.com/libearal) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-46#portrait-46)** · [原帖](https://x.com/libearal/status/2048026376645861799)
 
@@ -734,7 +736,7 @@ A dreamy anime-style portrait of a gentle virtual assistant girl named {argument
 ```
 
 <a id="portrait-47"></a>
-### 217. 暗调佳得乐风人像
+### 241. 暗调佳得乐风人像
 
 作者 [@jeremydevz](https://x.com/jeremydevz) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-47#portrait-47)** · [原帖](https://x.com/jeremydevz/status/2048026214812561683)
 
@@ -747,7 +749,7 @@ A dramatic, high-contrast studio portrait of a {argument name="subject gender" d
 ```
 
 <a id="portrait-48"></a>
-### 218. 戴眼镜的温柔女性人像
+### 242. 戴眼镜的温柔女性人像
 
 作者 [@megane_onesan](https://x.com/megane_onesan) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-48#portrait-48)** · [原帖](https://x.com/megane_onesan/status/2047989490153926848)
 
@@ -760,7 +762,7 @@ A {argument name="style" default="photobook-style portrait"} of a {argument name
 ```
 
 <a id="portrait-49"></a>
-### 219. 梦幻水下女子与透明鱼群
+### 243. 梦幻水下女子与透明鱼群
 
 作者 [@kotobukigraphic](https://x.com/kotobukigraphic) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-49#portrait-49)** · [原帖](https://x.com/kotobukigraphic/status/2047967522453123255)
 
@@ -773,7 +775,7 @@ A dreamy surreal portrait of a {argument name="subject" default="young woman"} s
 ```
 
 <a id="portrait-51"></a>
-### 220. 舒适猫娘睡衣夜人像
+### 244. 舒适猫娘睡衣夜人像
 
 作者 [@yume00112211](https://x.com/yume00112211) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-51#portrait-51)** · [原帖](https://x.com/yume00112211/status/2047951384734228617)
 
@@ -786,7 +788,7 @@ A soft anime-style bedroom portrait of {argument name="character name" default="
 ```
 
 <a id="portrait-52"></a>
-### 221. 收藏手办工作台照片
+### 245. 收藏手办工作台照片
 
 作者 [@Shinning1010](https://x.com/Shinning1010) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-52#portrait-52)** · [原帖](https://x.com/Shinning1010/status/2049068188399227174)
 
@@ -815,7 +817,7 @@ photorealistic, ultra detailed, cinematic studio lighting, realistic figurine, c
 ```
 
 <a id="portrait-53"></a>
-### 222. 雨天公交站人像
+### 246. 雨天公交站人像
 
 作者 [@harboriis](https://x.com/harboriis) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-53#portrait-53)** · [原帖](https://x.com/harboriis/status/2049081194156020046)
 
@@ -834,7 +836,7 @@ pants. Moody, dark, atmospheric street photography.
 ```
 
 <a id="portrait-54"></a>
-### 223. CCD 闪光灯美人像模板
+### 247. CCD 闪光灯美人像模板
 
 作者 [@AIwithAliya](https://x.com/AIwithAliya) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-54#portrait-54)** · [原帖](https://x.com/AIwithAliya/status/2049452006608392350)
 
@@ -849,7 +851,7 @@ A hyper-photorealistic shot of the same subject in the attached image, ultra-det
 ```
 
 <a id="portrait-55"></a>
-### 224. 黑红街头潮牌形象人像
+### 248. 黑红街头潮牌形象人像
 
 作者 [@harboriis](https://x.com/harboriis) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-55#portrait-55)** · [原帖](https://x.com/harboriis/status/2049450257604550872)
 
@@ -862,7 +864,7 @@ Create a bold, high-contrast black and white portrait of a confident young man w
 ```
 
 <a id="portrait-56"></a>
-### 225. 赛博朋克时尚人像
+### 249. 赛博朋克时尚人像
 
 作者 [@ChillaiKalan__](https://x.com/ChillaiKalan__) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-56#portrait-56)** · [原帖](https://x.com/ChillaiKalan__/status/2050453739430195320)
 
@@ -877,7 +879,7 @@ GPT Image 2 on @SocialSight Prompt: Futuristic portrait of a young woman facing 
 ```
 
 <a id="portrait-58"></a>
-### 226. 巴黎咖啡馆生活人像
+### 250. 巴黎咖啡馆生活人像
 
 作者 [@Sairah_0](https://x.com/Sairah_0) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-58#portrait-58)** · [原帖](https://x.com/Sairah_0/status/2050432730962530809)
 
@@ -892,7 +894,7 @@ GPT IMAGE 2 on Chat Gpt Prompt : Ultra-realistic portrait of a young woman sitti
 ```
 
 <a id="portrait-59"></a>
-### 227. 2x2 杂志人像四宫格
+### 251. 2x2 杂志人像四宫格
 
 作者 [@Taaruk_](https://x.com/Taaruk_) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-59#portrait-59)** · [原帖](https://x.com/Taaruk_/status/2050429694890389779)
 
@@ -907,7 +909,7 @@ GPT IMAGE 2 ON CHATGPT Prompt: Editorial portrait photography arranged in a 2x2 
 ```
 
 <a id="portrait-60"></a>
-### 228. 奢华高尔夫杂志拼贴
+### 252. 奢华高尔夫杂志拼贴
 
 作者 [@AIwithkhan](https://x.com/AIwithkhan) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-60#portrait-60)** · [原帖](https://x.com/AIwithkhan/status/2051275667354890345)
 
@@ -929,7 +931,7 @@ luxury sports campaign, editorial photography, Nike-style aesthetic, muted green
 ```
 
 <a id="portrait-61"></a>
-### 229. 选择性留色杂志人像
+### 253. 选择性留色杂志人像
 
 作者 [@SPEEDAI07](https://x.com/SPEEDAI07) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-61#portrait-61)** · [原帖](https://x.com/SPEEDAI07/status/2051262381733618119)
 
@@ -948,7 +950,7 @@ Lighting is soft frontal studio light with gentle shadows, even skin tones, cine
 ```
 
 <a id="portrait-63"></a>
-### 230. 白西装红背景人像
+### 254. 白西装红背景人像
 
 作者 [@iamsofiaijaz](https://x.com/iamsofiaijaz) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-63#portrait-63)** · [原帖](https://x.com/iamsofiaijaz/status/2051153792725667873)
 
@@ -961,7 +963,7 @@ A cinematic, high-fashion portrait of a confident stylish woman wearing an elega
 ```
 
 <a id="portrait-64"></a>
-### 231. 单色故障风侧脸人像
+### 255. 单色故障风侧脸人像
 
 作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-64#portrait-64)** · [原帖](https://x.com/Goodmanprotocol/status/2049733639651385759)
 
@@ -990,7 +992,7 @@ Aspect ratio is 9:16
 ```
 
 <a id="portrait-65"></a>
-### 232. 篮球少年连续动作
+### 256. 篮球少年连续动作
 
 作者 [@Taaruk_](https://x.com/Taaruk_) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-65#portrait-65)** · [原帖](https://x.com/Taaruk_/status/2049702491768684839)
 
@@ -1005,7 +1007,7 @@ A photorealistic video sequence captures a young boy with messy orange hair and 
 ```
 
 <a id="portrait-66"></a>
-### 233. 黄金时刻街头侧脸人像
+### 257. 黄金时刻街头侧脸人像
 
 作者 [@Professor_134](https://x.com/Professor_134) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-66#portrait-66)** · [原帖](https://x.com/Professor_134/status/2049701241287311561)
 
@@ -1035,7 +1037,7 @@ Generate image using uploaded image as reference
 ```
 
 <a id="portrait-67"></a>
-### 234. Q 版 3D 迷你分身照片特效
+### 258. Q 版 3D 迷你分身照片特效
 
 作者 [@miratechtool](https://x.com/miratechtool) · 5:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-67#portrait-67)** · [原帖](https://x.com/miratechtool/status/2051691169592033488)
 
@@ -1048,7 +1050,7 @@ Mini "chibi 3D" versions of the same person appear around the original photo —
 ```
 
 <a id="portrait-68"></a>
-### 235. 风暴海岸电影感人像
+### 259. 风暴海岸电影感人像
 
 作者 [@Shinning1010](https://x.com/Shinning1010) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-68#portrait-68)** · [原帖](https://x.com/Shinning1010/status/2051684366460354923)
 
@@ -1068,7 +1070,7 @@ frontal face, wrong identity, copied hairstyle, braids, dark pink hair, red hair
 ```
 
 <a id="portrait-70"></a>
-### 236. Y2K 韩系甜妹杂志大片
+### 260. Y2K 韩系甜妹杂志大片
 
 作者 [@you1873118](https://x.com/you1873118) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-70#portrait-70)** · [原帖](https://x.com/you1873118/status/2051960110373855289)
 
@@ -1093,7 +1095,7 @@ A highly aesthetic Korean soft-girl editorial collage in a clean white studio. 3
 ```
 
 <a id="portrait-71"></a>
-### 237. 日式涂鸦人像海报
+### 261. 日式涂鸦人像海报
 
 作者 [@ZaraIrahh](https://x.com/ZaraIrahh) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-71#portrait-71)** · [原帖](https://x.com/ZaraIrahh/status/2052041111586402673)
 
@@ -1116,7 +1118,7 @@ Ultra-detailed, highly aesthetic, premium composition, realistic texture renderi
 ```
 
 <a id="portrait-72"></a>
-### 238. 电影感俯拍情侣人像
+### 262. 电影感俯拍情侣人像
 
 作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-72#portrait-72)** · [原帖](https://x.com/Naiknelofar788/status/2052041370777563190)
 
@@ -1129,7 +1131,7 @@ A cinematic top-down portrait in aesthetic style of a young couple lying side by
 ```
 
 <a id="portrait-74"></a>
-### 239. 多重曝光幽灵回声人像
+### 263. 多重曝光幽灵回声人像
 
 作者 [@Sheldon056](https://x.com/Sheldon056) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-74#portrait-74)** · [原帖](https://x.com/Sheldon056/status/2052033782061191429)
 
@@ -1154,7 +1156,7 @@ Mood: overthinking, fragmented identit
 ```
 
 <a id="portrait-75"></a>
-### 240. 车站里的婴儿头盔抓拍
+### 264. 车站里的婴儿头盔抓拍
 
 作者 [@BubbleBrain](https://x.com/BubbleBrain) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-75#portrait-75)** · [原帖](https://x.com/BubbleBrain/status/2052036785434440171)
 
@@ -1175,7 +1177,7 @@ Style: realistic Japanese candid photography, iPhone snapshot, urban documentary
 ```
 
 <a id="portrait-76"></a>
-### 241. 镜子自拍二次元混合
+### 265. 镜子自拍二次元混合
 
 作者 [@you1873118](https://x.com/you1873118) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-76#portrait-76)** · [原帖](https://x.com/you1873118/status/2052044966231425423)
 
@@ -1194,7 +1196,7 @@ Style: realistic Japanese candid photography, iPhone snapshot, urban documentary
 ```
 
 <a id="portrait-77"></a>
-### 242. 韩风手绘涂鸦插画头像
+### 266. 韩风手绘涂鸦插画头像
 
 作者 [@zhongying14](https://x.com/zhongying14) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-77#portrait-77)** · [原帖](https://x.com/zhongying14/status/2052092830235885925)
 
@@ -1218,7 +1220,7 @@ GPT Image 2 提示词分享：
 ```
 
 <a id="portrait-78"></a>
-### 243. 照片趣味涂鸦互动
+### 267. 照片趣味涂鸦互动
 
 作者 [@zhongying14](https://x.com/zhongying14) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-78#portrait-78)** · [原帖](https://x.com/zhongying14/status/2052079921808163125)
 
@@ -1239,7 +1241,7 @@ GPT Image 2提示词分享
 ```
 
 <a id="portrait-79"></a>
-### 244. 迷你分身励志人像
+### 268. 迷你分身励志人像
 
 作者 [@Xaroon_x](https://x.com/Xaroon_x) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-79#portrait-79)** · [原帖](https://x.com/Xaroon_x/status/2052402655805493521)
 
@@ -1252,7 +1254,7 @@ A young boy sitting on a stool, wearing a beige hoodie and black pants, calm con
 ```
 
 <a id="portrait-80"></a>
-### 245. FACS 动作单元表情网格
+### 269. FACS 动作单元表情网格
 
 作者 [@aimikoda](https://x.com/aimikoda) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-80#portrait-80)** · [原帖](https://x.com/aimikoda/status/2052470692545982487)
 
@@ -1365,7 +1367,7 @@ AU81 Chewing
 ```
 
 <a id="portrait-81"></a>
-### 246. 女骑行者暴雨 9 格分镜
+### 270. 女骑行者暴雨 9 格分镜
 
 作者 [@Just_sharon7](https://x.com/Just_sharon7) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-81#portrait-81)** · [原帖](https://x.com/Just_sharon7/status/2052426076597744035)
 
@@ -1414,7 +1416,7 @@ Panel 3: Ultra-realistic macro shot of large raindrops impacting wet asphalt at 
 ```
 
 <a id="portrait-82"></a>
-### 247. 动漫街头潮牌角色海报
+### 271. 动漫街头潮牌角色海报
 
 作者 [@harboriis](https://x.com/harboriis) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-82#portrait-82)** · [原帖](https://x.com/harboriis/status/2052391036325167165)
 
@@ -1492,7 +1494,7 @@ Poster-quality composition
 ```
 
 <a id="portrait-83"></a>
-### 248. 韩系棚拍情侣杂志人像
+### 272. 韩系棚拍情侣杂志人像
 
 作者 [@zhongying14](https://x.com/zhongying14) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-83#portrait-83)** · [原帖](https://x.com/zhongying14/status/2052267221649441221)
 
@@ -1575,7 +1577,7 @@ Poster-quality composition
 ```
 
 <a id="portrait-84"></a>
-### 249. 悬浮街头潮牌时尚海报
+### 273. 悬浮街头潮牌时尚海报
 
 作者 [@im_shahid7](https://x.com/im_shahid7) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-84#portrait-84)** · [原帖](https://x.com/im_shahid7/status/2052420684899647933)
 
@@ -1595,7 +1597,7 @@ Aspect ratio: 9:16 vertical.
 ```
 
 <a id="portrait-85"></a>
-### 250. 魔后莉莉莎奇幻海报
+### 274. 魔后莉莉莎奇幻海报
 
 作者 [@john_my07](https://x.com/john_my07) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-85#portrait-85)** · [原帖](https://x.com/john_my07/status/2052430356096413896)
 
@@ -1613,7 +1615,7 @@ Negative prompt: low resolution, blurry details, distorted anatomy, extra limbs,
 ```
 
 <a id="portrait-89"></a>
-### 251. 水墨侧脸混合媒介人像
+### 275. 水墨侧脸混合媒介人像
 
 作者 [@j_smeaton99](https://x.com/j_smeaton99) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-89#portrait-89)** · [原帖](https://x.com/j_smeaton99/status/2052416775879561445)
 
@@ -1715,7 +1717,7 @@ Negative prompt: low resolution, blurry details, distorted anatomy, extra limbs,
 ```
 
 <a id="portrait-90"></a>
-### 252. 拉花咖啡分镜草图序列
+### 276. 拉花咖啡分镜草图序列
 
 作者 [@aimikoda](https://x.com/aimikoda) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-90#portrait-90)** · [原帖](https://x.com/aimikoda/status/2052511767608066452)
 
@@ -1738,7 +1740,7 @@ Latte art made just for you!
 ```
 
 <a id="portrait-91"></a>
-### 253. 沙漠行走堡垒电影分镜
+### 277. 沙漠行走堡垒电影分镜
 
 作者 [@oggii_0](https://x.com/oggii_0) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-91#portrait-91)** · [原帖](https://x.com/oggii_0/status/2052419818788438257)
 
@@ -1912,7 +1914,7 @@ Seamless continuation into next sequence.
 ```
 
 <a id="portrait-92"></a>
-### 254. GTA VI 风格时尚海报
+### 278. GTA VI 风格时尚海报
 
 作者 [@you1873118](https://x.com/you1873118) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-92#portrait-92)** · [原帖](https://x.com/you1873118/status/2052366066991714396)
 
@@ -1929,7 +1931,7 @@ Seamless continuation into next sequence.
 ```
 
 <a id="portrait-93"></a>
-### 255. 明代战神街头潮牌
+### 279. 明代战神街头潮牌
 
 作者 [@you1873118](https://x.com/you1873118) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-93#portrait-93)** · [原帖](https://x.com/you1873118/status/2052247312026792030)
 
@@ -2090,7 +2092,7 @@ Seamless continuation into next sequence.
 ```
 
 <a id="portrait-94"></a>
-### 256. 再生鞋街头潮牌短片
+### 280. 再生鞋街头潮牌短片
 
 作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-94#portrait-94)** · [原帖](https://x.com/Goodmanprotocol/status/2052421717432353091)
 
@@ -2212,7 +2214,7 @@ type:image_generation_prompt
 ```
 
 <a id="portrait-95"></a>
-### 257. 咖啡师 8 镜头皮克斯分镜
+### 281. 咖啡师 8 镜头皮克斯分镜
 
 作者 [@TechieBySA](https://x.com/TechieBySA) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-95#portrait-95)** · [原帖](https://x.com/TechieBySA/status/2052435507368394893)
 
@@ -2250,7 +2252,7 @@ BARISTA NOTES: one barista, one perfect cup, one happy customer. Warm, skilled, 
 ```
 
 <a id="portrait-96"></a>
-### 258. 漫画条漫角色转换
+### 282. 漫画条漫角色转换
 
 作者 [@MrDasOnX](https://x.com/MrDasOnX) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-96#portrait-96)** · [原帖](https://x.com/MrDasOnX/status/2052426635992068556)
 
@@ -2267,7 +2269,7 @@ Prompt: Create a wholly original, simple black-and-white comic strip in a retro 
 ```
 
 <a id="portrait-97"></a>
-### 259. 兔子牙医动漫插画
+### 283. 兔子牙医动漫插画
 
 作者 [@don56palmer](https://x.com/don56palmer) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-97#portrait-97)** · [原帖](https://x.com/don56palmer/status/2052472382347231617)
 
@@ -2288,7 +2290,7 @@ Camera angle is a dynamic three-quarter close-up from a slightly low perspective
 ```
 
 <a id="portrait-98"></a>
-### 260. 女商务人士豪车抵达
+### 284. 女商务人士豪车抵达
 
 作者 [@Fati_092](https://x.com/Fati_092) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-98#portrait-98)** · [原帖](https://x.com/Fati_092/status/2052425727107268925)
 
@@ -2305,7 +2307,7 @@ Vertical 3:4 cinematic overhead portrait. A young businessman women in a beige s
 ```
 
 <a id="portrait-99"></a>
-### 261. 骑行服装细节微距分镜
+### 285. 骑行服装细节微距分镜
 
 作者 [@Just_sharon7](https://x.com/Just_sharon7) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-99#portrait-99)** · [原帖](https://x.com/Just_sharon7/status/2052426396073685273)
 
@@ -2338,7 +2340,7 @@ Ultra-realistic cinematic close-up from a camera mounted near the rear wheel and
 ```
 
 <a id="portrait-100"></a>
-### 262. PSG 2026 宣传海报人像
+### 286. PSG 2026 宣传海报人像
 
 作者 [@EE_NOO_EE](https://x.com/EE_NOO_EE) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-100#portrait-100)** · [原帖](https://x.com/EE_NOO_EE/status/2052483638160183780)
 
@@ -2356,7 +2358,7 @@ Create a propaganda poster themed around the character “[Prénom Nom] - PSG 20
 ```
 
 <a id="portrait-102"></a>
-### 263. Y2K 卧室粉发自拍
+### 287. Y2K 卧室粉发自拍
 
 作者 [@DiamondZPetSpa](https://x.com/DiamondZPetSpa) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-102#portrait-102)** · [原帖](https://x.com/DiamondZPetSpa/status/2052397338703049122)
 
@@ -2395,7 +2397,7 @@ cartoonish, AI-looking, plastic skin, distorted anatomy, over-smoothed face, blu
 ```
 
 <a id="portrait-103"></a>
-### 264. 镜子自拍钻石闪耀人像
+### 288. 镜子自拍钻石闪耀人像
 
 作者 [@XShreyaYadav](https://x.com/XShreyaYadav) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-103#portrait-103)** · [原帖](https://x.com/XShreyaYadav/status/2052691060573532367)
 
@@ -2408,7 +2410,7 @@ A hyper-realistic mirror selfie portrait of a beautiful young woman with long, s
 ```
 
 <a id="portrait-104"></a>
-### 265. 高定纱丽电影感时尚人像
+### 289. 高定纱丽电影感时尚人像
 
 作者 [@XShreyaYadav](https://x.com/XShreyaYadav) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-104#portrait-104)** · [原帖](https://x.com/XShreyaYadav/status/2052581805736554657)
 
@@ -2424,7 +2426,7 @@ It acts as a bustier made entirely of clustered diamonds and large eme
 ```
 
 <a id="portrait-105"></a>
-### 266. 涂鸦洗手间闪耀人像
+### 290. 涂鸦洗手间闪耀人像
 
 作者 [@KeorUnreal](https://x.com/KeorUnreal) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-105#portrait-105)** · [原帖](https://x.com/KeorUnreal/status/2052785320970572141)
 
@@ -2437,7 +2439,7 @@ A highly detailed cinematic photograph of a beautiful young woman with long wavy
 ```
 
 <a id="portrait-106"></a>
-### 267. 剪影日出地平线极简人像
+### 291. 剪影日出地平线极简人像
 
 作者 [@harboriis](https://x.com/harboriis) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-106#portrait-106)** · [原帖](https://x.com/harboriis/status/2052775236278653032)
 
@@ -2457,7 +2459,7 @@ monochromatic color palette.
 ```
 
 <a id="portrait-107"></a>
-### 268. 仰视自拍手指向上人像
+### 292. 仰视自拍手指向上人像
 
 作者 [@ozansihay](https://x.com/ozansihay) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-107#portrait-107)** · [原帖](https://x.com/ozansihay/status/2052811738345615370)
 
@@ -2470,7 +2472,7 @@ A raw, highly authentic, and heavily unpolished amateur smartphone selfie, expli
 ```
 
 <a id="portrait-108"></a>
-### 269. 沙漠汽车旅馆粉墨镜人像
+### 293. 沙漠汽车旅馆粉墨镜人像
 
 作者 [@Sairah_0](https://x.com/Sairah_0) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-108#portrait-108)** · [原帖](https://x.com/Sairah_0/status/2052704912312861005)
 
@@ -2483,7 +2485,7 @@ Ultra-realistic lifestyle portrait of a smiling young woman standing on a desert
 ```
 
 <a id="portrait-109"></a>
-### 270. 芙莉莲空灵动漫人像
+### 294. 芙莉莲空灵动漫人像
 
 作者 [@SimplyAnnisa](https://x.com/SimplyAnnisa) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-109#portrait-109)** · [原帖](https://x.com/SimplyAnnisa/status/2052978965841600854)
 
@@ -2500,7 +2502,7 @@ Reverse haze, diffused blur, soft focus, close-up shot of an ethereal and pure b
 ```
 
 <a id="portrait-110"></a>
-### 271. 照片转东京动漫漫画海报
+### 295. 照片转东京动漫漫画海报
 
 作者 [@zhongying14](https://x.com/zhongying14) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-110#portrait-110)** · [原帖](https://x.com/zhongying14/status/2052604233749250297)
 
@@ -2533,7 +2535,7 @@ Reverse haze, diffused blur, soft focus, close-up shot of an ethereal and pure b
 ```
 
 <a id="portrait-111"></a>
-### 272. 甲虫灵感高定时装设定页
+### 296. 甲虫灵感高定时装设定页
 
 作者 [@GeekCatX](https://x.com/GeekCatX) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-111#portrait-111)** · [原帖](https://x.com/GeekCatX/status/2052692688135463113)
 
@@ -2559,7 +2561,7 @@ GPT Image 2 生成 自然灵感时尚礼服设计
 ```
 
 <a id="portrait-112"></a>
-### 273. 纸艺立体情侣人像
+### 297. 纸艺立体情侣人像
 
 作者 [@iamsofiaijaz](https://x.com/iamsofiaijaz) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-112#portrait-112)** · [原帖](https://x.com/iamsofiaijaz/status/2052646973774401654)
 
@@ -2584,7 +2586,7 @@ Simplify clothing folds, hair strands, and background details into elegant paper
 ```
 
 <a id="portrait-113"></a>
-### 274. 低角度天空情绪人像
+### 298. 低角度天空情绪人像
 
 作者 [@SimplyAnnisa](https://x.com/SimplyAnnisa) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-113#portrait-113)** · [原帖](https://x.com/SimplyAnnisa/status/2053416803297358135)
 
@@ -2680,7 +2682,7 @@ Sentimental Sky Poster, Warm Eye View, Bottom View, Wide Angle, Cinematic Fashio
 ```
 
 <a id="portrait-114"></a>
-### 275. 白色街头潮牌蟒蛇人像
+### 299. 白色街头潮牌蟒蛇人像
 
 作者 [@ariaxawan](https://x.com/ariaxawan) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-114#portrait-114)** · [原帖](https://x.com/ariaxawan/status/2053359007407210626)
 
@@ -2699,7 +2701,7 @@ Shot like a luxury fashion campaign, realistic photography, cinematic urban atmo
 ```
 
 <a id="portrait-115"></a>
-### 276. 复古教室金色光线人像
+### 300. 复古教室金色光线人像
 
 作者 [@harboriis](https://x.com/harboriis) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-115#portrait-115)** · [原帖](https://x.com/harboriis/status/2053301168026050805)
 
@@ -2713,7 +2715,7 @@ The man sits alone in a chair, his feet resting on the desk, with a relaxed and 
 ```
 
 <a id="portrait-116"></a>
-### 277. 手机屏幕反光镜像人像
+### 301. 手机屏幕反光镜像人像
 
 作者 [@Ciri_ai](https://x.com/Ciri_ai) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-116#portrait-116)** · [原帖](https://x.com/Ciri_ai/status/2053535379618423118)
 
@@ -2728,7 +2730,7 @@ Ultra-realistic creative portrait taken with an iPhone, identity accurately pres
 ```
 
 <a id="portrait-117"></a>
-### 278. 韩国便利店人像
+### 302. 韩国便利店人像
 
 作者 [@AIWithRay](https://x.com/AIWithRay) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-117#portrait-117)** · [原帖](https://x.com/AIWithRay/status/2053407281719415273)
 
@@ -2741,7 +2743,7 @@ Ultra-realistic cozy Korean convenience store portrait of the same woman standin
 ```
 
 <a id="portrait-118"></a>
-### 279. 腮红粉韩系杂志人像
+### 303. 腮红粉韩系杂志人像
 
 作者 [@LufzzLiz](https://x.com/LufzzLiz) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-118#portrait-118)** · [原帖](https://x.com/LufzzLiz/status/2053830981438918703)
 
@@ -2754,7 +2756,7 @@ Elegant Korean female model in blush pink satin slip dress with delicate spaghet
 ```
 
 <a id="portrait-119"></a>
-### 280. 温网转播观众镜头
+### 304. 温网转播观众镜头
 
 作者 [@Mavericks_Prod](https://x.com/Mavericks_Prod) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-119#portrait-119)** · [原帖](https://x.com/Mavericks_Prod/status/2054342640439566739)
 
@@ -2767,7 +2769,7 @@ A screenshot from a live Wimbledon TV broadcast during a packed Centre Court mat
 ```
 
 <a id="portrait-120"></a>
-### 281. 雨中街头金色人像
+### 305. 雨中街头金色人像
 
 作者 [@harboriis](https://x.com/harboriis) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-120#portrait-120)** · [原帖](https://x.com/harboriis/status/2054238941482733685)
 
@@ -2786,7 +2788,7 @@ Shot on Sony A7R IV, 35mm lens, f/1.8, shallow depth of field, HDR photography, 
 ```
 
 <a id="portrait-121"></a>
-### 282. 舒适咖啡馆杂志人像
+### 306. 舒适咖啡馆杂志人像
 
 作者 [@sha_zdiii](https://x.com/sha_zdiii) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-121#portrait-121)** · [原帖](https://x.com/sha_zdiii/status/2054047328420634927)
 
@@ -2805,7 +2807,7 @@ Color palette should focus on [color theme] tones. Style inspired by viral Pinte
 ```
 
 <a id="portrait-122"></a>
-### 283. 水彩时装草图
+### 307. 水彩时装草图
 
 作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-122#portrait-122)** · [原帖](https://x.com/Naiknelofar788/status/2054741712011223312)
 
@@ -2820,7 +2822,7 @@ Transform the uploaded photo into a full-body watercolor fashion illustration in
 ```
 
 <a id="portrait-123"></a>
-### 284. 复古报摊时尚场景
+### 308. 复古报摊时尚场景
 
 作者 [@harboriis](https://x.com/harboriis) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-123#portrait-123)** · [原帖](https://x.com/harboriis/status/2054484765001306285)
 
@@ -2833,7 +2835,7 @@ A cinematic fashion editorial scene of 8 diverse young adults gathered around a 
 ```
 
 <a id="portrait-124"></a>
-### 285. 90 年代初闪光灯人像
+### 309. 90 年代初闪光灯人像
 
 作者 [@bmx_ai13](https://x.com/bmx_ai13) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-124#portrait-124)** · [原帖](https://x.com/bmx_ai13/status/2054459126084718785)
 
@@ -2848,7 +2850,7 @@ Early 1990s Flash Camera Portrait GPT image 2 on ChatGPT Prompt Template. Use th
 ```
 
 <a id="portrait-125"></a>
-### 286. 折纸人像插画
+### 310. 折纸人像插画
 
 作者 [@Inshrah_ali_](https://x.com/Inshrah_ali_) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-125#portrait-125)** · [原帖](https://x.com/Inshrah_ali_/status/2055696156211179912)
 
@@ -2861,7 +2863,7 @@ Ultra-detailed origami paper art portrait of given picture, entirely crafted fro
 ```
 
 <a id="portrait-126"></a>
-### 287. 奢华人像与迷你自己
+### 311. 奢华人像与迷你自己
 
 作者 [@Professor_134](https://x.com/Professor_134) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-126#portrait-126)** · [原帖](https://x.com/Professor_134/status/2055561008626950422)
 
@@ -2885,7 +2887,7 @@ Generate image using uploaded image as reference
 ```
 
 <a id="portrait-127"></a>
-### 288. 墨字人像
+### 312. 墨字人像
 
 作者 [@harboriis](https://x.com/harboriis) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-127#portrait-127)** · [原帖](https://x.com/harboriis/status/2055560455494738411)
 
@@ -2900,7 +2902,7 @@ Use the uploaded photo as the main face reference. Preserve the exact facial str
 ```
 
 <a id="portrait-128"></a>
-### 289. Y2K 赛博流行杂志大片
+### 313. Y2K 赛博流行杂志大片
 
 作者 [@noorlewisx](https://x.com/noorlewisx) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-128#portrait-128)** · [原帖](https://x.com/noorlewisx/status/2055507148541493282)
 
@@ -2913,7 +2915,7 @@ Don’t alter my facial feature. Create me a wide editorial shot of a girl leani
 ```
 
 <a id="portrait-129"></a>
-### 290. 舒适涂鸦生活照
+### 314. 舒适涂鸦生活照
 
 作者 [@Sairah_0](https://x.com/Sairah_0) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-129#portrait-129)** · [原帖](https://x.com/Sairah_0/status/2055500670564991079)
 
@@ -2932,7 +2934,7 @@ Warm cozy morning aesthetic near a window, open book being read beside a cup of 
 ```
 
 <a id="portrait-130"></a>
-### 291. 凸面镜雨天自拍
+### 315. 凸面镜雨天自拍
 
 作者 [@Shinning1010](https://x.com/Shinning1010) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-130#portrait-130)** · [原帖](https://x.com/Shinning1010/status/2056168101545386430)
 
@@ -2950,7 +2952,7 @@ anime, cartoon, CGI, 3D render, doll face, plastic skin, over-smoothed skin, fak
 ```
 
 <a id="portrait-131"></a>
-### 292. 单色街头潮牌杂志大片
+### 316. 单色街头潮牌杂志大片
 
 作者 [@AIwithAliya](https://x.com/AIwithAliya) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-131#portrait-131)** · [原帖](https://x.com/AIwithAliya/status/2056078056419393805)
 
@@ -2967,7 +2969,7 @@ Create a bold monochrome streetwear editorial poster featuring the uploaded pers
 ```
 
 <a id="portrait-132"></a>
-### 293. Y2K 街头潮牌贴纸海报
+### 317. Y2K 街头潮牌贴纸海报
 
 作者 [@Shinning1010](https://x.com/Shinning1010) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-132#portrait-132)** · [原帖](https://x.com/Shinning1010/status/2056049785682211218)
 
@@ -2998,7 +3000,7 @@ anime, cartoon, illustration, doll face, plastic skin, waxy skin, overly smooth 
 ```
 
 <a id="portrait-133"></a>
-### 294. 数码相机 LCD 怀旧照
+### 318. 数码相机 LCD 怀旧照
 
 作者 [@Ciri_ai](https://x.com/Ciri_ai) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-133#portrait-133)** · [原帖](https://x.com/Ciri_ai/status/2055876982630686956)
 
@@ -3021,7 +3023,7 @@ Shot to resemble an authentic Sony Cyber-shot point-and-shoot camera from the ea
 ```
 
 <a id="portrait-134"></a>
-### 295. Y2K 街头艺术杂志海报
+### 319. Y2K 街头艺术杂志海报
 
 作者 [@kingofdairyque](https://x.com/kingofdairyque) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-134#portrait-134)** · [原帖](https://x.com/kingofdairyque/status/2056273485131821345)
 
@@ -3034,7 +3036,7 @@ hair instructions, controlling hairstyle, changing hairstyle, young female, youn
 ```
 
 <a id="portrait-135"></a>
-### 296. 乐高微缩城市杂志大片
+### 320. 乐高微缩城市杂志大片
 
 作者 [@frametheory058](https://x.com/frametheory058) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-135#portrait-135)** · [原帖](https://x.com/frametheory058/status/2056561951610921186)
 
@@ -3051,7 +3053,7 @@ Only the character remains organic and natural. Everything else must be built en
 ```
 
 <a id="portrait-136"></a>
-### 297. 时尚拼贴多风格人像
+### 321. 时尚拼贴多风格人像
 
 作者 [@Mind_Boticni](https://x.com/Mind_Boticni) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-136#portrait-136)** · [原帖](https://x.com/Mind_Boticni/status/2056350780840611954)
 
@@ -3064,7 +3066,7 @@ Create a premium 1:1 ultra-stylish fashion collage advertisement featuring the s
 ```
 
 <a id="portrait-137"></a>
-### 298. 釜山旅行日记插画
+### 322. 釜山旅行日记插画
 
 作者 [@Sairah_0](https://x.com/Sairah_0) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-137#portrait-137)** · [原帖](https://x.com/Sairah_0/status/2056580402761155037)
 
@@ -3077,7 +3079,7 @@ Dreamy Busan Korea travel journal illustration, cozy vintage scrapbook aesthetic
 ```
 
 <a id="portrait-138"></a>
-### 299. 电影感排球运动人像
+### 323. 电影感排球运动人像
 
 作者 [@meng_dagg695](https://x.com/meng_dagg695) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-138#portrait-138)** · [原帖](https://x.com/meng_dagg695/status/2056590467622744500)
 
@@ -3090,7 +3092,7 @@ Ultra-realistic cinematic sports portrait of a young athletic woman playing voll
 ```
 
 <a id="portrait-139"></a>
-### 300. 3D 设计师玩具人像
+### 324. 3D 设计师玩具人像
 
 作者 [@iamsofiaijaz](https://x.com/iamsofiaijaz) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-139#portrait-139)** · [原帖](https://x.com/iamsofiaijaz/status/2056569264262517002)
 
@@ -3105,7 +3107,7 @@ Stylized 3D designer-toy portrait, centered symmetrical close-up composition, ma
 ```
 
 <a id="portrait-140"></a>
-### 301. 暗调剪影轮廓光人像
+### 325. 暗调剪影轮廓光人像
 
 作者 [@XSydneyFan](https://x.com/XSydneyFan) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-140#portrait-140)** · [原帖](https://x.com/XSydneyFan/status/2056427756213465521)
 
@@ -3119,7 +3121,7 @@ Stylized 3D designer-toy portrait, centered symmetrical close-up composition, ma
 ```
 
 <a id="portrait-141"></a>
-### 302. 舒适卧室韩国女孩人像
+### 326. 舒适卧室韩国女孩人像
 
 作者 [@john_my07](https://x.com/john_my07) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-141#portrait-141)** · [原帖](https://x.com/john_my07/status/2056609974852497451)
 
@@ -3133,7 +3135,7 @@ She is lying comfortably on her stomach across a soft cream-colored bed in her c
 ```
 
 <a id="portrait-142"></a>
-### 303. 动漫品牌宣传人像
+### 327. 动漫品牌宣传人像
 
 作者 [@ChillaiKalan__](https://x.com/ChillaiKalan__) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-142#portrait-142)** · [原帖](https://x.com/ChillaiKalan__/status/2056580787538161753)
 
@@ -3148,7 +3150,7 @@ Semi-realistic anime style young Korean woman in the uploaded image, ORBIT brand
 ```
 
 <a id="portrait-143"></a>
-### 304. 水晶香水瓶中的女子
+### 328. 水晶香水瓶中的女子
 
 作者 [@MrDasOnX](https://x.com/MrDasOnX) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-143#portrait-143)** · [原帖](https://x.com/MrDasOnX/status/2056413830687899819)
 
@@ -3161,7 +3163,7 @@ Ultra-realistic surreal conceptual portrait of a distressed middle-aged woman tr
 ```
 
 <a id="portrait-144"></a>
-### 305. 夏日校园特斯拉生活海报
+### 329. 夏日校园特斯拉生活海报
 
 作者 [@Shinning1010](https://x.com/Shinning1010) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-144#portrait-144)** · [原帖](https://x.com/Shinning1010/status/2056334868963881144)
 
@@ -3174,7 +3176,7 @@ Create a premium summer campus lifestyle Tesla poster focused mainly on an adult
 ```
 
 <a id="portrait-145"></a>
-### 306. 奶茶店动作人像
+### 330. 奶茶店动作人像
 
 作者 [@heyfatema](https://x.com/heyfatema) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-145#portrait-145)** · [原帖](https://x.com/heyfatema/status/2056415080783499427)
 
@@ -3190,7 +3192,7 @@ Scene/backdrop: a bright modern bubble-tea counter interior with stainless steel
 ```
 
 <a id="portrait-147"></a>
-### 307. 时尚蓝图编辑页
+### 331. 时尚蓝图编辑页
 
 作者 [@ZephyraLeigh](https://x.com/ZephyraLeigh) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-147#portrait-147)** · [原帖](https://twitter.com/ZephyraLeigh/status/2056770705677775247)
 
@@ -3205,7 +3207,7 @@ Surrounding the model are fashion infographic elements, jewelry breakdowns, fabr
 ```
 
 <a id="portrait-148"></a>
-### 308. 手持饮料的街头欢乐人像
+### 332. 手持饮料的街头欢乐人像
 
 作者 [@rovvmut_](https://x.com/rovvmut_) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-148#portrait-148)** · [原帖](https://twitter.com/rovvmut_/status/2056786034864927229)
 
@@ -3218,7 +3220,7 @@ A medium low-angle shot of a joyful young woman with dark hair and straight bang
 ```
 
 <a id="portrait-149"></a>
-### 309. 胶片拼贴人像海报
+### 333. 胶片拼贴人像海报
 
 作者 [@robertsmith_ai](https://x.com/robertsmith_ai) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-149#portrait-149)** · [原帖](https://twitter.com/robertsmith_ai/status/2056766784846606727)
 
@@ -3231,7 +3233,7 @@ High-end portrait collage poster in vertical format. The background contains fou
 ```
 
 <a id="portrait-150"></a>
-### 310. 基于参考图的人像一致性
+### 334. 基于参考图的人像一致性
 
 作者 [@mehvishs25](https://x.com/mehvishs25) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-150#portrait-150)** · [原帖](https://twitter.com/mehvishs25/status/2056770900125790595)
 
@@ -3252,7 +3254,7 @@ Calm slice-of-life atmosphere, minimalist Korean school aesthetic, candid model 
 ```
 
 <a id="portrait-151"></a>
-### 311. 伦敦时尚街头人像
+### 335. 伦敦时尚街头人像
 
 作者 [@ShamiWeb3](https://x.com/ShamiWeb3) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-151#portrait-151)** · [原帖](https://twitter.com/ShamiWeb3/status/2056904361792716894)
 
@@ -3268,7 +3270,7 @@ Bright natural sunlight, shallow depth of field, smooth gimbal movement, luxury 
 ```
 
 <a id="portrait-152"></a>
-### 312. 旅行自拍人像参考
+### 336. 旅行自拍人像参考
 
 作者 [@linaa_ai](https://x.com/linaa_ai) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-152#portrait-152)** · [原帖](https://twitter.com/linaa_ai/status/2056777746265858158)
 
@@ -3295,7 +3297,7 @@ watermark, logo, text, caption, signature, AI label, brand mark, extra fingers, 
 ```
 
 <a id="portrait-153"></a>
-### 313. 超写实手机风格人像
+### 337. 超写实手机风格人像
 
 作者 [@AiwithZohaib](https://x.com/AiwithZohaib) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-153#portrait-153)** · [原帖](https://twitter.com/AiwithZohaib/status/2056835104824312018)
 
@@ -3346,7 +3348,7 @@ The overall result should resemble a genuine smartphone portrait captured casual
 ```
 
 <a id="portrait-154"></a>
-### 314. 木刻版画人像风格
+### 338. 木刻版画人像风格
 
 作者 [@zulkarnaimx](https://x.com/zulkarnaimx) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-154#portrait-154)** · [原帖](https://twitter.com/zulkarnaimx/status/2056778953273258275)
 
@@ -3365,7 +3367,7 @@ color, watercolor, soft shading, blurred lines, low contrast, realistic photogra
 ```
 
 <a id="portrait-155"></a>
-### 315. 皮克斯风 3D 角色设计表
+### 339. 皮克斯风 3D 角色设计表
 
 作者 [@TechieBySA](https://x.com/TechieBySA) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-155#portrait-155)** · [原帖](https://twitter.com/TechieBySA/status/2056784334628036676)
 
@@ -3407,7 +3409,7 @@ STYLE NOTES: Pixar 3D vivid rendering. Clean white background on both character 
 ```
 
 <a id="portrait-156"></a>
-### 316. 抹茶女神美妆人像
+### 340. 抹茶女神美妆人像
 
 作者 [@NyaiiBubu](https://x.com/NyaiiBubu) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-156#portrait-156)** · [原帖](https://twitter.com/NyaiiBubu/status/2056817669668737442)
 
@@ -3422,7 +3424,7 @@ ultra realistic surreal beauty editorial portrait, matcha goddess aesthetic, eth
 ```
 
 <a id="portrait-157"></a>
-### 317. 复古相机 LCD 屏幕截图
+### 341. 复古相机 LCD 屏幕截图
 
 作者 [@ZaraElira4](https://x.com/ZaraElira4) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-157#portrait-157)** · [原帖](https://twitter.com/ZaraElira4/status/2056786815978524772)
 
@@ -3445,7 +3447,7 @@ Shot to resemble an authentic Sony Cyber-shot point-and-shoot camera from the ea
 ```
 
 <a id="portrait-159"></a>
-### 318. Y2K 日系街头海报
+### 342. Y2K 日系街头海报
 
 作者 [@noorlewisx](https://x.com/noorlewisx) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-159#portrait-159)** · [原帖](https://x.com/noorlewisx/status/2057349206025847224)
 
@@ -3458,7 +3460,7 @@ Create a bold Y2K Japanese street-editorial collage poster with a clean high-fas
 ```
 
 <a id="portrait-160"></a>
-### 319. 杂志风男性人像
+### 343. 杂志风男性人像
 
 作者 [@frametheory058](https://x.com/frametheory058) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-160#portrait-160)** · [原帖](https://x.com/frametheory058/status/2057309251048206778)
 
@@ -3471,7 +3473,7 @@ Ultra-realistic 8K editorial male portrait of the uploaded man, using his exact 
 ```
 
 <a id="portrait-161"></a>
-### 320. 前卫东京时尚小志海报
+### 344. 前卫东京时尚小志海报
 
 作者 [@john_my07](https://x.com/john_my07) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-161#portrait-161)** · [原帖](https://x.com/john_my07/status/2057319214739046552)
 
@@ -3488,7 +3490,7 @@ Overall mood: clean but rebellious, premium Japanese street-editorial energy, ci
 ```
 
 <a id="portrait-162"></a>
-### 321. 三木风线描人像
+### 345. 三木风线描人像
 
 作者 [@ChillaiKalan__](https://x.com/ChillaiKalan__) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-162#portrait-162)** · [原帖](https://x.com/ChillaiKalan__/status/2057286038624878604)
 
@@ -3507,7 +3509,7 @@ Composition: Profile chest-up bust shot portrait, composed cleanly, with a calm,
 ```
 
 <a id="portrait-163"></a>
-### 322. 韩系美人超写实人像
+### 346. 韩系美人超写实人像
 
 作者 [@ZephyraLeigh](https://x.com/ZephyraLeigh) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-163#portrait-163)** · [原帖](https://x.com/ZephyraLeigh/status/2057315596862370103)
 
@@ -3520,7 +3522,7 @@ low quality, blurry, distorted anatomy, extra fingers, bad hands, unrealistic sm
 ```
 
 <a id="portrait-164"></a>
-### 323. 电影感黑白人像
+### 347. 电影感黑白人像
 
 作者 [@Ciri_ai](https://x.com/Ciri_ai) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-164#portrait-164)** · [原帖](https://x.com/Ciri_ai/status/2057318412175757523)
 
@@ -3533,7 +3535,7 @@ A hyper-realistic, cinematic black-and-white portrait of a woman caught in mid-m
 ```
 
 <a id="portrait-165"></a>
-### 324. 青年艺术素描人像
+### 348. 青年艺术素描人像
 
 作者 [@iamsofiaijaz](https://x.com/iamsofiaijaz) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-165#portrait-165)** · [原帖](https://x.com/iamsofiaijaz/status/2057440838033252767)
 
@@ -3546,7 +3548,7 @@ Create a unique artistic sketch-style portrait of a modern young man wearing bla
 ```
 
 <a id="portrait-166"></a>
-### 325. NBA 传奇空中动作海报
+### 349. NBA 传奇空中动作海报
 
 作者 [@Taaruk_](https://x.com/Taaruk_) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-166#portrait-166)** · [原帖](https://x.com/Taaruk_/status/2057491440406810988)
 
@@ -3559,7 +3561,7 @@ Dynamic NBA legend poster design, iconic basketball superstar in mid-air action 
 ```
 
 <a id="portrait-167"></a>
-### 326. 韩系美人时尚人像
+### 350. 韩系美人时尚人像
 
 作者 [@Sheldon056](https://x.com/Sheldon056) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-167#portrait-167)** · [原帖](https://x.com/Sheldon056/status/2057296658191483236)
 
@@ -3572,7 +3574,7 @@ Create a high-quality “chibi sticker diary portrait” based on the uploaded r
 ```
 
 <a id="portrait-168"></a>
-### 327. 电影感足球人像海报
+### 351. 电影感足球人像海报
 
 作者 [@de_mon010](https://x.com/de_mon010) · 1:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-168#portrait-168)** · [原帖](https://x.com/de_mon010/status/2057375542652064220)
 
@@ -3585,7 +3587,7 @@ Ultra realistic cinematic football poster of a stylish young South Asian male fo
 ```
 
 <a id="portrait-169"></a>
-### 328. 瑞士水彩旅行海报
+### 352. 瑞士水彩旅行海报
 
 作者 [@Sairah_0](https://x.com/Sairah_0) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-169#portrait-169)** · [原帖](https://x.com/Sairah_0/status/2057302629408276624)
 
@@ -3598,7 +3600,7 @@ Ultra realistic cinematic football poster of a stylish young South Asian male fo
 ```
 
 <a id="portrait-170"></a>
-### 329. 电影感户外生活人像
+### 353. 电影感户外生活人像
 
 作者 [@aiwithaly](https://x.com/aiwithaly) · 1:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-170#portrait-170)** · [原帖](https://x.com/aiwithaly/status/2057417304628248645)
 
@@ -3611,7 +3613,7 @@ Cinematic lifestyle portrait of a cheerful young woman sitting on a rustic woode
 ```
 
 <a id="portrait-171"></a>
-### 330. 奢华骑行分镜海报
+### 354. 奢华骑行分镜海报
 
 作者 [@Strength04_X](https://x.com/Strength04_X) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-171#portrait-171)** · [原帖](https://x.com/Strength04_X/status/2057348086247358551)
 
@@ -3626,7 +3628,7 @@ Cinematic lifestyle portrait of a cheerful young woman sitting on a rustic woode
 ```
 
 <a id="portrait-172"></a>
-### 331. Y2K 日系街头拼贴海报
+### 355. Y2K 日系街头拼贴海报
 
 作者 [@Kashberg_0](https://x.com/Kashberg_0) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-172#portrait-172)** · [原帖](https://x.com/Kashberg_0/status/2057288879150182779)
 
@@ -3639,7 +3641,7 @@ Create a bold Y2K Japanese street-editorial collage poster with a clean high-fas
 ```
 
 <a id="portrait-173"></a>
-### 332. 宇宙花园奇幻人像
+### 356. 宇宙花园奇幻人像
 
 作者 [@DoctorAmna11](https://x.com/DoctorAmna11) · 5:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-173#portrait-173)** · [原帖](https://x.com/DoctorAmna11/status/2057463557349117968)
 
@@ -3652,7 +3654,7 @@ Ultra-realistic cinematic fantasy-science portrait of a beautiful young female s
 ```
 
 <a id="portrait-174"></a>
-### 333. 街头潮牌杂志封面人像
+### 357. 街头潮牌杂志封面人像
 
 作者 [@harboriis](https://x.com/harboriis) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-174#portrait-174)** · [原帖](https://x.com/harboriis/status/2057402894014689418)
 
@@ -3666,7 +3668,7 @@ snippets, and grunge borders, creating a cohesive Japanese street-culture aesthe
 ```
 
 <a id="portrait-175"></a>
-### 334. 猫眼眼镜时尚人像
+### 358. 猫眼眼镜时尚人像
 
 作者 [@ChillaiKalan__](https://x.com/ChillaiKalan__) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-175#portrait-175)** · [原帖](https://x.com/ChillaiKalan__/status/2057542507928736240)
 
@@ -3679,7 +3681,7 @@ A young woman with long, dark hair and striking cat-eye glasses is captured in a
 ```
 
 <a id="portrait-176"></a>
-### 335. 大胆单色形象人像
+### 359. 大胆单色形象人像
 
 作者 [@harboriis](https://x.com/harboriis) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-176#portrait-176)** · [原帖](https://x.com/harboriis/status/2057475687276253495)
 
@@ -3694,7 +3696,7 @@ Use my uploaded image as the face reference.
 ```
 
 <a id="portrait-177"></a>
-### 336. 简洁科技广告海报
+### 360. 简洁科技广告海报
 
 作者 [@Strength04_X](https://x.com/Strength04_X) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-177#portrait-177)** · [原帖](https://x.com/Strength04_X/status/2057389379971334309)
 
@@ -3707,7 +3709,7 @@ Use my uploaded image as the face reference.
 ```
 
 <a id="portrait-178"></a>
-### 337. 扁平矢量杂志图案插画
+### 361. 扁平矢量杂志图案插画
 
 作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-178#portrait-178)** · [原帖](https://x.com/Goodmanprotocol/status/2057347670130511912)
 
@@ -3720,7 +3722,7 @@ Create a sophisticated flat-vector editorial pattern illustration of [Chicago bu
 ```
 
 <a id="portrait-179"></a>
-### 338. 韩系美人形象人像
+### 362. 韩系美人形象人像
 
 作者 [@linaa_ai](https://x.com/linaa_ai) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-179#portrait-179)** · [原帖](https://x.com/linaa_ai/status/2057400518604206372)
 
@@ -3735,7 +3737,7 @@ Using the provided reference image, create an ultra-realistic Korean street-fash
 ```
 
 <a id="portrait-180"></a>
-### 339. 好莱坞奢华动漫时尚人像
+### 363. 好莱坞奢华动漫时尚人像
 
 作者 [@Mind_Boticni](https://x.com/Mind_Boticni) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-180#portrait-180)** · [原帖](https://x.com/Mind_Boticni/status/2057519900676280623)
 
@@ -3748,7 +3750,7 @@ Create a premium 1:1 Hollywood-style luxury anime fashion editorial collage feat
 ```
 
 <a id="portrait-181"></a>
-### 340. 保留身份的美妆人像
+### 364. 保留身份的美妆人像
 
 作者 [@heyfatema](https://x.com/heyfatema) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-181#portrait-181)** · [原帖](https://x.com/heyfatema/status/2057345382800306192)
 
@@ -3761,7 +3763,7 @@ Use only my uploaded portrait photo as the identity reference. Accurately preser
 ```
 
 <a id="portrait-182"></a>
-### 341. 像素风角色头像
+### 365. 像素风角色头像
 
 作者 [@oggii_0](https://x.com/oggii_0) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-182#portrait-182)** · [原帖](https://x.com/oggii_0/status/2057504810598089187)
 
@@ -3776,7 +3778,7 @@ Create a cute and stylish pixel-art illustration based on the uploaded image in 
 ```
 
 <a id="portrait-183"></a>
-### 342. 反向提示词人像模板
+### 366. 反向提示词人像模板
 
 作者 [@ZephyraLeigh](https://x.com/ZephyraLeigh) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-183#portrait-183)** · [原帖](https://x.com/ZephyraLeigh/status/2057633608459059272)
 
@@ -3789,7 +3791,7 @@ low quality, blurry, distorted face, extra fingers, bad hands, duplicate facial 
 ```
 
 <a id="portrait-184"></a>
-### 343. 保留身份的时尚人像
+### 367. 保留身份的时尚人像
 
 作者 [@mehvishs25](https://x.com/mehvishs25) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-184#portrait-184)** · [原帖](https://x.com/mehvishs25/status/2057635435330064495)
 
@@ -3810,7 +3812,7 @@ Avoid: pastel colors, kawaii styling, cartoon elements, bubbles, exaggerated neo
 ```
 
 <a id="portrait-185"></a>
-### 344. 皮克斯 3D 角色设定表
+### 368. 皮克斯 3D 角色设定表
 
 作者 [@TechieBySA](https://x.com/TechieBySA) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-185#portrait-185)** · [原帖](https://x.com/TechieBySA/status/2057511465884557754)
 
@@ -3823,7 +3825,7 @@ Avoid: pastel colors, kawaii styling, cartoon elements, bubbles, exaggerated neo
 ```
 
 <a id="portrait-186"></a>
-### 345. 汽车设计拆解海报
+### 369. 汽车设计拆解海报
 
 作者 [@Gdgtify](https://x.com/Gdgtify) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-186#portrait-186)** · [原帖](https://x.com/Gdgtify/status/2057541939587878914)
 
@@ -3836,7 +3838,7 @@ You are an AI automotive designer that deconstructs any object's aerodynamic phi
 ```
 
 <a id="portrait-187"></a>
-### 346. 日式涂鸦人像海报
+### 370. 日式涂鸦人像海报
 
 作者 [@robertsmith_ai](https://x.com/robertsmith_ai) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-187#portrait-187)** · [原帖](https://x.com/robertsmith_ai/status/2057627319263707543)
 
@@ -3849,7 +3851,7 @@ Create a high-detail portrait poster in a bold Japanese graffiti-inspired art st
 ```
 
 <a id="portrait-188"></a>
-### 347. 品牌形象人像
+### 371. 品牌形象人像
 
 作者 [@Shinning1010](https://x.com/Shinning1010) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-188#portrait-188)** · [原帖](https://x.com/Shinning1010/status/2057332420383494441)
 
@@ -3862,7 +3864,7 @@ Use my uploaded portrait photo as the only identity reference. Preserve only the
 ```
 
 <a id="portrait-189"></a>
-### 348. 户外开阔天空生活人像
+### 372. 户外开阔天空生活人像
 
 作者 [@Shorelyn_](https://x.com/Shorelyn_) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-189#portrait-189)** · [原帖](https://x.com/Shorelyn_/status/2057304323047240086)
 
@@ -3875,7 +3877,7 @@ Vibe: outdoor lifestyle · introspective · open sky
 ```
 
 <a id="portrait-190"></a>
-### 349. 高级男性魅力人像
+### 373. 高级男性魅力人像
 
 作者 [@liyue_ai](https://x.com/liyue_ai) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-190#portrait-190)** · [原帖](https://x.com/liyue_ai/status/2057382771035898059)
 
@@ -3894,7 +3896,7 @@ Vibe: outdoor lifestyle · introspective · open sky
 ```
 
 <a id="portrait-192"></a>
-### 350. 写实杂志风坐姿人像
+### 374. 写实杂志风坐姿人像
 
 作者 [@zulkarnaimx](https://x.com/zulkarnaimx) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-192#portrait-192)** · [原帖](https://x.com/zulkarnaimx/status/2057406867585057106)
 
@@ -3907,7 +3909,7 @@ Photorealistic editorial portrait of a relaxed young man seated on minimalist wh
 ```
 
 <a id="portrait-193"></a>
-### 351. 柔和美学时尚杂志封面
+### 375. 柔和美学时尚杂志封面
 
 作者 [@SimplyAnnisa](https://x.com/SimplyAnnisa) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-193#portrait-193)** · [原帖](https://x.com/SimplyAnnisa/status/2057408066300080297)
 
@@ -3920,7 +3922,7 @@ Ultra-realistic soft aesthetic fashion magazine cover portrait of a young East A
 ```
 
 <a id="portrait-194"></a>
-### 352. 巴基斯坦微缩世界地图海报
+### 376. 巴基斯坦微缩世界地图海报
 
 作者 [@AIwithAliya](https://x.com/AIwithAliya) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-194#portrait-194)** · [原帖](https://x.com/AIwithAliya/status/2057538178672943460)
 
@@ -3933,7 +3935,7 @@ Create an ultra-detailed hyper-realistic 9:16 cinematic miniature world map of P
 ```
 
 <a id="portrait-196"></a>
-### 353. 单色杂志模特卡
+### 377. 单色杂志模特卡
 
 作者 [@MissDelulu9](https://x.com/MissDelulu9) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-196#portrait-196)** · [原帖](https://x.com/MissDelulu9/status/2058484459008393346)
 
@@ -3963,7 +3965,7 @@ Photorealistic DSLR quality, Vogue beauty shoot style, soft shadows, balanced co
 ```
 
 <a id="portrait-197"></a>
-### 354. 水彩城市生活片段
+### 378. 水彩城市生活片段
 
 作者 [@Taaruk_](https://x.com/Taaruk_) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-197#portrait-197)** · [原帖](https://x.com/Taaruk_/status/2058550413239235018)
 
@@ -3976,7 +3978,7 @@ Soft watercolor anime illustration of a cute girl exploring peaceful city landsc
 ```
 
 <a id="portrait-198"></a>
-### 355. CGI 大头漫画人像
+### 379. CGI 大头漫画人像
 
 作者 [@AIwithSynthia](https://x.com/AIwithSynthia) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-198#portrait-198)** · [原帖](https://x.com/AIwithSynthia/status/2058584818913513717)
 
@@ -3991,7 +3993,7 @@ Create a photorealistic CGI caricature of the person in the uploaded image, usin
 ```
 
 <a id="portrait-199"></a>
-### 356. 好莱坞角色设定表
+### 380. 好莱坞角色设定表
 
 作者 [@Mind_Boticni](https://x.com/Mind_Boticni) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-199#portrait-199)** · [原帖](https://x.com/Mind_Boticni/status/2058514230350053496)
 
@@ -4009,7 +4011,7 @@ Mood: warm golden spotlight, timeless vintage Hollywood elegance, soft cinematic
 ```
 
 <a id="portrait-200"></a>
-### 357. 剪纸立体风格迁移
+### 381. 剪纸立体风格迁移
 
 作者 [@Ciri_ai](https://x.com/Ciri_ai) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-200#portrait-200)** · [原帖](https://x.com/Ciri_ai/status/2058596304851513605)
 
@@ -4024,7 +4026,7 @@ Convert this image into a soft, handcrafted paper-cut layered illustration style
 ```
 
 <a id="portrait-201"></a>
-### 358. 未来霓虹时尚杂志大片
+### 382. 未来霓虹时尚杂志大片
 
 作者 [@ZephyraLeigh](https://x.com/ZephyraLeigh) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-201#portrait-201)** · [原帖](https://x.com/ZephyraLeigh/status/2058489835040682296)
 
@@ -4041,7 +4043,7 @@ She has sleek shoulder-length dark brown hair, flawless glowing skin, soft gloss
 ```
 
 <a id="portrait-202"></a>
-### 359. 夜晚花树下的抓拍人像
+### 383. 夜晚花树下的抓拍人像
 
 作者 [@oggii_0](https://x.com/oggii_0) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-202#portrait-202)** · [原帖](https://x.com/oggii_0/status/2058567432906903562)
 
@@ -4056,7 +4058,7 @@ Aspect Ratio: 3:4
 ```
 
 <a id="portrait-203"></a>
-### 360. 可收藏 3D 角色头像
+### 384. 可收藏 3D 角色头像
 
 作者 [@egeberkina](https://x.com/egeberkina) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-203#portrait-203)** · [原帖](https://x.com/egeberkina/status/2058613271180009687)
 
@@ -4069,7 +4071,7 @@ Transform the uploaded portrait into a highly stylized 3D cartoon avatar with a 
 ```
 
 <a id="portrait-205"></a>
-### 361. 迪斯科镜球变身
+### 385. 迪斯科镜球变身
 
 作者 [@MrDasOnX](https://x.com/MrDasOnX) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-205#portrait-205)** · [原帖](https://x.com/MrDasOnX/status/2058588737043677648)
 
@@ -4084,7 +4086,7 @@ Transform the uploaded image into a glamorous disco-ball version of itself while
 ```
 
 <a id="portrait-206"></a>
-### 362. 鼠尾草色田野杂志人像
+### 386. 鼠尾草色田野杂志人像
 
 作者 [@heyfatema](https://x.com/heyfatema) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-206#portrait-206)** · [原帖](https://x.com/heyfatema/status/2058594937307115532)
 
@@ -4099,7 +4101,7 @@ Create a 3:4 cinematic, atmospheric editorial portrait using the attached photo 
 ```
 
 <a id="portrait-207"></a>
-### 363. 韩系时尚拼贴海报
+### 387. 韩系时尚拼贴海报
 
 作者 [@saniaspeaks_](https://x.com/saniaspeaks_) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-207#portrait-207)** · [原帖](https://x.com/saniaspeaks_/status/2059447270115029120)
 
@@ -4114,7 +4116,7 @@ Young Korean woman in ultra-realistic style in the uploaded image, elegant colla
 ```
 
 <a id="portrait-208"></a>
-### 364. 梦幻日系夏日人像
+### 388. 梦幻日系夏日人像
 
 作者 [@Taaruk_](https://x.com/Taaruk_) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-208#portrait-208)** · [原帖](https://x.com/Taaruk_/status/2060752935588630990)
 
@@ -4128,7 +4130,7 @@ dreamy summer afternoon in a quiet suburban neighborhood, beautiful young woman 
 ```
 
 <a id="portrait-209"></a>
-### 365. 格伦杰时尚杂志拼贴
+### 389. 格伦杰时尚杂志拼贴
 
 作者 [@AvelyrahnAI](https://x.com/AvelyrahnAI) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-209#portrait-209)** · [原帖](https://x.com/AvelyrahnAI/status/2060732082599743586)
 
@@ -4141,7 +4143,7 @@ A high-fashion editorial portrait of a stylish woman with a long, thick French s
 ```
 
 <a id="portrait-210"></a>
-### 366. 流行时尚大头贴条
+### 390. 流行时尚大头贴条
 
 作者 [@Mind_Boticni](https://x.com/Mind_Boticni) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-210#portrait-210)** · [原帖](https://x.com/Mind_Boticni/status/2060959441889948116)
 
@@ -4160,7 +4162,7 @@ Vibrant contemporary aesthetic with neon pink, sky blue, and warm yellow highlig
 ```
 
 <a id="portrait-212"></a>
-### 367. 水墨手稿侧脸人像
+### 391. 水墨手稿侧脸人像
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-212#portrait-212)** · [原帖](https://x.com/iamaiistudio/status/2061539512300511530)
 
@@ -4178,6 +4180,59 @@ Create a dramatic, high-impact side-profile portrait in an expressive ink sketch
 Dress him in a dark abstract jacket built from heavy textured strokes, sharp angular linework, vibrant ink accents, fine pen details, aggressive brush marks, splashes, and controlled smears. The visual language should feel raw, rebellious, bold, experimental, and editorial, blending precise illustration with conceptual art.
 
 Use a pale aged-parchment background with subtle grain, faded paper texture, delicate linework, ink stains, and the feeling of an old manuscript or forgotten document. Keep the composition high contrast, expressive, intense, and artistically precise.
+```
+
+<a id="portrait-213"></a>
+### 392. 窗光电影感人像
+
+作者 [@Ozayrr_irl](https://x.com/Ozayrr_irl) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-213#portrait-213)** · [原帖](https://x.com/Ozayrr_irl/status/2061439592549466615)
+
+<a href="https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-213#portrait-213"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/portrait-213.webp" width="320" alt="窗光电影感人像 – GPT Image 2"></a>
+
+> 📎 这条需要你自己上传参考图。
+
+**提示词:**
+
+```text
+Use the exact same face from the reference image and generate a Ultra realistic cinematic portrait of that man with defined facial features, dark tousled hair, intense eyes. Shot from mid-chest up. Scene: sitting beside a large old wooden-framed window in a minimal dark room, early morning golden sunlight streaming through the glass in dramatic god rays  visible light beams cutting through floating dust particles in the air. The window light strikes directly across one side of his face, creating razor-sharp light and shadow divide. Half his face brilliantly golden, half consumed in deep natural shadow. The window frame casts a cross-shadow pattern across his chest and shoulder. Dust particles visibly floating and glowing in the light beams. Wearing a simple white linen shirt slightly unbuttoned. Background: dark moody room interior barely visible. Expression: contemplative, lost in thought, gazing toward the window light. Raw, natural, cinematic perfection. Vertical 9:13 format. Ultra photorealistic, 8K, no text overlays, cinematic color grading.
+```
+
+<a id="portrait-214"></a>
+### 393. 未来武侠女主角人像
+
+作者 [@vireonixx](https://x.com/vireonixx) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-214#portrait-214)** · [原帖](https://x.com/vireonixx/status/2062352968364818576)
+
+<a href="https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-214#portrait-214"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/portrait-214.webp" width="320" alt="未来武侠女主角人像 – GPT Image 2"></a>
+
+**提示词:**
+
+```text
+Ultra-photorealistic cinematic portrait of a legendary futuristic martial arts heroine standing in the center of a luxury fashion-editorial composition. She wears an elegant crimson and black combat outfit inspired by contemporary haute couture and advanced athletic armor, featuring intricate embroidered patterns, premium silk textures, carbon-fiber accents, metallic details, and subtle illuminated elements integrated into the design.
+
+The character is captured in a dynamic low stance, one hand extended forward and the other resting near her waist, projecting calm confidence and immense strength. Her facial features are exceptionally realistic with natural beauty, perfectly balanced proportions, visible skin pores, subtle freckles, fine facial hairs, realistic skin translucency, delicate imperfections, soft blush tones, detailed lips with natural moisture, and ultra-sharp eye detail. Deep hazel eyes display complex iris structures, realistic reflections, and cinematic catchlights.
+
+Her long dark hair flows naturally through the frame, with thousands of individually rendered strands, realistic flyaway hairs, subtle movement, and premium salon-quality shine. Decorative fabric ornaments and metallic accessories add visual interest while maintaining realism.
+
+The composition incorporates an artistic mixed-media gallery backdrop featuring fragmented photographic panels, oversized close-up facial details, layered fashion-magazine elements, torn-edge textures, floating geometric shapes, translucent acrylic sheets, and contemporary luxury-brand advertising aesthetics. The background remains predominantly bright and minimalist with sophisticated negative space.
+
+Wardrobe materials showcase extraordinary realism including premium satin, brushed metal, woven fabric, polished leather, textured embroidery, reflective surfaces, and physically accurate material responses. Every fold, stitch, seam, wrinkle, and fabric tension point is visible with microscopic precision.
+
+Captured using a medium-format professional camera system, 110mm portrait lens, ultra-high dynamic range imaging, shallow depth of field, razor-sharp focus on the eyes, cinematic studio lighting with a large diffused key light, subtle rim illumination, controlled fill lighting, realistic shadow transitions, luxury fashion photography quality, and premium commercial advertising aesthetics.
+
+Hyper-detailed skin rendering, subsurface scattering, realistic global illumination, advanced ray tracing, physically based rendering, volumetric atmosphere, ultra-clean composition, museum-quality portrait photography, luxury campaign aesthetics, editorial masterpiece, award-winning fashion photography, extraordinary realism, 32k detail, ultra-high fidelity textures, cinematic depth, breathtaking realism, next-generation rendering quality, photorealistic perfection.
+```
+
+<a id="portrait-215"></a>
+### 394. 玻璃下虫眼视角人群镜头
+
+作者 [@iamaiistudio](https://x.com/iamaiistudio) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-215#portrait-215)** · [原帖](https://x.com/iamaiistudio/status/2062205313877762389)
+
+<a href="https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-215#portrait-215"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/portrait-215.webp" width="480" alt="玻璃下虫眼视角人群镜头 – GPT Image 2"></a>
+
+**提示词:**
+
+```text
+Camera placed directly beneath a completely transparent glass floor, pointing straight up. Pedestrians walk across the surface above. Pure blue sky fills the background. No buildings, walls, or edges in frame. The glass is perfectly seamless and nearly imperceptible. Extremely close viewpoint to the underside of the walking figures. People moving mostly left to right. Shoe soles fill the foreground up close.
 ```
 
 **[下一页 →](portrait-2_zh-CN.md)**

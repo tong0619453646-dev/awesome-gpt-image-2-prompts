@@ -3,7 +3,7 @@
 <a href="https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2-prompts"><img src="assets/banner.jpg" alt="Awesome GPT Image 2 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-1036_cases-111111)](README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-1133_cases-111111)](README.md#menu)
 [![Try GPT Image 2 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2-on_APIKO-4F46E5)](https://apiko.app/models/gpt-image-2?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2-prompts&utm_content=model_try)
 [![GPT Image 2 API docs](https://img.shields.io/badge/GPT_Image_2-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2/gpt-image-2-image-generation?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2-prompts&utm_content=docs)
 
@@ -11,7 +11,6 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](README_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](README_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](README_ko.md)
-[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](README_ja.md)
 
 </div>
 
@@ -20,7 +19,7 @@
 <a id="introduction"></a>
 ## 🌟 Introduction
 
-**GPT Image 2 prompts: 1036 free, copy-ready prompts with their result images for ads, characters, e-commerce, portraits, posters and UI.**
+**GPT Image 2 prompts: 1133 free, copy-ready prompts with their result images for ads, characters, e-commerce, portraits, posters and UI.**
 
 Copy-ready GPT Image 2 prompts with the images they produced, sorted into seven categories. Copy one, or send it to the model page.
 
@@ -85,12 +84,12 @@ Four patterns that recur across the cards below.
 ## 📑 Menu
 
 - [⭐ Featured](#featured) (6)
-- [📣 Ads](prompts/ad-creative.md) (99) — Campaign posters, product ads and brand boards, with the headline, tagline and price text written into the prompt.
-- [🧩 Characters](prompts/character.md) (44) — Character sheets, game key art and anime cards that keep one design consistent across poses and panels.
+- [📣 Ads](prompts/ad-creative.md) (115) — Campaign posters, product ads and brand boards, with the headline, tagline and price text written into the prompt.
+- [🧩 Characters](prompts/character.md) (52) — Character sheets, game key art and anime cards that keep one design consistent across poses and panels.
 - [🛍️ E-commerce](prompts/ecommerce.md) (39) — Product main images, studio shots and detail infographics for listings, with ad storyboards for the same product.
-- [📷 Portraits](prompts/portrait.md) (283) — Editorial shots, selfies, film looks, idol grids and anime avatars, most of them tied to a named camera or lighting style.
-- [🪧 Posters](prompts/poster.md) (365) — Travel, movie, food and zodiac posters, infographics and collages where layout and lettering carry the design.
-- [🖥️ UI](prompts/ui.md) (127) — Interface screenshots, brand boards, storyboards and information graphics built from labelled panels.
+- [📷 Portraits](prompts/portrait.md) (305) — Editorial shots, selfies, film looks, idol grids and anime avatars, most of them tied to a named camera or lighting style.
+- [🪧 Posters](prompts/poster.md) (401) — Travel, movie, food and zodiac posters, infographics and collages where layout and lettering carry the design.
+- [🖥️ UI](prompts/ui.md) (142) — Interface screenshots, brand boards, storyboards and information graphics built from labelled panels.
 - [🆚 Comparisons](prompts/comparison.md) (79) — Side-by-side prompt tests and detail showcases, plus storyboard sheets and screenshot imitations.
 - [❓ FAQ](#faq)
 - [🔗 Related](#related)
@@ -125,7 +124,7 @@ A hyper-detailed cinematic isometric miniature city model of {argument name="lan
 ```
 
 <a id="poster-95"></a>
-### 551. New York across two centuries cinematic poster
+### 597. New York across two centuries cinematic poster
 
 by [@Shinning1010](https://x.com/Shinning1010) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-95#poster-95)** · [Original post](https://x.com/Shinning1010/status/2049460661109879022)
 
@@ -138,7 +137,7 @@ Create a cinematic 3:4 vertical poster of New York City that feels truly epic an
 ```
 
 <a id="poster-176"></a>
-### 629. Ancient Civilization Miniature Diorama
+### 675. Ancient Civilization Miniature Diorama
 
 by [@Naiknelofar788](https://x.com/Naiknelofar788) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-176#poster-176)** · [Original post](https://x.com/Naiknelofar788/status/2054221110372405534)
 
@@ -153,7 +152,7 @@ Soft cinematic lighting with warm natural sunlight from a nearby window, shallow
 ```
 
 <a id="ui-73"></a>
-### 888. Exploded Museum Assembly Diagram
+### 970. Exploded Museum Assembly Diagram
 
 by [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-73#ui-73)** · [Original post](https://x.com/Gdgtify/status/2052498708521259162)
 
@@ -166,7 +165,7 @@ by [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ Run on APIKO](https://api
 ```
 
 <a id="character-16"></a>
-### 114. Stylized 3D Skater Character
+### 130. Stylized 3D Skater Character
 
 by [@iamaiistudio](https://x.com/iamaiistudio) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-16#character-16)** · [Original post](https://x.com/iamaiistudio/status/2062038112398954712)
 
@@ -203,12 +202,12 @@ Add stickers, embroidered patches, smiley pins, doodles, skate-culture details, 
 Aspect ratio: 4:5 vertical.
 ```
 
-- **[📣 All 99 Ads cases](prompts/ad-creative.md)**
-- **[🧩 All 44 Characters cases](prompts/character.md)**
+- **[📣 All 115 Ads cases](prompts/ad-creative.md)**
+- **[🧩 All 52 Characters cases](prompts/character.md)**
 - **[🛍️ All 39 E-commerce cases](prompts/ecommerce.md)**
-- **[📷 All 283 Portraits cases](prompts/portrait.md)**
-- **[🪧 All 365 Posters cases](prompts/poster.md)**
-- **[🖥️ All 127 UI cases](prompts/ui.md)**
+- **[📷 All 305 Portraits cases](prompts/portrait.md)**
+- **[🪧 All 401 Posters cases](prompts/poster.md)**
+- **[🖥️ All 142 UI cases](prompts/ui.md)**
 - **[🆚 All 79 Comparisons cases](prompts/comparison.md)**
 
 <a id="faq"></a>
@@ -291,6 +290,7 @@ Put every word in quotation marks, say where it goes, and keep each line short. 
 
 **More prompt collections**
 
+- [Awesome HappyWan Prompts](https://github.com/tong0619453646-dev/awesome-happywan-prompts)
 - [Awesome Seedance 2.5 Prompts](https://github.com/tong0619453646-dev/awesome-seedance-2.5-prompts)
 - [Awesome Seedance 2.0 Prompts](https://github.com/tong0619453646-dev/awesome-seedance-2.0-prompts)
 - [Awesome Kling 4.0 Prompts](https://github.com/tong0619453646-dev/awesome-kling-4.0-prompts)

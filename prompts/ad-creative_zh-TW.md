@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2 提示詞" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-1036_cases-111111)](../README_zh-TW.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-1133_cases-111111)](../README_zh-TW.md#menu)
 [![Try GPT Image 2 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2-on_APIKO-4F46E5)](https://apiko.app/zh-tw/models/gpt-image-2?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2-prompts&utm_content=model_try)
 [![GPT Image 2 API docs](https://img.shields.io/badge/GPT_Image_2-API_docs-111111)](https://apiko.app/zh-tw/docs/api-manual/image-series/gpt-image-2/gpt-image-2-image-generation?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2-prompts&utm_content=docs)
 
@@ -11,13 +11,12 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](ad-creative_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-Current-111111)](ad-creative_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](ad-creative_ko.md)
-[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](ad-creative_ja.md)
 
 </div>
 
 # 📣 廣告 · Awesome GPT Image 2 提示詞
 
-[← 回到 README](../README_zh-TW.md) · 本頁共 99 則。提示詞保持原文，未翻譯。
+[← 回到 README](../README_zh-TW.md) · 本頁共 115 則。提示詞保持原文，未翻譯。
 
 > 行銷海報、產品廣告與品牌板，標題、標語和價格文字直接寫進提示詞。
 
@@ -120,6 +119,22 @@
 - [微縮苔蘚瀑布玻璃香水瓶高奢廣告](#ad-creative-99)
 - [薄荷綠潮玩盲盒質感 3D 少女頭像](#ad-creative-100)
 - [歐式雨街透明傘靜奢風男士全身街拍](#ad-creative-101)
+- [低調用光黑白人像人物替換](#ad-creative-102)
+- [童趣扁平塗鴉紙面風格重構](#ad-creative-103)
+- [被火柴人拉住衣角的奔跑創意人像](#ad-creative-105)
+- [車載主駕機位CCD閃光燈氛圍人像](#ad-creative-106)
+- [頂拍花園木漏日逗橘貓清新寫實照](#ad-creative-107)
+- [黑白奢華腕錶與球衣林布蘭光肖像](#ad-creative-108)
+- [黃金時刻強透視蜜桃特飲飛濺人像](#ad-creative-111)
+- [僅將照片中人物替換為蠟筆塗鴉小人](#ad-creative-112)
+- [Q版小人死命拉住巨型美食創意廣告](#ad-creative-113)
+- [哈蘇紅磚拱門緋紅絲綢長裙時尚大片](#ad-creative-114)
+- [蝴蝶蘭與微瀾水面倒影特寫人像](#ad-creative-115)
+- [雨後霧山草甸G7X閃光燈寫實照](#ad-creative-116)
+- [包浩斯圓形鏤空裝置連身褲時尚大片](#ad-creative-117)
+- [酒紅麂皮夾克與復古茶色墨鏡熟男大片](#ad-creative-118)
+- [實拍產品與白色工業藍圖拆解資訊圖](#ad-creative-119)
+- [暗調奢華美妝直髮掩面近景特寫](#ad-creative-120)
 
 <a id="ad-creative-01"></a>
 ### 1. 日系四宮格數位廣告橫幅
@@ -2726,6 +2741,393 @@ Shot on a professional Canon EOS R5 with an 85mm portrait lens, shallow depth of
 Aspect Ratio: 9:16 vertical portrait.
 
 Preserve the reference image’s overall composition, umbrella placement, full-body framing, outfit silhouette, rainy urban atmosphere, background pedestrian movement, and elegant editorial mood. No text, no logos, no watermark.
+```
+
+<a id="ad-creative-102"></a>
+### 100. 低調用光黑白人像人物替換
+
+作者 [@Sairah_0](https://x.com/Sairah_0) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-102#ad-creative-102)** · [原帖](https://x.com/Sairah_0/status/2074340907063882082)
+
+在保留構圖、光影與底片顆粒的前提下，將黑白時尚人像替換為目標人物。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-102#ad-creative-102"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/ad-creative-102.webp" width="320" alt="低調用光黑白人像人物替換 – GPT Image 2"></a>
+
+> 📎 這則需要你自己上傳參考圖。
+
+**提示詞:**
+
+```text
+Create a hyper-realistic black and white low-key fashion portrait based on the uploaded reference image. Keep the exact same composition, square framing, camera angle, subject placement, upper-body crop, head tilt, shoulder position, body angle, background, lighting direction, shadow placement, contrast, grain texture and overall dark editorial mood.
+Replace only the original person with the character from the newly uploaded target reference image.￼
+```
+
+<a id="ad-creative-103"></a>
+### 101. 童趣扁平塗鴉紙面風格重構
+
+作者 [@Ciri_ai](https://x.com/Ciri_ai) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-103#ad-creative-103)** · [原帖](https://x.com/Ciri_ai/status/2071082104817885419)
+
+將原圖重構為白紙上的明快扁平插畫，融入略帶稚拙感的手繪輪廓與童趣塗鴉。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-103#ad-creative-103"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/ad-creative-103.webp" width="320" alt="童趣扁平塗鴉紙面風格重構 – GPT Image 2"></a>
+
+**提示詞:**
+
+```text
+Reconstruct this image as a single flat illustration infused with playful, childlike doodle elements. Use a bold, vibrant, and whimsical color palette, simplifying every detail into clean, flat shapes. Incorporate a handcrafted feel with slightly imperfect, hand-drawn outlines to create a charming, imaginative aesthetic, as if it were illustrated on a sheet of white paper. The overall style should be cute, expressive, and delightfully whimsical.
+```
+
+<a id="ad-creative-105"></a>
+### 102. 被火柴人拉住衣角的奔跑創意人像
+
+作者 [@Sairah_0](https://x.com/Sairah_0) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-105#ad-creative-105)** · [原帖](https://x.com/Sairah_0/status/2071929275897491491)
+
+主體歡快奔跑並回頭大笑，背後一個黑色手繪火柴人正用力拉扯其寬鬆衣角形成趣味互動。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-105#ad-creative-105"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/ad-creative-105.webp" width="320" alt="被火柴人拉住衣角的奔跑創意人像 – GPT Image 2"></a>
+
+**提示詞:**
+
+```text
+A playful, high-key studio portrait of [subject] running joyfully across a seamless light gray background, captured mid-stride with one leg lifted and a wide genuine smile. The subject wears a casual oversized outfit with soft neutral tones (or vibrant colors), creating a dynamic sense of motion. Behind them, a simple black hand-drawn cartoon stick figure grabs and stretches the back of their shirt, making the fabric appear elastically pulled as if trying to stop them. The doodle character is integrated naturally into the scene with expressive motion lines and a humorous facial expression. The subject holds a fun prop (such as a dinosaur toy, oversized lollipop, teddy bear, or balloon), enhancing the playful storytelling. Minimalist composition, clean studio lighting, soft shadows, ultra-sharp focus, realistic skin texture, vibrant yet natural colors, whimsical editorial photography, premium children’s fashion campaign aesthetic, highly detailed, photorealistic, 8K.
+```
+
+<a id="ad-creative-106"></a>
+### 103. 車載主駕機位CCD閃光燈氛圍人像
+
+作者 [@ZHENGJUNTING92](https://x.com/ZHENGJUNTING92) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-106#ad-creative-106)** · [原帖](https://x.com/ZHENGJUNTING92/status/2069373186173788508)
+
+主駕俯拍對角線構圖壓暗車廂環境，以強烈閃光燈柔光與高光彌散凸顯暗黑金箔和服人物。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-106#ad-creative-106"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/ad-creative-106.webp" width="320" alt="車載主駕機位CCD閃光燈氛圍人像 – GPT Image 2"></a>
+
+**提示詞:**
+
+```text
+3:4，ccd，闪光灯，主驾机位
+
+对角线构图人物占满对角线并作为画面分割
+
+韩国瓜子脸辣妹，深棕色齐刘海，盘发长发，金钗发饰
+
+侧身撑头，双脚搭在副驾台上
+
+s曲线身材，红色美甲，银灰色玉手镯
+
+暗黑色金箔碎钻点缀和服，0d肤色丝袜
+
+坏坏的看着镜头
+
+压低环境亮度凸显人物，闪光灯效果带来强烈柔光、高光弥散、柔焦、bloom银光和局部光斑
+
+左下角小号vsczheng
+```
+
+<a id="ad-creative-107"></a>
+### 104. 頂拍花園木漏日逗橘貓清新寫實照
+
+作者 [@ohmuyi](https://x.com/ohmuyi) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-107#ad-creative-107)** · [原帖](https://x.com/ohmuyi/status/2067930690977779942)
+
+高機位俯瞰少女在花園小徑輕逗橘貓，樹葉漏下的斑駁光斑與薄霧丁達爾光柱溫柔環繞。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-107#ad-creative-107"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/ad-creative-107.webp" width="320" alt="頂拍花園木漏日逗橘貓清新寫實照 – GPT Image 2"></a>
+
+**提示詞:**
+
+```text
+俯拍镜头，高角度顶机位，自上而下俯瞰一位年轻的东亚裔女性，她有着精致的东亚五官和柔顺的黑发。她蹲在花园小径上，轻轻逗弄一只毛茸茸的橘猫。头顶密密的枝叶滤过阳光，形成灵动的“木漏日”效果——跃动、圆形的光斑在她的肌肤和猫毛上流转舞动。空气中悬浮着淡淡的潮湿薄雾，捕捉住光束，营造出柔和可见的立体光柱（丁达尔效应）。当她仰头朝向镜头时，一层轻雾柔化了画面边缘，增添梦幻氛围。她的表情从略带俏皮的轻噘嘴，渐渐转为眼角堆起细纹的真挚笑容，斑驳的光线恰好勾勒出她肌肤的细腻纹理和眼中盈盈的水光。
+```
+
+<a id="ad-creative-108"></a>
+### 105. 黑白奢華腕錶與球衣林布蘭光肖像
+
+作者 [@Taaruk_](https://x.com/Taaruk_) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-108#ad-creative-108)** · [原帖](https://x.com/Taaruk_/status/2075786938326639006)
+
+保留上傳人物原貌，以林布蘭側光定格身穿球衣並輕抬手腕展示極簡黑皮帶腕錶的冷峻瞬間。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-108#ad-creative-108"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/ad-creative-108.webp" width="320" alt="黑白奢華腕錶與球衣林布蘭光肖像 – GPT Image 2"></a>
+
+> 📎 這則需要你自己上傳參考圖。
+
+**提示詞:**
+
+```text
+Create an ultra-realistic black-and-white editorial portrait of the uploaded person. Preserve the exact face, hairstyle, facial proportions, skin tone, expression, and identity with 100% consistency.
+
+The subject wears a premium national football jersey (minimal branding), posed in a thoughtful, contemplative stance with one hand resting against the chin and the wrist slightly raised to showcase a minimalist luxury black leather watch with a clean analog dial. Eyes looking downward, calm and focused expression.
+
+Shot in a professional photography studio against a seamless charcoal-gray background. Dramatic Rembrandt lighting with soft directional light from camera left, deep cinematic shadows, high contrast, subtle rim light defining the jawline and shoulders, beautiful skin texture, razor-sharp focus.
+
+Fashion editorial aesthetic, luxury sports campaign, monochrome fine-art photography, medium close-up portrait, 85mm lens, f/1.8, shallow depth of field, natural film grain, HDR, ultra-detailed, photorealistic, premium watch advertisement quality, Vogue x GQ x Nike campaign style, 8K resolution, masterpiece.
+
+Negative prompt: cartoon, painting, CGI, low quality, blurry, oversaturated, extra fingers, deformed hands, duplicate limbs, distorted face, watermark, text, logo, frame, noise.
+```
+
+<a id="ad-creative-111"></a>
+### 106. 黃金時刻強透視蜜桃特飲飛濺人像
+
+作者 [@Zyrellix](https://x.com/Zyrellix) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-111#ad-creative-111)** · [原帖](https://x.com/Zyrellix/status/2074054562122752127)
+
+女主在露天咖啡座將晶瑩威士忌杯貼近鏡頭，杯中冰塊與蜜桃果片凌空飛濺，後方人物依然清晰。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-111#ad-creative-111"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/ad-creative-111.webp" width="320" alt="黃金時刻強透視蜜桃特飲飛濺人像 – GPT Image 2"></a>
+
+**提示詞:**
+
+```text
+Ultra-realistic lifestyle portrait of a beautiful woman standing in a luxurious outdoor café during golden hour, wearing a shimmering mint-green sleeveless knit top, elegant white high-waisted trousers, gold hoop earrings, bracelets and rings. She is holding a crystal whiskey glass very close to the camera, creating a dramatic forced-perspective composition. The glass contains an amber-colored sparkling drink with large ice cubes, fresh peach slices, mint leaves, and an explosive splash frozen mid-air. Floating peach slices, mint leaves, and droplets suspended around the glass. The woman's face remains perfectly sharp behind the drink with a confident, soft expression, cinematic warm lighting, creamy bokeh, lush green plants in the background, shallow depth of field, premium luxury aesthetic, editorial beverage photography, ultra-detailed glass reflections, HDR, photorealistic, 85mm lens, f/1.8, natural skin texture, 8K, masterpiece, commercial advertising quality.
+```
+
+<a id="ad-creative-112"></a>
+### 107. 僅將照片中人物替換為蠟筆塗鴉小人
+
+作者 [@Emmma___0](https://x.com/Emmma___0) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-112#ad-creative-112)** · [原帖](https://x.com/Emmma___0/status/2091391958128251286)
+
+完整保留真實攝影背景與物體，僅把畫面裡所有人物按原姿態朝向替換成圓頭稚拙色鉛筆塗鴉小人。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-112#ad-creative-112"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/ad-creative-112.webp" width="320" alt="僅將照片中人物替換為蠟筆塗鴉小人 – GPT Image 2"></a>
+
+> 📎 這則需要你自己上傳參考圖。
+
+**提示詞:**
+
+```text
+Transform ONLY the people in the uploaded photo into adorable hand-drawn doodle characters while keeping the original photographic background unchanged.
+
+CORE RULE:
+Background = original realistic photo.
+People = cute hand-drawn doodle characters.
+
+PRESERVE THE BACKGROUND:
+Keep the original sky, landscape, buildings, water, furniture, ground, plants, railings, objects, lighting, colors, perspective, camera angle, framing, and textures as close to the original photo as possible.
+
+Do NOT redraw, simplify, illustrate, or apply doodle/crayon/pencil effects to the background or environmental objects.
+
+TRANSFORM ONLY PEOPLE:
+Replace each person with a charming, naive doodle version while preserving:
+- exact number of people
+- original position and relative scale
+- front/back/side/three-quarter orientation
+- head and body direction
+- pose and gesture
+- arm and leg positions
+- interactions with people or objects
+- hairstyle, clothing colors, and major accessories
+
+IMPORTANT:
+If someone faces away, keep them back-facing.
+If sideways, keep them sideways.
+If facing forward, keep them forward.
+Never rotate a person toward the viewer or invent a face that is not visible.
+
+CUTE DOODLE STYLE:
+Freely reinterpret realistic anatomy into an adorable, imperfect character:
+- oversized round head
+- tiny compact body
+- short simplified arms and legs
+- tiny hands and feet
+- cute awkward proportions
+- loose scribbled hair
+- tiny dot eyes and simple facial features when visible
+- rosy scribbled cheeks when appropriate
+
+Keep the original pose recognizable, but simplify and slightly exaggerate it for cuteness.
+
+DRAWING STYLE:
+Loose naive hand-drawn doodle, like a quick children's sketch.
+Use thin shaky black outlines, imperfect shapes, overlapping sketch lines, scribbled colored-pencil or crayon fills, uneven coloring, white gaps, and slightly messy edges.
+
+The character should look intentionally roughly drawn but extremely cute.
+
+OBJECTS:
+Objects, furniture, scenery, and items around the people should remain photographic whenever possible. A doodle character may naturally touch or hold a real photographic object.
+
+INTEGRATION:
+Keep correct scale, ground contact, depth, and occlusion so the doodle characters naturally occupy the same locations as the original people.
+
+FINAL LOOK:
+It should feel like the real people were removed from the original photograph and replaced with adorable little hand-drawn doodle versions of themselves, while the real-world background remained untouched.
+
+Prioritize:
+1. Original photographic background
+2. Person position and scale
+3. Exact body orientation
+4. Pose and gesture
+5. Cute exaggerated doodle character design
+
+Avoid full-image illustration, background doodling, realistic anatomy, anime, manga, 3D cartoon, polished digital art, vector lines, changed poses, changed orientation, added people, or invented faces.
+```
+
+<a id="ad-creative-113"></a>
+### 108. Q版小人死命拉住巨型美食創意廣告
+
+作者 [@Taaruk_](https://x.com/Taaruk_) · 5:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-113#ad-creative-113)** · [原帖](https://x.com/Taaruk_/status/2074178508033859609)
+
+真實大手從左上角拎起超大美食，下方 Q 版動漫萌娃含淚死死抱住並配上「別吃完」氣泡框，反差十足。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-113#ad-creative-113"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/ad-creative-113.webp" width="480" alt="Q版小人死命拉住巨型美食創意廣告 – GPT Image 2"></a>
+
+**提示詞:**
+
+```text
+A playful minimalist product advertisement on a clean pure white background. A realistic human hand enters from the top-left corner, gently holding and lifting an oversized food or beverage item at a slight diagonal angle. The product appears massive compared to the tiny character.
+
+A cute chibi-style cartoon child is desperately hugging and pulling the giant product with both hands, feet sliding backward across the floor, creating a funny tug-of-war effect. The child has exaggerated facial expressions with wide eyes, tears of panic, flushed cheeks, sweat droplets, speed lines, motion blur marks, and tiny dust clouds behind the feet to emphasize effort.
+
+A hand-drawn comic speech bubble above the character reads:
+"Don't finish it yet!!"
+
+The cartoon character is illustrated with clean black outlines, soft pastel colors, expressive anime-inspired features, oversized head, tiny body, and dynamic action pose.
+
+The food/drink is ultra-realistic with highly detailed textures, fresh ingredients, vibrant colors, and premium commercial food photography lighting. The realistic object contrasts beautifully against the cute 2D illustration.
+
+Minimal composition, lots of negative space, bright high-key lighting, soft shadows, modern advertising aesthetic, kawaii illustration mixed with photorealistic product photography, playful social media campaign style, premium commercial quality, ultra-detailed, 8K.
+```
+
+<a id="ad-creative-114"></a>
+### 109. 哈蘇紅磚拱門緋紅絲綢長裙時尚大片
+
+作者 [@MissDelulu9](https://x.com/MissDelulu9) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-114#ad-creative-114)** · [原帖](https://x.com/MissDelulu9/status/2073696868630974858)
+
+哈蘇 90mm 鏡頭定格斑駁紅磚拱門內的緋紅絲綢長裙女性，常春藤攀附與角落貓咪尾巴增添戲劇張力。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-114#ad-creative-114"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/ad-creative-114.webp" width="320" alt="哈蘇紅磚拱門緋紅絲綢長裙時尚大片 – GPT Image 2"></a>
+
+**提示詞:**
+
+```text
+A high-quality, fashion-forward editorial portrait captured on a Hasselblad X2D 100C with an XCD 90mm f/2.5 lens. A beautiful young East Asian woman with long, flowing dark hair styled in soft waves stands within a crumbling red brick archway. She wears a dramatic, floor-length crimson silk gown with a high slit, the fabric catching the soft breeze.
+
+Her pose is dynamic and asymmetrical one hand pressed against the rough brick, the other elegantly extended behind her. Her expression is serene and dreamy, eyes gazing upward. A single, vibrant green ivy vine crawls up the brick beside her, adding a touch of organic life. 
+
+Soft, diffused golden hour light filters through the arch. Realistic skin texture, visible pores, subtle moisture, no beauty filter. Slight film grain, subtle chromatic aberration at the edges. A stray cat tail curls around the ivy at the bottom left corner. High-fashion editorial, dutch angle, stray cat tail --ar 9:16
+```
+
+<a id="ad-creative-115"></a>
+### 110. 蝴蝶蘭與微瀾水面倒影特寫人像
+
+作者 [@MissDelulu9](https://x.com/MissDelulu9) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-115#ad-creative-115)** · [原帖](https://x.com/MissDelulu9/status/2074065157932888285)
+
+嚴格保留上傳面容，少女側臥柔光水面旁，烏髮簪滿粉紅蝴蝶蘭，水面映出柔和晃動的虛幻倒影。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-115#ad-creative-115"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/ad-creative-115.webp" width="320" alt="蝴蝶蘭與微瀾水面倒影特寫人像 – GPT Image 2"></a>
+
+**提示詞:**
+
+```text
+Use the attached face as the exact identity reference. Ultra-realistic cinematic close-up portrait of a beautiful young Japanese woman (early 20s) with my face preserved exactly, maintaining the same facial identity and proportions. 
+
+She has fair porcelain glass skin with a soft natural pink blush, large expressive doe eyes, long curled lashes, a small delicate nose, and glossy soft pink lips. She is lying gracefully on her side with her head resting on her left arm, while her right hand gently holds a large pink Phalaenopsis orchid near her chin. Several pink orchids with golden-yellow centers are elegantly tucked into her silky jet-burgundy hair. She wears a single pearl earring and a delicate white lace off-shoulder top. 
+
+Below her is a realistic water surface with subtle ripples and a naturally shimmering, slightly distorted reflection of her face, hand, and flowers. Soft diffused studio lighting, clean cream-colored background, romantic and elegant atmosphere, hyper-realistic photography, cinematic composition, ultra-detailed skin texture, sharp focus, 8K.
+
+Negative Prompt: low quality, blurry, deformed, ugly, extra limbs, bad anatomy, watermark, text, overexposed, underexposed, plastic skin, heavy makeup, cartoon, painting, 3D render, mirror reflection, perfect reflection, flat reflection, harsh reflection.
+```
+
+<a id="ad-creative-116"></a>
+### 111. 雨後霧山草甸G7X閃光燈寫實照
+
+作者 [@Sairah_0](https://x.com/Sairah_0) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-116#ad-creative-116)** · [原帖](https://x.com/Sairah_0/status/2072893533846147296)
+
+嚴格鎖定原臉特徵，以直閃高光拍出雨後冷霧高山草甸與遠方駿馬前的靈動生活風格人像。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-116#ad-creative-116"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/ad-creative-116.webp" width="320" alt="雨後霧山草甸G7X閃光燈寫實照 – GPT Image 2"></a>
+
+> 📎 這則需要你自己上傳參考圖。
+
+**提示詞:**
+
+```text
+A mountain lifestyle portrait captured after the rain, evoking the atmosphere of a cool evening; a candid shot using flash.
+
+Create an image without altering facial features. Strictly maintain 100% likeness to the reference. Preserve the shape of the face, eyes, eyebrows, nose, lips, proportions, hair color, and all unique characteristics exactly as they appear in the reference image. No smoothing, no retouching, and no changes to facial geometry. Natural skin texture with visible pores.
+
+Vertical 4:5 format. Shot on a Canon G7X Mark III with flash. Camera at chest level; a hip-up shot. Slight digital grain, subdued exposure, no filters, no text or watermarks. Do not blur the background.
+
+A young woman stands in a green mountain meadow. Her body is turned slightly to the left, while her head is turned to the right. She is smiling softly, gazing into the distance rather than at the camera. Both hands are relaxed in front of her; she holds a pair of narrow, dark brown sunglasses in one hand. Short, square-shaped nails with a French manicure.
+
+Hair color and length must strictly match the reference. Very long hair (reaching the waist), styled with a round brush (brush not visible in the frame); a layered, cascading cut with ends neatly curled inward—no waves. Hair is worn loose and slightly tousled by the wind, with a few strands resting softly against her face.
+
+She is wearing a form-fitting, chocolate-brown outfit consisting of a short-sleeved T-shirt and wide-leg, low-rise trousers; the soft fabric accentuates her silhouette. She wears a small Van Cleef & Arpels Alhambra pendant and a Cartier Love bracelet. In the background, there is a spacious green field, a wooden fence, and a grazing horse. Thick fog hangs in the air, and the towering mountains are completely shrouded in heavy, dark-gray rain clouds. It is a cool mountain evening, with the atmosphere of the air just after the rain.
+
+A harsh Canon flash brightly illuminates the young woman; her skin is slightly overexposed, creating distinctive highlights on her face and clothing. The background remains naturally dark and atmospheric, yet the details of the field, fence, horse, and mountains are clearly visible. A lively, spontaneous lifestyle shot with maximum photorealism.
+```
+
+<a id="ad-creative-117"></a>
+### 112. 包浩斯圓形鏤空裝置連身褲時尚大片
+
+作者 [@meng_dagg695](https://x.com/meng_dagg695) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-117#ad-creative-117)** · [原帖](https://x.com/meng_dagg695/status/2074048972663275654)
+
+三套配色變體（藍白紮染配明黃、紅白抽象配鈷藍、黑金筆觸配鎏金），在建築感巨型圓孔置景中擺出高抬腿張力姿勢。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-117#ad-creative-117"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/ad-creative-117.webp" width="320" alt="包浩斯圓形鏤空裝置連身褲時尚大片 – GPT Image 2"></a>
+
+**提示詞:**
+
+```text
+High-fashion editorial photography, young woman with long dark brown hair, dynamic pose with one leg raised and knee bent holding a black strappy heeled sandal, wearing a blue and white tie-dye shibori print fitted jumpsuit with long sleeves and wide-leg trousers, posed between and within large architectural geometric cutout panels in matte white, panels featuring circular cutout openings revealing vivid amber-yellow backing behind, one large full circle cutout at head level, one large semicircle cutout at floor level creating an S-curve negative space framing the figure, one small amber circle floating in upper right corner, soft neutral light gray studio background, clean shadow-free diffused lighting, Bauhaus constructivist geometric set design, vertical 4:5 composition, fashion editorial photography --ar 4:5 --v 6
+
+High-fashion editorial photography, young woman with sleek dark hair, dynamic one-leg-raised pose, wearing a vivid red and white abstract print fitted jumpsuit, posed within large architectural geometric cutout panels in clean white, circular and semicircular openings revealing bold electric blue backing, small cobalt blue circle accent in upper corner, soft neutral studio background, strong graphic shadow from directional lighting adding drama, Bauhaus constructivist geometric set design with bold complementary red and blue color contrast, vertical 4:5 composition, luxury fashion editorial --ar 4:5 --v 6
+
+High-fashion editorial photography, young woman with sleek pulled-back hair, dynamic raised-leg power pose, wearing a black and gold abstract brushstroke print fitted jumpsuit, black strappy heeled sandals, posed within oversized architectural geometric cutout panels in deep charcoal matte black, circular and semicircular cutout openings revealing vivid gold backing creating dramatic halo and arc effects, small gold circle floating in frame, subtle dramatic rim lighting on model creating separation from dark panels, sophisticated dark luxury Bauhaus editorial set design, vertical 4:5 composition, high-fashion campaign photography --ar 4:5 --v 6
+```
+
+<a id="ad-creative-118"></a>
+### 113. 酒紅麂皮夾克與復古茶色墨鏡熟男大片
+
+作者 [@iamsofiaijaz](https://x.com/iamsofiaijaz) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-118#ad-creative-118)** · [原帖](https://x.com/iamsofiaijaz/status/2090294894187413883)
+
+深酒紅麂皮夾克搭配復古圓形茶色墨鏡，琥珀主光與深紅輪廓光精準刻畫自然鬍渣與膚質紋理。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-118#ad-creative-118"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/ad-creative-118.webp" width="320" alt="酒紅麂皮夾克與復古茶色墨鏡熟男大片 – GPT Image 2"></a>
+
+**提示詞:**
+
+```text
+A cinematic, ultra-realistic close-up portrait of a stylish man, using the provided image as an accurate face reference. Preserve his natural facial identity, thick naturally curly dark brown hair, neatly trimmed salt-and-pepper beard, strong masculine facial structure, and realistic facial proportions. He wears sophisticated round vintage amber-brown sunglasses and a premium deep burgundy suede jacket over a fitted black silk-knit shirt, creating a refined luxury fashion aesthetic.
+
+Warm cinematic studio lighting with a soft amber-golden key light illuminating the face from the front-left, complemented by a subtle crimson-red rim light outlining the hair and shoulders. The background is a rich burgundy, wine-red, and dark plum gradient, with soft atmospheric haze and subtle diffused light creating depth without distracting from the subject. Elegant warm highlights contrast beautifully against the dark clothing.
+
+Extremely detailed natural skin texture, individual beard hairs, realistic pores, subtle facial imperfections, sharp eyes visible behind slightly tinted lenses, natural reflections on the sunglasses, rich dimensional shadows, realistic fabric and suede texture, shallow depth of field. Sophisticated luxury fashion campaign, mysterious and confident mood, premium men's editorial photography, cinematic color grading, photorealistic, HDR, professional studio photography, 85mm portrait lens, f/1.8, crisp facial details, soft background bokeh, centered composition, head-and-shoulders framing, powerful masculine presence, understated elegance, 3:4 aspect ratio.
+```
+
+<a id="ad-creative-119"></a>
+### 114. 實拍產品與白色工業藍圖拆解資訊圖
+
+作者 [@im_shahid7](https://x.com/im_shahid7) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-119#ad-creative-119)** · [原帖](https://x.com/im_shahid7/status/2076325223490888066)
+
+參考原物結構重新拍攝乾淨精美的產品實拍圖，表面疊加白色工程藍圖引導線、尺寸標註與材質解析框。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-119#ad-creative-119"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/ad-creative-119.webp" width="480" alt="實拍產品與白色工業藍圖拆解資訊圖 – GPT Image 2"></a>
+
+> 📎 這則需要你自己上傳參考圖。
+
+**提示詞:**
+
+```text
+Premium technical infographic of [product name ].
+Use the reference image only to understand the shape and structure of the object, without copying the same photo, angle, composition, or background. Reinterpret the subject in a new professional and realistic photograph, clean and well-lit, with a suitable and more aesthetic background. Keep the object as a real photo, not an
+illustration. Add a technical blueprint-style overlay with white lines, arrows, dimensions, labels, and small diagrams of parts, materials, measurements, and functionality.
+Clear, elegant, and informative composition.
+Include a sketch box in the upper left corner with the title "[name] ".
+```
+
+<a id="ad-creative-120"></a>
+### 115. 暗調奢華美妝直髮掩面近景特寫
+
+作者 [@mehvishs25](https://x.com/mehvishs25) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-120#ad-creative-120)** · [原帖](https://x.com/mehvishs25/status/2081574705631515085)
+
+嚴格保持上傳臉部特徵，柔順黑髮垂落臉龐半掩肩頭，85mm 鏡頭在暗調背景下定格清透光澤妝效。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-120#ad-creative-120"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/ad-creative-120.webp" width="320" alt="暗調奢華美妝直髮掩面近景特寫 – GPT Image 2"></a>
+
+> 📎 這則需要你自己上傳參考圖。
+
+**提示詞:**
+
+```text
+Use the uploaded reference image as the strict identity reference. Preserve the girl’s facial identity exactly as shown in the reference image. Do not alter her facial structure, facial proportions, eye shape, nose, lips, jawline, skin tone, expression, or any defining facial features. She must be instantly recognizable as the same person from the reference. Keep her hairstyle, hair color, and overall facial characteristics consistent with the reference unless explicitly changed below.
+
+Create an ultra-realistic close-up beauty portrait of the same girl from the reference. She has long, sleek black hair gracefully framing her face while she partially hides behind her shoulder, creating a natural, elegant pose. She makes intense eye contact with the camera, conveying quiet confidence and sophistication. Her makeup is refined and editorial, featuring softly defined brows matching the reference, subtle winged eyeliner, naturally long eyelashes, delicate soft pink blush, luminous glowing skin with realistic pores, and naturally glossy lips. She wears a minimal outfit with a thin shoulder strap to keep the focus on her face. The lighting is soft and cinematic with warm tones, set against a dark, moody background with a shallow depth of field. Captured as high-end editorial fashion photography using an 85mm lens, featuring ultra-realistic skin texture, subtle film grain, exceptional facial detail, and an authentic luxury beauty campaign aesthetic in 8K resolution.
 ```
 
 [← 回到 README](../README_zh-TW.md)

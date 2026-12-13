@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2 提示词" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-1036_cases-111111)](../README_zh-CN.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-1133_cases-111111)](../README_zh-CN.md#menu)
 [![Try GPT Image 2 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2-on_APIKO-4F46E5)](https://apiko.app/zh/models/gpt-image-2?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2-prompts&utm_content=model_try)
 [![GPT Image 2 API docs](https://img.shields.io/badge/GPT_Image_2-API_docs-111111)](https://apiko.app/zh/docs/api-manual/image-series/gpt-image-2/gpt-image-2-image-generation?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2-prompts&utm_content=docs)
 
@@ -11,13 +11,12 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Current-111111)](character_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](character_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](character_ko.md)
-[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](character_ja.md)
 
 </div>
 
 # 🧩 角色 · Awesome GPT Image 2 提示词
 
-[← 返回 README](../README_zh-CN.md) · 本页共 44 条。提示词保持原文，未翻译。
+[← 返回 README](../README_zh-CN.md) · 本页共 52 条。提示词保持原文，未翻译。
 
 > 角色设定表、游戏主视觉和动漫卡牌，让同一个形象在不同姿势和画格里保持一致。
 
@@ -65,9 +64,17 @@
 - [紫发波波头草莓波霸冬日拼贴人像](#character-44)
 - [真人摄影与手绘火柴小人拉扯互动](#character-45)
 - [水彩水粉同色彩铅手绘绘本模板](#character-46)
+- [黑白涂鸦小人环抱极简棚拍人像](#character-47)
+- [日式温馨卧室床边自然手机随拍](#character-48)
+- [面部植物斑驳叶影高对比特写](#character-49)
+- [日式公寓清晨自然光卧室生活照](#character-50)
+- [彩铅蜡笔手绘日系Q版双人互动插画](#character-51)
+- [写实型男与同款穿搭Q版小分身合照](#character-52)
+- [柔和粉彩立体剪纸情侣肖像装饰画](#character-53)
+- [红色马克笔手绘房间与写实镜面自拍](#character-54)
 
 <a id="character-01"></a>
-### 100. 乐高足球收藏人偶
+### 116. 乐高足球收藏人偶
 
 作者 [@ChillaiKalan__](https://x.com/ChillaiKalan__) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-01#character-01)** · [原帖](https://x.com/ChillaiKalan__/status/2068717001145778630)
 
@@ -82,7 +89,7 @@ A highly detailed collectible toy figure inspired by a LEGO-style minifigure, st
 ```
 
 <a id="character-02"></a>
-### 101. 女神异闻录角色设定卡
+### 117. 女神异闻录角色设定卡
 
 作者 [@iamrednightS](https://x.com/iamrednightS) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-02#character-02)** · [原帖](https://x.com/iamrednightS/status/2045075682837836265)
 
@@ -99,7 +106,7 @@ A highly detailed collectible toy figure inspired by a LEGO-style minifigure, st
 ```
 
 <a id="character-03"></a>
-### 102. 美少女游戏角色介绍页
+### 118. 美少女游戏角色介绍页
 
 作者 [@09lyco](https://x.com/09lyco) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-03#character-03)** · [原帖](https://x.com/09lyco/status/2045281845391323175)
 
@@ -122,7 +129,7 @@ A highly detailed collectible toy figure inspired by a LEGO-style minifigure, st
 ```
 
 <a id="character-04"></a>
-### 103. 官方角色设定表（日式）
+### 119. 官方角色设定表（日式）
 
 作者 [@Toshi_nyaruo_AI](https://x.com/Toshi_nyaruo_AI) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-04#character-04)** · [原帖](https://x.com/Toshi_nyaruo_AI/status/2045025277538107420)
 
@@ -142,7 +149,7 @@ A highly detailed collectible toy figure inspired by a LEGO-style minifigure, st
 ```
 
 <a id="character-06"></a>
-### 104. 圣斗士黄金圣斗士卡牌墙
+### 120. 圣斗士黄金圣斗士卡牌墙
 
 作者 [@songguoxiansen](https://x.com/songguoxiansen) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-06#character-06)** · [原帖](https://x.com/songguoxiansen/status/2046476566537080849)
 
@@ -155,7 +162,7 @@ A highly detailed collectible toy figure inspired by a LEGO-style minifigure, st
 ```
 
 <a id="character-07"></a>
-### 105. 混沌笔记隐藏面容角色图
+### 121. 混沌笔记隐藏面容角色图
 
 作者 [@loglogrog](https://x.com/loglogrog) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-07#character-07)** · [原帖](https://x.com/loglogrog/status/2046448773162033240)
 
@@ -202,7 +209,7 @@ A highly detailed collectible toy figure inspired by a LEGO-style minifigure, st
 ```
 
 <a id="character-08"></a>
-### 106. 动漫武打对决插画
+### 122. 动漫武打对决插画
 
 作者 [@Tanemomi_Ver2](https://x.com/Tanemomi_Ver2) · 5:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-08#character-08)** · [原帖](https://x.com/Tanemomi_Ver2/status/2046063806846214265)
 
@@ -215,7 +222,7 @@ An anime-style illustration of a {argument name="action type" default="high-impa
 ```
 
 <a id="character-09"></a>
-### 107. GTA 6 班加罗尔花市场景
+### 123. GTA 6 班加罗尔花市场景
 
 作者 [@ismajc](https://x.com/ismajc) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-09#character-09)** · [原帖](https://x.com/ismajc/status/2048174302164394493)
 
@@ -228,7 +235,7 @@ An anime-style illustration of a {argument name="action type" default="high-impa
 ```
 
 <a id="character-10"></a>
-### 108. GTA 6 新宿酒吧场景
+### 124. GTA 6 新宿酒吧场景
 
 作者 [@ismajc](https://x.com/ismajc) · 5:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-10#character-10)** · [原帖](https://x.com/ismajc/status/2048166630933282995)
 
@@ -241,7 +248,7 @@ An anime-style illustration of a {argument name="action type" default="high-impa
 ```
 
 <a id="character-11"></a>
-### 109. 白猫计划中的埃莉诺
+### 125. 白猫计划中的埃莉诺
 
 作者 [@yume00112211](https://x.com/yume00112211) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-11#character-11)** · [原帖](https://x.com/yume00112211/status/2048309139013853421)
 
@@ -255,7 +262,7 @@ An anime-style illustration of a {argument name="action type" default="high-impa
 ```
 
 <a id="character-12"></a>
-### 110. 剪影拼贴角色主视觉海报
+### 126. 剪影拼贴角色主视觉海报
 
 作者 [@SimplyAnnisa](https://x.com/SimplyAnnisa) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-12#character-12)** · [原帖](https://x.com/SimplyAnnisa/status/2049468867106189319)
 
@@ -268,7 +275,7 @@ A character promotional poster titled “INPUT NAME,” designed in a unified ve
 ```
 
 <a id="character-13"></a>
-### 111. 电视剧题材像素游戏概念板
+### 127. 电视剧题材像素游戏概念板
 
 作者 [@sciencedegens](https://x.com/sciencedegens) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-13#character-13)** · [原帖](https://x.com/sciencedegens/status/2049359171594903856)
 
@@ -285,7 +292,7 @@ A character promotional poster titled “INPUT NAME,” designed in a unified ve
 ```
 
 <a id="character-14"></a>
-### 112. 折叠屏动漫壁纸：缤纷配色
+### 128. 折叠屏动漫壁纸：缤纷配色
 
 作者 [@THX-night](https://x.com/THX-night) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-14#character-14)** · [原帖](https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/issues/18)
 
@@ -298,7 +305,7 @@ A character promotional poster titled “INPUT NAME,” designed in a unified ve
 ```
 
 <a id="character-15"></a>
-### 113. 折叠屏动漫壁纸：暗黑冷调
+### 129. 折叠屏动漫壁纸：暗黑冷调
 
 作者 [@THX-night](https://x.com/THX-night) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-15#character-15)** · [原帖](https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/issues/19)
 
@@ -311,7 +318,7 @@ A character promotional poster titled “INPUT NAME,” designed in a unified ve
 ```
 
 <a id="character-16"></a>
-### 114. 风格化 3D 滑板角色
+### 130. 风格化 3D 滑板角色
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-16#character-16)** · [原帖](https://x.com/iamaiistudio/status/2062038112398954712)
 
@@ -349,7 +356,7 @@ Aspect ratio: 4:5 vertical.
 ```
 
 <a id="character-17"></a>
-### 115. 40K 动力装甲小队群像
+### 131. 40K 动力装甲小队群像
 
 作者 [@EvaGlitchAI](https://x.com/EvaGlitchAI) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-17#character-17)** · [原帖](https://x.com/EvaGlitchAI/status/2065204081363435604)
 
@@ -526,7 +533,7 @@ Do not use photorealism unless specifically requested.
 ```
 
 <a id="character-18"></a>
-### 116. 竖版角色概念设定表
+### 132. 竖版角色概念设定表
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-18#character-18)** · [原帖](https://x.com/iamaiistudio/status/2065118633198829601)
 
@@ -579,7 +586,7 @@ Ultra-detailed, 4K quality, glossy magazine finish, cinematic lighting, sharp fo
 ```
 
 <a id="character-19"></a>
-### 117. 3D 杂技跳跃杂志漫画
+### 133. 3D 杂技跳跃杂志漫画
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-19#character-19)** · [原帖](https://x.com/iamaiistudio/status/2065058228585844954)
 
@@ -614,7 +621,7 @@ Rendered in C4D or Blender: stylized soft-sculpture aesthetic, matte clay finish
 ```
 
 <a id="character-21"></a>
-### 118. 超现实卡通肖像模板
+### 134. 超现实卡通肖像模板
 
 作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-21#character-21)** · [原帖](https://x.com/Goodmanprotocol/status/2066048157805629937)
 
@@ -631,7 +638,7 @@ Vertical bizarre flat cartoon portrait of [SUBJECT from the attached photo] with
 ```
 
 <a id="character-22"></a>
-### 119. 韩式舞蹈动作分解表
+### 135. 韩式舞蹈动作分解表
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-22#character-22)** · [原帖](https://x.com/iamaiistudio/status/2066659127485718574)
 
@@ -671,7 +678,7 @@ no cluttered backgrounds
 ```
 
 <a id="character-23"></a>
-### 120. 辉光档案官角色海报
+### 136. 辉光档案官角色海报
 
 作者 [@92digitalartArt](https://x.com/92digitalartArt) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-23#character-23)** · [原帖](https://x.com/92digitalartArt/status/2066558474650095890)
 
@@ -687,7 +694,7 @@ human-like alien, humanoid face, eyes, nose, mouth, jaw, blue-skinned human, elf
 ```
 
 <a id="character-24"></a>
-### 121. 视觉小说角色档案页
+### 137. 视觉小说角色档案页
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-24#character-24)** · [原帖](https://x.com/iamaiistudio/status/2067308176715001944)
 
@@ -708,7 +715,7 @@ Catchphrase: "(line here)"
 ```
 
 <a id="character-25"></a>
-### 122. 中世纪炼金术士角色设定页
+### 138. 中世纪炼金术士角色设定页
 
 作者 [@itsPixieVerse](https://x.com/itsPixieVerse) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-25#character-25)** · [原帖](https://x.com/itsPixieVerse/status/2067750004178215241)
 
@@ -749,7 +756,7 @@ Ensure complete character and costume consistency across all sections. The Hero 
 ```
 
 <a id="character-26"></a>
-### 123. Pixar 香蕉英雄角色
+### 139. Pixar 香蕉英雄角色
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-26#character-26)** · [原帖](https://x.com/iamaiistudio/status/2068003049600380972)
 
@@ -762,7 +769,7 @@ Pixar-style 3D animated banana character, single fruit brought to life. A charis
 ```
 
 <a id="character-27"></a>
-### 124. 粉彩卡哇伊动物伙伴
+### 140. 粉彩卡哇伊动物伙伴
 
 作者 [@Taaruk_](https://x.com/Taaruk_) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-27#character-27)** · [原帖](https://x.com/Taaruk_/status/2068351521016955098)
 
@@ -775,7 +782,7 @@ Cute minimalist pastel doodle illustration, kawaii character standing side-by-si
 ```
 
 <a id="character-28"></a>
-### 125. 温馨生活贴纸九宫格
+### 141. 温馨生活贴纸九宫格
 
 作者 [@RuzainaMeer](https://x.com/RuzainaMeer) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-28#character-28)** · [原帖](https://x.com/RuzainaMeer/status/2071097968846057649)
 
@@ -798,7 +805,7 @@ Consistent character design across all panels. Soft lineart, warm skin tone, exp
 ```
 
 <a id="character-29"></a>
-### 126. 90年代动漫叛逆肖像
+### 142. 90年代动漫叛逆肖像
 
 作者 [@oggii_0](https://x.com/oggii_0) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-29#character-29)** · [原帖](https://x.com/oggii_0/status/2071084089084613037)
 
@@ -817,7 +824,7 @@ Preserve the person's key facial features and likeness from the original photo, 
 ```
 
 <a id="character-30"></a>
-### 127. 世界杯摇头公仔人偶
+### 143. 世界杯摇头公仔人偶
 
 作者 [@SaasJunctionHQ](https://x.com/SaasJunctionHQ) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-30#character-30)** · [原帖](https://x.com/SaasJunctionHQ/status/2070943717238919211)
 
@@ -853,7 +860,7 @@ Format
 ```
 
 <a id="character-31"></a>
-### 128. 钻石牙饰夸张公仔
+### 144. 钻石牙饰夸张公仔
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-31#character-31)** · [原帖](https://x.com/iamaiistudio/status/2071470936973533271)
 
@@ -878,7 +885,7 @@ Render: Octane Render quality, cinematic 8K, sharp edges, masterpiece level, no 
 ```
 
 <a id="character-32"></a>
-### 129. 街头人像与卡通涂鸦混合媒介
+### 145. 街头人像与卡通涂鸦混合媒介
 
 作者 [@Sheldon056](https://x.com/Sheldon056) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-32#character-32)** · [原帖](https://x.com/Sheldon056/status/2047991391763243032)
 
@@ -905,7 +912,7 @@ High contrast, HDR lighting, sharp focus, fashion editorial composition, surreal
 ```
 
 <a id="character-33"></a>
-### 130. 3D 法国女学生游戏角色设定表
+### 146. 3D 法国女学生游戏角色设定表
 
 作者 [@OlivioSarikas](https://x.com/OlivioSarikas) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-33#character-33)** · [原帖](https://x.com/OlivioSarikas/status/2048353349960085692)
 
@@ -920,7 +927,7 @@ a highly detailed 3D gaming character sheet,
 ```
 
 <a id="character-34"></a>
-### 131. 粗线条手绘可爱贴纸风插画
+### 147. 粗线条手绘可爱贴纸风插画
 
 作者 [@aleenaamiir](https://x.com/aleenaamiir) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-34#character-34)** · [原帖](https://x.com/aleenaamiir/status/2048702250856694031)
 
@@ -933,7 +940,7 @@ Hand-drawn sticker-style illustration of [Subject/Object], bold clean outlines, 
 ```
 
 <a id="character-35"></a>
-### 132. 实拍图转真实动画剧照截图
+### 148. 实拍图转真实动画剧照截图
 
 作者 [@Thereallo1026](https://x.com/Thereallo1026) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-35#character-35)** · [原帖](https://x.com/Thereallo1026/status/2044241997163311569)
 
@@ -946,7 +953,7 @@ Show me the attached image as a snapshot from an actual anime
 ```
 
 <a id="character-36"></a>
-### 133. 三格人物设定标准参考图
+### 149. 三格人物设定标准参考图
 
 作者 [@johnAGI168](https://x.com/johnAGI168) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-36#character-36)** · [原帖](https://x.com/johnAGI168/status/2078089955247632740)
 
@@ -973,7 +980,7 @@ Show me the attached image as a snapshot from an actual anime
 ```
 
 <a id="character-37"></a>
-### 134. 粉紫卷发丝绒短裙三格设定图
+### 150. 粉紫卷发丝绒短裙三格设定图
 
 作者 [@johnAGI168](https://x.com/johnAGI168) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-37#character-37)** · [原帖](https://x.com/johnAGI168/status/2077766771025530962)
 
@@ -1004,7 +1011,7 @@ Show me the attached image as a snapshot from an actual anime
 ```
 
 <a id="character-38"></a>
-### 135. 留白手工纸水彩日系插画人物
+### 151. 留白手工纸水彩日系插画人物
 
 作者 [@Taaruk_](https://x.com/Taaruk_) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-38#character-38)** · [原帖](https://x.com/Taaruk_/status/2074351525405892838)
 
@@ -1031,7 +1038,7 @@ Hand-painted watercolor textures, soft shadows, elegant brush strokes, muted ear
 ```
 
 <a id="character-39"></a>
-### 136. 复古水粉绘本手绘风格写真转绘
+### 152. 复古水粉绘本手绘风格写真转绘
 
 作者 [@Sairah_0](https://x.com/Sairah_0) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-39#character-39)** · [原帖](https://x.com/Sairah_0/status/2117849881054437427)
 
@@ -1060,7 +1067,7 @@ Final Look: A richly detailed, full-frame traditional children's storybook illus
 ```
 
 <a id="character-40"></a>
-### 137. Vogue时尚杂志九宫格故事分镜
+### 153. Vogue时尚杂志九宫格故事分镜
 
 作者 [@Maddox_Digital](https://x.com/Maddox_Digital) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-40#character-40)** · [原帖](https://x.com/Maddox_Digital/status/2076848355381277060)
 
@@ -1089,7 +1096,7 @@ Close ups highlighting emotion, skin texture, makeup, fabrics, accessories, and 
 ```
 
 <a id="character-41"></a>
-### 138. PHOTOISM六宫格拍贴拼图
+### 154. PHOTOISM六宫格拍贴拼图
 
 作者 [@jzaib4269](https://x.com/jzaib4269) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-41#character-41)** · [原帖](https://x.com/jzaib4269/status/2076939037827604747)
 
@@ -1108,7 +1115,7 @@ The overall mood should be fun, sporty, slightly chaotic, fashionable, and stree
 ```
 
 <a id="character-42"></a>
-### 139. 窗下席地而坐自然胶片日常人像
+### 155. 窗下席地而坐自然胶片日常人像
 
 作者 [@ToroJushiAi](https://x.com/ToroJushiAi) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-42#character-42)** · [原帖](https://x.com/ToroJushiAi/status/2076184782677872656)
 
@@ -1145,7 +1152,7 @@ painted, not illustration, not anime.
 ```
 
 <a id="character-43"></a>
-### 140. 古希腊罗马大理石雕塑质感头像
+### 156. 古希腊罗马大理石雕塑质感头像
 
 作者 [@AIwithkhan](https://x.com/AIwithkhan) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-43#character-43)** · [原帖](https://x.com/AIwithkhan/status/2123423368301138088)
 
@@ -1162,7 +1169,7 @@ Turn the uploaded photo into a hyper-realistic marble sculpture avatar in classi
 ```
 
 <a id="character-44"></a>
-### 141. 紫发波波头草莓波霸冬日拼贴人像
+### 157. 紫发波波头草莓波霸冬日拼贴人像
 
 作者 [@Wareenaa](https://x.com/Wareenaa) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-44#character-44)** · [原帖](https://x.com/Wareenaa/status/2122551075098284096)
 
@@ -1185,7 +1192,7 @@ Use soft diffused winter studio lighting, cool pastel blue tones, warm cozy deta
 ```
 
 <a id="character-45"></a>
-### 142. 真人摄影与手绘火柴小人拉扯互动
+### 158. 真人摄影与手绘火柴小人拉扯互动
 
 作者 [@MrGafish](https://x.com/MrGafish) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-45#character-45)** · [原帖](https://x.com/MrGafish/status/2121800940743520742)
 
@@ -1238,7 +1245,7 @@ Use soft diffused winter studio lighting, cool pastel blue tones, warm cozy deta
 ```
 
 <a id="character-46"></a>
-### 143. 水彩水粉同色彩铅手绘绘本模板
+### 159. 水彩水粉同色彩铅手绘绘本模板
 
 作者 [@JackieLiu_13](https://x.com/JackieLiu_13) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-46#character-46)** · [原帖](https://x.com/JackieLiu_13/status/2120182176390037876)
 
@@ -1258,6 +1265,165 @@ Use soft diffused winter studio lighting, cool pastel blue tones, warm cozy deta
 【可选手法】
 
 不要矢量扁平风，不要3D渲染，不要平滑数字渐变，不要光泽高光，不要写实光影，不要统一的纸纹滤镜，不要任何文字。
+```
+
+<a id="character-47"></a>
+### 160. 黑白涂鸦小人环抱极简棚拍人像
+
+作者 [@saniaspeaks_](https://x.com/saniaspeaks_) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-47#character-47)** · [原帖](https://x.com/saniaspeaks_/status/2073718421586428035)
+
+写实少女盘腿坐在浅灰影棚中，身后被线条稚拙的黑白手绘涂鸦小人温柔环抱。
+
+<a href="https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-47#character-47"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/character-47.webp" width="320" alt="黑白涂鸦小人环抱极简棚拍人像 – GPT Image 2"></a>
+
+**提示词:**
+
+```text
+A cute minimalist portrait of a young woman sitting casually on the floor in a clean studio setting with a light grey background. She wears an oversized dark charcoal hoodie, cream straight-leg pants, white socks, and chunky white sneakers. Relaxed seated pose with crossed legs, one eye slightly closed in a playful wink and a soft smile. Behind her, a large black-and-white doodle character hugs her from behind, wrapping its cartoon arms around her shoulders and gently squeezing her cheek. The doodle figure has a simple round head, tiny eyes, and a hand-drawn sketch style. Soft studio lighting, modern aesthetic, playful and wholesome mood, minimalist composition, high-quality fashion portrait, realistic photography, subtle shadows, ultra-detailed, clean background, candid expression.
+```
+
+<a id="character-48"></a>
+### 161. 日式温馨卧室床边自然手机随拍
+
+作者 [@saniaspeaks_](https://x.com/saniaspeaks_) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-48#character-48)** · [原帖](https://x.com/saniaspeaks_/status/2068182767783821462)
+
+书架与漫画环绕的明亮公寓卧室中，女生坐在床边露出柔和微笑，呈现零摆拍感的自然窗光随拍。
+
+<a href="https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-48#character-48"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/character-48.webp" width="320" alt="日式温馨卧室床边自然手机随拍 – GPT Image 2"></a>
+
+**提示词:**
+
+```text
+Beautiful young Japanese woman (22 years old) with long straight dark brown hair and soft wispy bangs, wearing a navy cardigan, white button-up shirt, striped tie, and a dark plaid skirt, sitting casually on the edge of a neatly made bed in a cozy apartment bedroom. Soft natural smile, relaxed posture, hands resting on her lap, tote bag placed beside her. Bright and tidy room with bookshelves, manga collections, study desk, laptop, stationery, plants, framed prints, and personal decorations creating a warm student-life atmosphere.
+
+Captured as a casual smartphone photo, natural window daylight, handheld iPhone camera shot, everyday snapshot, realistic skin texture, authentic mobile HDR processing, slight lens softness, natural colors, candid social media aesthetic, unedited phone photo, ordinary bedroom environment, realistic shadows, spontaneous moment, no professional posing, no studio lighting, no cinematic color grading, photorealistic, high-quality mobile photography, cozy slice-of-life vibe, realistic proportions, natural expression, full-body composition, clean background, lifestyle photography, 4K.
+
+Negative Prompt:
+child, teenager, underage, schoolgirl, revealing clothing, suggestive pose, low resolution, blurry, heavy makeup, studio lighting, cinematic grading, unrealistic skin, anime, cartoon, CGI, watermark, text, extra fingers, distorted anatomy, overprocessed image.
+```
+
+<a id="character-49"></a>
+### 162. 面部植物斑驳叶影高对比特写
+
+作者 [@Minahil42298354](https://x.com/Minahil42298354) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-49#character-49)** · [原帖](https://x.com/Minahil42298354/status/2073729428669006122)
+
+锐利定向光在深炭灰背景前投下清晰树叶剪影，交错落在人物侧脸与微卷黑发上极具电影感。
+
+<a href="https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-49#character-49"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/character-49.webp" width="320" alt="面部植物斑驳叶影高对比特写 – GPT Image 2"></a>
+
+**提示词:**
+
+```text
+A dramatic close-up portrait photograph of the woman seen in the referenced image, maintaining her dark, voluminous, wavy hair and intense gaze looking off-camera to the side. She is dressed in the same black ribbed top. The defining characteristic is the sharp, directional light casting precise, intricate leaf-patterned shadows across one side of her face and hair, creating a high-contrast interplay of light and dark. The background remains a dark, moody charcoal grey, keeping the focus entirely on her expression and the dappled light effect. The image has a high-quality, cinematic texture with fine detail in her skin and hair.
+```
+
+<a id="character-50"></a>
+### 163. 日式公寓清晨自然光卧室生活照
+
+作者 [@doctorwasif](https://x.com/doctorwasif) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-50#character-50)** · [原帖](https://x.com/doctorwasif/status/2068309340805869803)
+
+身穿宽松针织衫的女性轻坐整洁卧室床沿，柔和窗光照亮书桌绿植，呈现真实生活化手机照片。
+
+<a href="https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-50#character-50"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/character-50.webp" width="320" alt="日式公寓清晨自然光卧室生活照 – GPT Image 2"></a>
+
+**提示词:**
+
+```text
+Beautiful young Japanese woman in her mid-20s, long straight dark brown hair, soft natural makeup, wearing a casual oversized knit sweater and relaxed trousers, sitting casually on the edge of a neatly made bed in a cozy apartment bedroom. Soft natural smile, relaxed posture, hands resting on her lap, tote bag placed beside her. Bright and tidy room with bookshelves, framed prints, a study desk, laptop, stationery, plants, and personal decorations creating a warm, lived-in apartment atmosphere.
+Captured as a casual smartphone photo, natural window daylight, handheld iPhone camera shot, everyday snapshot, realistic skin texture, authentic mobile HDR processing, slight lens softness, natural colors, candid social media aesthetic, unedited phone photo, realistic shadows, spontaneous moment, no professional posing, no studio lighting, no cinematic color grading, photorealistic, high-quality mobile photography, cozy slice-of-life vibe, natural proportions, natural expression, full-body composition, clean background, lifestyle photography, 4K.
+Negative prompt:
+low resolution, blurry, heavy makeup, studio lighting, cinematic grading, unrealistic skin, anime, cartoon, CGI, watermark, text, extra fingers, distorted anatomy, overprocessed image.
+```
+
+<a id="character-51"></a>
+### 164. 彩铅蜡笔手绘日系Q版双人互动插画
+
+作者 [@Sairah_0](https://x.com/Sairah_0) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-51#character-51)** · [原帖](https://x.com/Sairah_0/status/2093929087010246754)
+
+以柔和粉彩与彩铅笔触绘制大头小身 Q 版双人甜蜜互动，保留手绘绘本纸纹与纯白宽敞留白。
+
+<a href="https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-51#character-51"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/character-51.webp" width="320" alt="彩铅蜡笔手绘日系Q版双人互动插画 – GPT Image 2"></a>
+
+**提示词:**
+
+```text
+Create a cute hand-drawn Japanese chibi illustration of two characters interacting in a sweet, playful moment. Use a soft traditional colored-pencil and crayon drawing style, with visible sketchy pencil strokes, slightly rough imperfect outlines, gentle pastel coloring, and a handmade children’s storybook feel. Characters should have oversized heads, tiny bodies, simple oval black eyes, tiny smiling mouths, rosy cheeks, and expressive innocent faces. Give them natural, adorable poses and interactions, with clothing and hairstyles matching the requested scene. Keep the composition clean and minimal on a plain white background, with plenty of negative space. Add small hand-drawn decorative elements such as hearts, sparkles, or motion lines around the characters where appropriate. Soft pastel palette, subtle paper texture, delicate linework, slightly imperfect coloring, cozy wholesome romantic atmosphere, full-body composition, centered characters, high-quality illustration.
+
+For different scenes
+
+Replace this part:
+
+“two characters interacting in a sweet, playful moment”
+
+with whatever you want, e.g.:
+•“a couple holding hands while walking”
+•“a boy surprising a girl with flowers”
+•“two friends laughing together”
+•“a couple sitting together under an umbrella”
+•“a girl teasing a shy boy”
+•“two characters taking a cute selfie
+```
+
+<a id="character-52"></a>
+### 165. 写实型男与同款穿搭Q版小分身合照
+
+作者 [@Taaruk_](https://x.com/Taaruk_) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-52#character-52)** · [原帖](https://x.com/Taaruk_/status/2073677659398357166)
+
+包含咖啡馆与卧室镜前自拍双场景，主角身旁坐着同款穿搭动作的 Q 版二次元分身，自然融入真实光影。
+
+<a href="https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-52#character-52"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/character-52.webp" width="480" alt="写实型男与同款穿搭Q版小分身合照 – GPT Image 2"></a>
+
+**提示词:**
+
+```text
+A realistic lifestyle photo inside a modern minimalist coffee shop. A stylish young man wearing a beige vintage baseball cap, navy blue henley T-shirt layered over a white thermal long sleeve, khaki pants, black crossbody bag, silver rings and earrings, peacefully sipping espresso from a small glass while sitting at a café table. Beside him sits his adorable chibi cartoon clone, perfectly matching the same outfit, hairstyle, accessories, pose, and expression, also drinking espresso from a tiny glass. The cartoon character has oversized expressive eyes, soft rounded face, subtle anime-inspired proportions, clean line art, soft cel shading, slightly textured illustration style, perfectly integrated into the real-world lighting and perspective. Cozy café interior, warm natural daylight, cinematic photography, shallow depth of field, highly realistic environment with seamless cartoon-realism blend, wholesome aesthetic, ultra detailed, 8K.
+
+Prompt 2
+A cozy bedroom mirror selfie captured in natural daylight. A stylish young man sitting on a tall black stool taking a mirror selfie with a yellow smartphone. He wears a red baseball cap, white tank top, light blue striped overshirt, oversized beige shorts, white socks, black Converse sneakers, minimalist accessories. Next to him sits his adorable chibi cartoon version on a matching stool, wearing the identical outfit and holding a tiny yellow smartphone while copying the exact selfie pose. Large expressive eyes, cute anime-inspired proportions, soft cel shading, clean linework, subtle paper texture, perfectly blended with the realistic room lighting and perspective. Scandinavian bedroom interior, warm sunlight through curtains, highly detailed, lifestyle photography mixed with premium cartoon illustration, seamless integration, 8K.
+```
+
+<a id="character-53"></a>
+### 166. 柔和粉彩立体剪纸情侣肖像装饰画
+
+作者 [@iamsofiaijaz](https://x.com/iamsofiaijaz) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-53#character-53)** · [原帖](https://x.com/iamsofiaijaz/status/2075418875207078128)
+
+将上传双人合照转化为圆润可爱的层叠卡纸小人，置身纸艺花叶、蝴蝶与波浪边组成的浪漫框景。
+
+<a href="https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-53#character-53"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/character-53.webp" width="320" alt="柔和粉彩立体剪纸情侣肖像装饰画 – GPT Image 2"></a>
+
+> 📎 这条需要你自己上传参考图。
+
+**提示词:**
+
+```text
+Transform the uploaded portrait into a whimsical handcrafted paper diorama illustration with a soft cute aesthetic. Reimagine the people using simplified layered paper shapes, rounded forms, and minimal facial details suitable for paper craft art. Preserve the affectionate pose and emotional warmth of the original image while giving everything a charming handmade appearance.
+
+Use multi-layered cut paper textures with visible cardstock depth, soft drop shadows, folded-paper edges, and delicate handcrafted imperfections. Apply a dreamy pastel color palette featuring warm cream, dusty pink, muted peach, light caramel, ivory, sage green, and soft beige tones.
+
+Create a balanced and aesthetically pleasing composition with the couple centered naturally inside a cozy decorative frame made from layered paper flowers, leaves, butterflies, tiny birds, hearts, vines, and swirly ornamental cutouts. Add playful floating elements around the characters to create movement and a magical scrapbook feeling.
+
+Simplify clothing folds, hair strands, and background details into elegant paper-cut contours while keeping recognizable expressions and gentle smiles. Give the characters soft rosy cheeks, rounded eyes, and smooth layered shading to create a sweet and lovable appearance.
+
+The background should resemble textured handmade watercolor paper combined with stacked torn-paper layers for extra depth. Add subtle dimensional lighting and soft shadows between paper layers to emphasize the tactile handcrafted effect.
+
+Art style: premium layered papercraft illustration, 3D paper cut collage, cute romantic diorama, handcrafted scrapbook aesthetic, soft storybook paper art, elegant pastel cut-paper composition, cozy decorative wall-art style, minimalist yet richly layered paper sculpture.
+```
+
+<a id="character-54"></a>
+### 167. 红色马克笔手绘房间与写实镜面自拍
+
+作者 [@Emmma___0](https://x.com/Emmma___0) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-54#character-54)** · [原帖](https://x.com/Emmma___0/status/2075791794688675870)
+
+镜前自拍人物保持完全真实摄影质感，周围复古镜框、走廊、绿植与杂物则全部重绘为纯白底红墨粗线稿。
+
+<a href="https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-54#character-54"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/character-54.webp" width="320" alt="红色马克笔手绘房间与写实镜面自拍 – GPT Image 2"></a>
+
+**提示词:**
+
+```text
+Transform the original mirror selfie into a minimalist illustration-over-photo artwork. Keep the person completely photorealistic while replacing the surrounding environment with bold hand-drawn red marker line art. Outline the ornate vintage mirror frame, hallway, elevator, plants, tray, bottle, wicker basket, and foreground objects using loose sketchy red ink lines on a clean white background. Preserve the original pose, outfit (black baseball cap, beige overshirt, white T-shirt), facial expression, lighting, and composition. Create a high-contrast mixed-media effect where only the subject remains realistic and everything else appears as an expressive monochrome red line drawing. Modern editorial aesthetic, clean negative space, minimalist, artistic, high detail.
+Negative Prompt:
+Full illustration, anime, cartoon character, low quality, blurry, distorted face, extra limbs, duplicated objects, colored background, watercolor, heavy shading, text, logo, watermark, messy lines, oversaturated colors.
 ```
 
 [← 返回 README](../README_zh-CN.md)

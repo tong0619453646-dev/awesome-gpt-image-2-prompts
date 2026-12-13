@@ -3,7 +3,7 @@
 <a href="https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-1036_cases-111111)](../README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-1133_cases-111111)](../README.md#menu)
 [![Try GPT Image 2 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2-on_APIKO-4F46E5)](https://apiko.app/models/gpt-image-2?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2-prompts&utm_content=model_try)
 [![GPT Image 2 API docs](https://img.shields.io/badge/GPT_Image_2-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2/gpt-image-2-image-generation?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2-prompts&utm_content=docs)
 
@@ -11,13 +11,12 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](character_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](character_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](character_ko.md)
-[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](character_ja.md)
 
 </div>
 
 # 🧩 Characters · Awesome GPT Image 2 Prompts
 
-[← Back to the README](../README.md) · 44 cases on this page. The prompts are not translated.
+[← Back to the README](../README.md) · 52 cases on this page. The prompts are not translated.
 
 > Character sheets, game key art and anime cards that keep one design consistent across poses and panels.
 
@@ -65,9 +64,17 @@
 - [Violet-Bob Winter Strawberry Scrapbook Portrait](#character-44)
 - [Real Woman & Stick-Figure Tug Mixed Media](#character-45)
 - [Gouache & Colored-Pencil Children's Book Template](#character-46)
+- [Studio Portrait With Hugging Doodle Character](#character-47)
+- [Cozy Japanese Bedroom Casual Smartphone Shot](#character-48)
+- [Dappled Leaf-Shadow Dramatic Close-Up Portrait](#character-49)
+- [Natural Daylight Apartment Bed Lifestyle Photo](#character-50)
+- [Colored-Pencil Japanese Chibi Couple Illustration](#character-51)
+- [Real Lifestyle Photo With Matching Chibi Clone](#character-52)
+- [Pastel Layered Cut-Paper Diorama Couple Art](#character-53)
+- [Photorealistic Mirror Selfie Over Red Line-Art Room](#character-54)
 
 <a id="character-01"></a>
-### 100. LEGO Football Collectible Figure
+### 116. LEGO Football Collectible Figure
 
 by [@ChillaiKalan__](https://x.com/ChillaiKalan__) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-01#character-01)** · [Original post](https://x.com/ChillaiKalan__/status/2068717001145778630)
 
@@ -82,7 +89,7 @@ A highly detailed collectible toy figure inspired by a LEGO-style minifigure, st
 ```
 
 <a id="character-02"></a>
-### 101. Persona5 Character Reference Card
+### 117. Persona5 Character Reference Card
 
 by [@iamrednightS](https://x.com/iamrednightS) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-02#character-02)** · [Original post](https://x.com/iamrednightS/status/2045075682837836265)
 
@@ -99,7 +106,7 @@ by [@iamrednightS](https://x.com/iamrednightS) · 2:3 · **[▶ Run on APIKO](ht
 ```
 
 <a id="character-03"></a>
-### 102. Gal Game Character Introduction Page
+### 118. Gal Game Character Introduction Page
 
 by [@09lyco](https://x.com/09lyco) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-03#character-03)** · [Original post](https://x.com/09lyco/status/2045281845391323175)
 
@@ -122,7 +129,7 @@ by [@09lyco](https://x.com/09lyco) · 2:3 · **[▶ Run on APIKO](https://apiko.
 ```
 
 <a id="character-04"></a>
-### 103. Official Character Sheet (JP)
+### 119. Official Character Sheet (JP)
 
 by [@Toshi_nyaruo_AI](https://x.com/Toshi_nyaruo_AI) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-04#character-04)** · [Original post](https://x.com/Toshi_nyaruo_AI/status/2045025277538107420)
 
@@ -142,7 +149,7 @@ by [@Toshi_nyaruo_AI](https://x.com/Toshi_nyaruo_AI) · 16:9 · **[▶ Run on AP
 ```
 
 <a id="character-06"></a>
-### 104. Saint Seiya Gold Saints Card Grid
+### 120. Saint Seiya Gold Saints Card Grid
 
 by [@songguoxiansen](https://x.com/songguoxiansen) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-06#character-06)** · [Original post](https://x.com/songguoxiansen/status/2046476566537080849)
 
@@ -155,7 +162,7 @@ by [@songguoxiansen](https://x.com/songguoxiansen) · 16:9 · **[▶ Run on APIK
 ```
 
 <a id="character-07"></a>
-### 105. Chaos Notes Hidden Face Character Art
+### 121. Chaos Notes Hidden Face Character Art
 
 by [@loglogrog](https://x.com/loglogrog) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-07#character-07)** · [Original post](https://x.com/loglogrog/status/2046448773162033240)
 
@@ -202,7 +209,7 @@ by [@loglogrog](https://x.com/loglogrog) · 1:1 · **[▶ Run on APIKO](https://
 ```
 
 <a id="character-08"></a>
-### 106. Anime Martial Arts Battle Illustration
+### 122. Anime Martial Arts Battle Illustration
 
 by [@Tanemomi_Ver2](https://x.com/Tanemomi_Ver2) · 5:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-08#character-08)** · [Original post](https://x.com/Tanemomi_Ver2/status/2046063806846214265)
 
@@ -215,7 +222,7 @@ An anime-style illustration of a {argument name="action type" default="high-impa
 ```
 
 <a id="character-09"></a>
-### 107. GTA 6 in Bangalore Flower Market
+### 123. GTA 6 in Bangalore Flower Market
 
 by [@ismajc](https://x.com/ismajc) · 3:2 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-09#character-09)** · [Original post](https://x.com/ismajc/status/2048174302164394493)
 
@@ -228,7 +235,7 @@ by [@ismajc](https://x.com/ismajc) · 3:2 · **[▶ Run on APIKO](https://apiko.
 ```
 
 <a id="character-10"></a>
-### 108. GTA 6 Shinjuku Bar Scene
+### 124. GTA 6 Shinjuku Bar Scene
 
 by [@ismajc](https://x.com/ismajc) · 5:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-10#character-10)** · [Original post](https://x.com/ismajc/status/2048166630933282995)
 
@@ -241,7 +248,7 @@ by [@ismajc](https://x.com/ismajc) · 5:4 · **[▶ Run on APIKO](https://apiko.
 ```
 
 <a id="character-11"></a>
-### 109. Eleanor from White Cat Project
+### 125. Eleanor from White Cat Project
 
 by [@yume00112211](https://x.com/yume00112211) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-11#character-11)** · [Original post](https://x.com/yume00112211/status/2048309139013853421)
 
@@ -255,7 +262,7 @@ by [@yume00112211](https://x.com/yume00112211) · 3:4 · **[▶ Run on APIKO](ht
 ```
 
 <a id="character-12"></a>
-### 110. Character key visual poster with silhouette collage
+### 126. Character key visual poster with silhouette collage
 
 by [@SimplyAnnisa](https://x.com/SimplyAnnisa) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-12#character-12)** · [Original post](https://x.com/SimplyAnnisa/status/2049468867106189319)
 
@@ -268,7 +275,7 @@ A character promotional poster titled “INPUT NAME,” designed in a unified ve
 ```
 
 <a id="character-13"></a>
-### 111. Pixel game concept board from TV drama theme
+### 127. Pixel game concept board from TV drama theme
 
 by [@sciencedegens](https://x.com/sciencedegens) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-13#character-13)** · [Original post](https://x.com/sciencedegens/status/2049359171594903856)
 
@@ -285,7 +292,7 @@ by [@sciencedegens](https://x.com/sciencedegens) · 16:9 · **[▶ Run on APIKO]
 ```
 
 <a id="character-14"></a>
-### 112. Anime wallpaper for foldable phone — colorful aesthetic
+### 128. Anime wallpaper for foldable phone — colorful aesthetic
 
 by [@THX-night](https://x.com/THX-night) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-14#character-14)** · [Original post](https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/issues/18)
 
@@ -298,7 +305,7 @@ by [@THX-night](https://x.com/THX-night) · 1:1 · **[▶ Run on APIKO](https://
 ```
 
 <a id="character-15"></a>
-### 113. Anime wallpaper for foldable phone — dark cool style
+### 129. Anime wallpaper for foldable phone — dark cool style
 
 by [@THX-night](https://x.com/THX-night) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-15#character-15)** · [Original post](https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/issues/19)
 
@@ -311,7 +318,7 @@ by [@THX-night](https://x.com/THX-night) · 1:1 · **[▶ Run on APIKO](https://
 ```
 
 <a id="character-16"></a>
-### 114. Stylized 3D Skater Character
+### 130. Stylized 3D Skater Character
 
 by [@iamaiistudio](https://x.com/iamaiistudio) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-16#character-16)** · [Original post](https://x.com/iamaiistudio/status/2062038112398954712)
 
@@ -349,7 +356,7 @@ Aspect ratio: 4:5 vertical.
 ```
 
 <a id="character-17"></a>
-### 115. 40K Power Armour Squad Portrait
+### 131. 40K Power Armour Squad Portrait
 
 by [@EvaGlitchAI](https://x.com/EvaGlitchAI) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-17#character-17)** · [Original post](https://x.com/EvaGlitchAI/status/2065204081363435604)
 
@@ -526,7 +533,7 @@ Do not use photorealism unless specifically requested.
 ```
 
 <a id="character-18"></a>
-### 116. Vertical Character Concept Sheet
+### 132. Vertical Character Concept Sheet
 
 by [@iamaiistudio](https://x.com/iamaiistudio) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-18#character-18)** · [Original post](https://x.com/iamaiistudio/status/2065118633198829601)
 
@@ -579,7 +586,7 @@ Ultra-detailed, 4K quality, glossy magazine finish, cinematic lighting, sharp fo
 ```
 
 <a id="character-19"></a>
-### 117. 3D Acrobat Jumping Editorial Cartoon
+### 133. 3D Acrobat Jumping Editorial Cartoon
 
 by [@iamaiistudio](https://x.com/iamaiistudio) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-19#character-19)** · [Original post](https://x.com/iamaiistudio/status/2065058228585844954)
 
@@ -614,7 +621,7 @@ Rendered in C4D or Blender: stylized soft-sculpture aesthetic, matte clay finish
 ```
 
 <a id="character-21"></a>
-### 118. Surreal Cartoon Portrait Template
+### 134. Surreal Cartoon Portrait Template
 
 by [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-21#character-21)** · [Original post](https://x.com/Goodmanprotocol/status/2066048157805629937)
 
@@ -631,7 +638,7 @@ Vertical bizarre flat cartoon portrait of [SUBJECT from the attached photo] with
 ```
 
 <a id="character-22"></a>
-### 119. Korean Dance Motion Sheet
+### 135. Korean Dance Motion Sheet
 
 by [@iamaiistudio](https://x.com/iamaiistudio) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-22#character-22)** · [Original post](https://x.com/iamaiistudio/status/2066659127485718574)
 
@@ -671,7 +678,7 @@ no cluttered backgrounds
 ```
 
 <a id="character-23"></a>
-### 120. Luminant Archivist Character Poster
+### 136. Luminant Archivist Character Poster
 
 by [@92digitalartArt](https://x.com/92digitalartArt) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-23#character-23)** · [Original post](https://x.com/92digitalartArt/status/2066558474650095890)
 
@@ -687,7 +694,7 @@ human-like alien, humanoid face, eyes, nose, mouth, jaw, blue-skinned human, elf
 ```
 
 <a id="character-24"></a>
-### 121. Visual Novel Character Profile
+### 137. Visual Novel Character Profile
 
 by [@iamaiistudio](https://x.com/iamaiistudio) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-24#character-24)** · [Original post](https://x.com/iamaiistudio/status/2067308176715001944)
 
@@ -708,7 +715,7 @@ Catchphrase: "(line here)"
 ```
 
 <a id="character-25"></a>
-### 122. Medieval Alchemist Character Sheet
+### 138. Medieval Alchemist Character Sheet
 
 by [@itsPixieVerse](https://x.com/itsPixieVerse) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-25#character-25)** · [Original post](https://x.com/itsPixieVerse/status/2067750004178215241)
 
@@ -749,7 +756,7 @@ Ensure complete character and costume consistency across all sections. The Hero 
 ```
 
 <a id="character-26"></a>
-### 123. Pixar Banana Hero Character
+### 139. Pixar Banana Hero Character
 
 by [@iamaiistudio](https://x.com/iamaiistudio) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-26#character-26)** · [Original post](https://x.com/iamaiistudio/status/2068003049600380972)
 
@@ -762,7 +769,7 @@ Pixar-style 3D animated banana character, single fruit brought to life. A charis
 ```
 
 <a id="character-27"></a>
-### 124. Pastel Kawaii Animal Companions
+### 140. Pastel Kawaii Animal Companions
 
 by [@Taaruk_](https://x.com/Taaruk_) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-27#character-27)** · [Original post](https://x.com/Taaruk_/status/2068351521016955098)
 
@@ -775,7 +782,7 @@ Cute minimalist pastel doodle illustration, kawaii character standing side-by-si
 ```
 
 <a id="character-28"></a>
-### 125. Cozy Lifestyle Sticker Grid
+### 141. Cozy Lifestyle Sticker Grid
 
 by [@RuzainaMeer](https://x.com/RuzainaMeer) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-28#character-28)** · [Original post](https://x.com/RuzainaMeer/status/2071097968846057649)
 
@@ -798,7 +805,7 @@ Consistent character design across all panels. Soft lineart, warm skin tone, exp
 ```
 
 <a id="character-29"></a>
-### 126. 1990s Anime Rebel Portrait
+### 142. 1990s Anime Rebel Portrait
 
 by [@oggii_0](https://x.com/oggii_0) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-29#character-29)** · [Original post](https://x.com/oggii_0/status/2071084089084613037)
 
@@ -817,7 +824,7 @@ Preserve the person's key facial features and likeness from the original photo, 
 ```
 
 <a id="character-30"></a>
-### 127. World Cup Bobblehead Figure
+### 143. World Cup Bobblehead Figure
 
 by [@SaasJunctionHQ](https://x.com/SaasJunctionHQ) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-30#character-30)** · [Original post](https://x.com/SaasJunctionHQ/status/2070943717238919211)
 
@@ -853,7 +860,7 @@ Format
 ```
 
 <a id="character-31"></a>
-### 128. Diamond Grillz Caricature Figure
+### 144. Diamond Grillz Caricature Figure
 
 by [@iamaiistudio](https://x.com/iamaiistudio) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-31#character-31)** · [Original post](https://x.com/iamaiistudio/status/2071470936973533271)
 
@@ -878,7 +885,7 @@ Render: Octane Render quality, cinematic 8K, sharp edges, masterpiece level, no 
 ```
 
 <a id="character-32"></a>
-### 129. Mixed-Media Street Editorial With Cartoon Animal
+### 145. Mixed-Media Street Editorial With Cartoon Animal
 
 by [@Sheldon056](https://x.com/Sheldon056) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-32#character-32)** · [Original post](https://x.com/Sheldon056/status/2047991391763243032)
 
@@ -905,7 +912,7 @@ High contrast, HDR lighting, sharp focus, fashion editorial composition, surreal
 ```
 
 <a id="character-33"></a>
-### 130. 3D French Student Game Character Sheet
+### 146. 3D French Student Game Character Sheet
 
 by [@OlivioSarikas](https://x.com/OlivioSarikas) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-33#character-33)** · [Original post](https://x.com/OlivioSarikas/status/2048353349960085692)
 
@@ -920,7 +927,7 @@ a highly detailed 3D gaming character sheet,
 ```
 
 <a id="character-34"></a>
-### 131. Bold Hand-Drawn Cute Sticker Illustration
+### 147. Bold Hand-Drawn Cute Sticker Illustration
 
 by [@aleenaamiir](https://x.com/aleenaamiir) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-34#character-34)** · [Original post](https://x.com/aleenaamiir/status/2048702250856694031)
 
@@ -933,7 +940,7 @@ Hand-drawn sticker-style illustration of [Subject/Object], bold clean outlines, 
 ```
 
 <a id="character-35"></a>
-### 132. Photo to Authentic Anime Frame Snapshot
+### 148. Photo to Authentic Anime Frame Snapshot
 
 by [@Thereallo1026](https://x.com/Thereallo1026) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-35#character-35)** · [Original post](https://x.com/Thereallo1026/status/2044241997163311569)
 
@@ -946,7 +953,7 @@ Show me the attached image as a snapshot from an actual anime
 ```
 
 <a id="character-36"></a>
-### 133. Three-Panel Character Reference Sheet
+### 149. Three-Panel Character Reference Sheet
 
 by [@johnAGI168](https://x.com/johnAGI168) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-36#character-36)** · [Original post](https://x.com/johnAGI168/status/2078089955247632740)
 
@@ -973,7 +980,7 @@ A horizontal three-panel character sheet on flat 18% gray showing headless front
 ```
 
 <a id="character-37"></a>
-### 134. Rose-Pink Hair Velvet Dress Sheet
+### 150. Rose-Pink Hair Velvet Dress Sheet
 
 by [@johnAGI168](https://x.com/johnAGI168) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-37#character-37)** · [Original post](https://x.com/johnAGI168/status/2077766771025530962)
 
@@ -1004,7 +1011,7 @@ A three-panel photorealistic character sheet on 18% gray featuring a sweet young
 ```
 
 <a id="character-38"></a>
-### 135. Minimalist Paper Watercolor Lifestyle Illustration
+### 151. Minimalist Paper Watercolor Lifestyle Illustration
 
 by [@Taaruk_](https://x.com/Taaruk_) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-38#character-38)** · [Original post](https://x.com/Taaruk_/status/2074351525405892838)
 
@@ -1031,7 +1038,7 @@ Hand-painted watercolor textures, soft shadows, elegant brush strokes, muted ear
 ```
 
 <a id="character-39"></a>
-### 136. Vintage Gouache Storybook Portrait Conversion
+### 152. Vintage Gouache Storybook Portrait Conversion
 
 by [@Sairah_0](https://x.com/Sairah_0) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-39#character-39)** · [Original post](https://x.com/Sairah_0/status/2117849881054437427)
 
@@ -1060,7 +1067,7 @@ Final Look: A richly detailed, full-frame traditional children's storybook illus
 ```
 
 <a id="character-40"></a>
-### 137. Vogue 3x3 Fashion Storyboard Grid
+### 153. Vogue 3x3 Fashion Storyboard Grid
 
 by [@Maddox_Digital](https://x.com/Maddox_Digital) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-40#character-40)** · [Original post](https://x.com/Maddox_Digital/status/2076848355381277060)
 
@@ -1089,7 +1096,7 @@ Close ups highlighting emotion, skin texture, makeup, fabrics, accessories, and 
 ```
 
 <a id="character-41"></a>
-### 138. Korean PHOTOISM 6-Cut Photo Booth Strip
+### 154. Korean PHOTOISM 6-Cut Photo Booth Strip
 
 by [@jzaib4269](https://x.com/jzaib4269) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-41#character-41)** · [Original post](https://x.com/jzaib4269/status/2076939037827604747)
 
@@ -1108,7 +1115,7 @@ The overall mood should be fun, sporty, slightly chaotic, fashionable, and stree
 ```
 
 <a id="character-42"></a>
-### 139. Quiet Windowside Floor-Sitting Film Portrait
+### 155. Quiet Windowside Floor-Sitting Film Portrait
 
 by [@ToroJushiAi](https://x.com/ToroJushiAi) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-42#character-42)** · [Original post](https://x.com/ToroJushiAi/status/2076184782677872656)
 
@@ -1145,7 +1152,7 @@ painted, not illustration, not anime.
 ```
 
 <a id="character-43"></a>
-### 140. Classical Greco-Roman Marble Sculpture Avatar
+### 156. Classical Greco-Roman Marble Sculpture Avatar
 
 by [@AIwithkhan](https://x.com/AIwithkhan) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-43#character-43)** · [Original post](https://x.com/AIwithkhan/status/2123423368301138088)
 
@@ -1162,7 +1169,7 @@ Turn the uploaded photo into a hyper-realistic marble sculpture avatar in classi
 ```
 
 <a id="character-44"></a>
-### 141. Violet-Bob Winter Strawberry Scrapbook Portrait
+### 157. Violet-Bob Winter Strawberry Scrapbook Portrait
 
 by [@Wareenaa](https://x.com/Wareenaa) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-44#character-44)** · [Original post](https://x.com/Wareenaa/status/2122551075098284096)
 
@@ -1185,7 +1192,7 @@ Use soft diffused winter studio lighting, cool pastel blue tones, warm cozy deta
 ```
 
 <a id="character-45"></a>
-### 142. Real Woman & Stick-Figure Tug Mixed Media
+### 158. Real Woman & Stick-Figure Tug Mixed Media
 
 by [@MrGafish](https://x.com/MrGafish) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-45#character-45)** · [Original post](https://x.com/MrGafish/status/2121800940743520742)
 
@@ -1238,7 +1245,7 @@ A 3:4 studio mixed-media fashion portrait where a cheeky black marker stick figu
 ```
 
 <a id="character-46"></a>
-### 143. Gouache & Colored-Pencil Children's Book Template
+### 159. Gouache & Colored-Pencil Children's Book Template
 
 by [@JackieLiu_13](https://x.com/JackieLiu_13) · 3:2 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-46#character-46)** · [Original post](https://x.com/JackieLiu_13/status/2120182176390037876)
 
@@ -1258,6 +1265,165 @@ A traditional-media picture-book template combining translucent gouache washes, 
 【可选手法】
 
 不要矢量扁平风，不要3D渲染，不要平滑数字渐变，不要光泽高光，不要写实光影，不要统一的纸纹滤镜，不要任何文字。
+```
+
+<a id="character-47"></a>
+### 160. Studio Portrait With Hugging Doodle Character
+
+by [@saniaspeaks_](https://x.com/saniaspeaks_) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-47#character-47)** · [Original post](https://x.com/saniaspeaks_/status/2073718421586428035)
+
+Pairs a realistic seated woman in an oversized hoodie with a sketched cartoon character hugging her from behind.
+
+<a href="https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-47#character-47"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/character-47.webp" width="320" alt="Studio Portrait With Hugging Doodle Character – GPT Image 2"></a>
+
+**Prompt:**
+
+```text
+A cute minimalist portrait of a young woman sitting casually on the floor in a clean studio setting with a light grey background. She wears an oversized dark charcoal hoodie, cream straight-leg pants, white socks, and chunky white sneakers. Relaxed seated pose with crossed legs, one eye slightly closed in a playful wink and a soft smile. Behind her, a large black-and-white doodle character hugs her from behind, wrapping its cartoon arms around her shoulders and gently squeezing her cheek. The doodle figure has a simple round head, tiny eyes, and a hand-drawn sketch style. Soft studio lighting, modern aesthetic, playful and wholesome mood, minimalist composition, high-quality fashion portrait, realistic photography, subtle shadows, ultra-detailed, clean background, candid expression.
+```
+
+<a id="character-48"></a>
+### 161. Cozy Japanese Bedroom Casual Smartphone Shot
+
+by [@saniaspeaks_](https://x.com/saniaspeaks_) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-48#character-48)** · [Original post](https://x.com/saniaspeaks_/status/2068182767783821462)
+
+Portrays a smiling 22-year-old woman sitting on a tidy apartment bed surrounded by books and soft window light.
+
+<a href="https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-48#character-48"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/character-48.webp" width="320" alt="Cozy Japanese Bedroom Casual Smartphone Shot – GPT Image 2"></a>
+
+**Prompt:**
+
+```text
+Beautiful young Japanese woman (22 years old) with long straight dark brown hair and soft wispy bangs, wearing a navy cardigan, white button-up shirt, striped tie, and a dark plaid skirt, sitting casually on the edge of a neatly made bed in a cozy apartment bedroom. Soft natural smile, relaxed posture, hands resting on her lap, tote bag placed beside her. Bright and tidy room with bookshelves, manga collections, study desk, laptop, stationery, plants, framed prints, and personal decorations creating a warm student-life atmosphere.
+
+Captured as a casual smartphone photo, natural window daylight, handheld iPhone camera shot, everyday snapshot, realistic skin texture, authentic mobile HDR processing, slight lens softness, natural colors, candid social media aesthetic, unedited phone photo, ordinary bedroom environment, realistic shadows, spontaneous moment, no professional posing, no studio lighting, no cinematic color grading, photorealistic, high-quality mobile photography, cozy slice-of-life vibe, realistic proportions, natural expression, full-body composition, clean background, lifestyle photography, 4K.
+
+Negative Prompt:
+child, teenager, underage, schoolgirl, revealing clothing, suggestive pose, low resolution, blurry, heavy makeup, studio lighting, cinematic grading, unrealistic skin, anime, cartoon, CGI, watermark, text, extra fingers, distorted anatomy, overprocessed image.
+```
+
+<a id="character-49"></a>
+### 162. Dappled Leaf-Shadow Dramatic Close-Up Portrait
+
+by [@Minahil42298354](https://x.com/Minahil42298354) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-49#character-49)** · [Original post](https://x.com/Minahil42298354/status/2073729428669006122)
+
+Projects crisp botanical leaf shadows across one side of a woman's face against a moody charcoal backdrop.
+
+<a href="https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-49#character-49"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/character-49.webp" width="320" alt="Dappled Leaf-Shadow Dramatic Close-Up Portrait – GPT Image 2"></a>
+
+**Prompt:**
+
+```text
+A dramatic close-up portrait photograph of the woman seen in the referenced image, maintaining her dark, voluminous, wavy hair and intense gaze looking off-camera to the side. She is dressed in the same black ribbed top. The defining characteristic is the sharp, directional light casting precise, intricate leaf-patterned shadows across one side of her face and hair, creating a high-contrast interplay of light and dark. The background remains a dark, moody charcoal grey, keeping the focus entirely on her expression and the dappled light effect. The image has a high-quality, cinematic texture with fine detail in her skin and hair.
+```
+
+<a id="character-50"></a>
+### 163. Natural Daylight Apartment Bed Lifestyle Photo
+
+by [@doctorwasif](https://x.com/doctorwasif) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-50#character-50)** · [Original post](https://x.com/doctorwasif/status/2068309340805869803)
+
+Features a young Japanese woman in a knit sweater sitting on a cozy bedroom bed in unedited iPhone daylight.
+
+<a href="https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-50#character-50"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/character-50.webp" width="320" alt="Natural Daylight Apartment Bed Lifestyle Photo – GPT Image 2"></a>
+
+**Prompt:**
+
+```text
+Beautiful young Japanese woman in her mid-20s, long straight dark brown hair, soft natural makeup, wearing a casual oversized knit sweater and relaxed trousers, sitting casually on the edge of a neatly made bed in a cozy apartment bedroom. Soft natural smile, relaxed posture, hands resting on her lap, tote bag placed beside her. Bright and tidy room with bookshelves, framed prints, a study desk, laptop, stationery, plants, and personal decorations creating a warm, lived-in apartment atmosphere.
+Captured as a casual smartphone photo, natural window daylight, handheld iPhone camera shot, everyday snapshot, realistic skin texture, authentic mobile HDR processing, slight lens softness, natural colors, candid social media aesthetic, unedited phone photo, realistic shadows, spontaneous moment, no professional posing, no studio lighting, no cinematic color grading, photorealistic, high-quality mobile photography, cozy slice-of-life vibe, natural proportions, natural expression, full-body composition, clean background, lifestyle photography, 4K.
+Negative prompt:
+low resolution, blurry, heavy makeup, studio lighting, cinematic grading, unrealistic skin, anime, cartoon, CGI, watermark, text, extra fingers, distorted anatomy, overprocessed image.
+```
+
+<a id="character-51"></a>
+### 164. Colored-Pencil Japanese Chibi Couple Illustration
+
+by [@Sairah_0](https://x.com/Sairah_0) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-51#character-51)** · [Original post](https://x.com/Sairah_0/status/2093929087010246754)
+
+Draws two oversized-head chibi characters with soft crayon textures and pastel tones on clean white paper.
+
+<a href="https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-51#character-51"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/character-51.webp" width="320" alt="Colored-Pencil Japanese Chibi Couple Illustration – GPT Image 2"></a>
+
+**Prompt:**
+
+```text
+Create a cute hand-drawn Japanese chibi illustration of two characters interacting in a sweet, playful moment. Use a soft traditional colored-pencil and crayon drawing style, with visible sketchy pencil strokes, slightly rough imperfect outlines, gentle pastel coloring, and a handmade children’s storybook feel. Characters should have oversized heads, tiny bodies, simple oval black eyes, tiny smiling mouths, rosy cheeks, and expressive innocent faces. Give them natural, adorable poses and interactions, with clothing and hairstyles matching the requested scene. Keep the composition clean and minimal on a plain white background, with plenty of negative space. Add small hand-drawn decorative elements such as hearts, sparkles, or motion lines around the characters where appropriate. Soft pastel palette, subtle paper texture, delicate linework, slightly imperfect coloring, cozy wholesome romantic atmosphere, full-body composition, centered characters, high-quality illustration.
+
+For different scenes
+
+Replace this part:
+
+“two characters interacting in a sweet, playful moment”
+
+with whatever you want, e.g.:
+•“a couple holding hands while walking”
+•“a boy surprising a girl with flowers”
+•“two friends laughing together”
+•“a couple sitting together under an umbrella”
+•“a girl teasing a shy boy”
+•“two characters taking a cute selfie
+```
+
+<a id="character-52"></a>
+### 165. Real Lifestyle Photo With Matching Chibi Clone
+
+by [@Taaruk_](https://x.com/Taaruk_) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-52#character-52)** · [Original post](https://x.com/Taaruk_/status/2073677659398357166)
+
+Places a stylish young man alongside an identical anime-chibi clone mimicking his outfit and pose in daily settings.
+
+<a href="https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-52#character-52"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/character-52.webp" width="480" alt="Real Lifestyle Photo With Matching Chibi Clone – GPT Image 2"></a>
+
+**Prompt:**
+
+```text
+A realistic lifestyle photo inside a modern minimalist coffee shop. A stylish young man wearing a beige vintage baseball cap, navy blue henley T-shirt layered over a white thermal long sleeve, khaki pants, black crossbody bag, silver rings and earrings, peacefully sipping espresso from a small glass while sitting at a café table. Beside him sits his adorable chibi cartoon clone, perfectly matching the same outfit, hairstyle, accessories, pose, and expression, also drinking espresso from a tiny glass. The cartoon character has oversized expressive eyes, soft rounded face, subtle anime-inspired proportions, clean line art, soft cel shading, slightly textured illustration style, perfectly integrated into the real-world lighting and perspective. Cozy café interior, warm natural daylight, cinematic photography, shallow depth of field, highly realistic environment with seamless cartoon-realism blend, wholesome aesthetic, ultra detailed, 8K.
+
+Prompt 2
+A cozy bedroom mirror selfie captured in natural daylight. A stylish young man sitting on a tall black stool taking a mirror selfie with a yellow smartphone. He wears a red baseball cap, white tank top, light blue striped overshirt, oversized beige shorts, white socks, black Converse sneakers, minimalist accessories. Next to him sits his adorable chibi cartoon version on a matching stool, wearing the identical outfit and holding a tiny yellow smartphone while copying the exact selfie pose. Large expressive eyes, cute anime-inspired proportions, soft cel shading, clean linework, subtle paper texture, perfectly blended with the realistic room lighting and perspective. Scandinavian bedroom interior, warm sunlight through curtains, highly detailed, lifestyle photography mixed with premium cartoon illustration, seamless integration, 8K.
+```
+
+<a id="character-53"></a>
+### 166. Pastel Layered Cut-Paper Diorama Couple Art
+
+by [@iamsofiaijaz](https://x.com/iamsofiaijaz) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-53#character-53)** · [Original post](https://x.com/iamsofiaijaz/status/2075418875207078128)
+
+Reimagines an uploaded couple portrait as adorable simplified cut-paper figures inside a floral paper frame.
+
+<a href="https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-53#character-53"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/character-53.webp" width="320" alt="Pastel Layered Cut-Paper Diorama Couple Art – GPT Image 2"></a>
+
+> 📎 Upload your own reference image for this one.
+
+**Prompt:**
+
+```text
+Transform the uploaded portrait into a whimsical handcrafted paper diorama illustration with a soft cute aesthetic. Reimagine the people using simplified layered paper shapes, rounded forms, and minimal facial details suitable for paper craft art. Preserve the affectionate pose and emotional warmth of the original image while giving everything a charming handmade appearance.
+
+Use multi-layered cut paper textures with visible cardstock depth, soft drop shadows, folded-paper edges, and delicate handcrafted imperfections. Apply a dreamy pastel color palette featuring warm cream, dusty pink, muted peach, light caramel, ivory, sage green, and soft beige tones.
+
+Create a balanced and aesthetically pleasing composition with the couple centered naturally inside a cozy decorative frame made from layered paper flowers, leaves, butterflies, tiny birds, hearts, vines, and swirly ornamental cutouts. Add playful floating elements around the characters to create movement and a magical scrapbook feeling.
+
+Simplify clothing folds, hair strands, and background details into elegant paper-cut contours while keeping recognizable expressions and gentle smiles. Give the characters soft rosy cheeks, rounded eyes, and smooth layered shading to create a sweet and lovable appearance.
+
+The background should resemble textured handmade watercolor paper combined with stacked torn-paper layers for extra depth. Add subtle dimensional lighting and soft shadows between paper layers to emphasize the tactile handcrafted effect.
+
+Art style: premium layered papercraft illustration, 3D paper cut collage, cute romantic diorama, handcrafted scrapbook aesthetic, soft storybook paper art, elegant pastel cut-paper composition, cozy decorative wall-art style, minimalist yet richly layered paper sculpture.
+```
+
+<a id="character-54"></a>
+### 167. Photorealistic Mirror Selfie Over Red Line-Art Room
+
+by [@Emmma___0](https://x.com/Emmma___0) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-54#character-54)** · [Original post](https://x.com/Emmma___0/status/2075791794688675870)
+
+Keeps the person photorealistic in a mirror selfie while turning the entire room and frame into sketchy red marker lines.
+
+<a href="https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-54#character-54"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/character-54.webp" width="320" alt="Photorealistic Mirror Selfie Over Red Line-Art Room – GPT Image 2"></a>
+
+**Prompt:**
+
+```text
+Transform the original mirror selfie into a minimalist illustration-over-photo artwork. Keep the person completely photorealistic while replacing the surrounding environment with bold hand-drawn red marker line art. Outline the ornate vintage mirror frame, hallway, elevator, plants, tray, bottle, wicker basket, and foreground objects using loose sketchy red ink lines on a clean white background. Preserve the original pose, outfit (black baseball cap, beige overshirt, white T-shirt), facial expression, lighting, and composition. Create a high-contrast mixed-media effect where only the subject remains realistic and everything else appears as an expressive monochrome red line drawing. Modern editorial aesthetic, clean negative space, minimalist, artistic, high detail.
+Negative Prompt:
+Full illustration, anime, cartoon character, low quality, blurry, distorted face, extra limbs, duplicated objects, colored background, watercolor, heavy shading, text, logo, watermark, messy lines, oversaturated colors.
 ```
 
 [← Back to the README](../README.md)
