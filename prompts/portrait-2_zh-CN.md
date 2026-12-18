@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2 提示词" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-1133_cases-111111)](../README_zh-CN.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-1206_cases-111111)](../README_zh-CN.md#menu)
 [![Try GPT Image 2 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2-on_APIKO-4F46E5)](https://apiko.app/zh/models/gpt-image-2?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2-prompts&utm_content=model_try)
 [![GPT Image 2 API docs](https://img.shields.io/badge/GPT_Image_2-API_docs-111111)](https://apiko.app/zh/docs/api-manual/image-series/gpt-image-2/gpt-image-2-image-generation?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 📷 人像 (2/2) · Awesome GPT Image 2 提示词
 
-[← 返回 README](../README_zh-CN.md) · 本页共 305 条。提示词保持原文，未翻译。
+[← 返回 README](../README_zh-CN.md) · 本页共 317 条。提示词保持原文，未翻译。
 
 分页: [1](portrait_zh-CN.md) · **2**
 
@@ -139,9 +139,21 @@
 - [黑白留色琥珀橙墨镜冷峻棚拍肖像](#portrait-331)
 - [绿野狂风中开怀大笑的三件套西装男模](#portrait-332)
 - [夕阳逆光发丝光晕都市柔美肖像](#portrait-333)
+- [祖母绿巴基斯坦刺绣礼服全身人像](#portrait-334)
+- [超广角低机位猫咪凑镜合影](#portrait-335)
+- [Y2K复古人像模切贴纸套装](#portrait-336)
+- [极暗黑白轮廓光侧颜剪影人像](#portrait-337)
+- [天蓝珍珠纱丽奢华商场时尚人像](#portrait-338)
+- [冷幽默夸张比例杂志风卡通插画](#portrait-341)
+- [精品酒店暖夜宝丽来宽银幕人像](#portrait-342)
+- [金色林间木桥素雅长裙全身人像](#portrait-343)
+- [巴黎孚日广场草坪斑驳树影胶片照](#portrait-345)
+- [雨天新宿自动贩卖机角落富士胶片人像](#portrait-346)
+- [夏日雏菊花海风动微醺卧姿人像](#portrait-347)
+- [草莓刨冰杯底超广角鱼眼夏日人像](#portrait-348)
 
 <a id="portrait-216"></a>
-### 395. 黑白身份拼贴网格
+### 416. 黑白身份拼贴网格
 
 作者 [@mehvishs25](https://x.com/mehvishs25) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-216#portrait-216)** · [原帖](https://x.com/mehvishs25/status/2063293613514330224)
 
@@ -184,7 +196,7 @@ Final processing should feature a rich monochrome conversion with smooth tonal t
 ```
 
 <a id="portrait-217"></a>
-### 396. 毛绒吉祥物伙伴人像
+### 417. 毛绒吉祥物伙伴人像
 
 作者 [@doctorwasif](https://x.com/doctorwasif) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-217#portrait-217)** · [原帖](https://x.com/doctorwasif/status/2063304967218475072)
 
@@ -199,7 +211,7 @@ Use the uploaded portrait as the identity reference and preserve the person's re
 ```
 
 <a id="portrait-218"></a>
-### 397. Y2K 杂志形象网格
+### 418. Y2K 杂志形象网格
 
 作者 [@Ciri_ai](https://x.com/Ciri_ai) · 1:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-218#portrait-218)** · [原帖](https://x.com/Ciri_ai/status/2063592048150909396)
 
@@ -214,7 +226,7 @@ A vertical collage of three YZK photos. Using the uploaded selfie as the ONLY an
 ```
 
 <a id="portrait-219"></a>
-### 398. 冷灰色杂志 3x3 九宫格
+### 419. 冷灰色杂志 3x3 九宫格
 
 作者 [@Mind_Boticni](https://x.com/Mind_Boticni) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-219#portrait-219)** · [原帖](https://x.com/Mind_Boticni/status/2063587170519314754)
 
@@ -231,7 +243,7 @@ Shots include: 1. tight cheek + neck close-up with blurred finger foreground (85
 ```
 
 <a id="portrait-220"></a>
-### 399. 黑白时尚网格
+### 420. 黑白时尚网格
 
 作者 [@j_smeaton99](https://x.com/j_smeaton99) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-220#portrait-220)** · [原帖](https://x.com/j_smeaton99/status/2063661848478859690)
 
@@ -274,7 +286,7 @@ Final processing should feature a rich monochrome conversion with smooth tonal t
 ```
 
 <a id="portrait-221"></a>
-### 400. 夜生活餐厅闪光灯拼贴
+### 421. 夜生活餐厅闪光灯拼贴
 
 作者 [@ZephyraLeigh](https://x.com/ZephyraLeigh) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-221#portrait-221)** · [原帖](https://x.com/ZephyraLeigh/status/2063656432864842045)
 
@@ -305,7 +317,7 @@ Pinterest aesthetic, Instagram nightlife photography, candid fashion editorial, 
 ```
 
 <a id="portrait-222"></a>
-### 401. 复古报摊双重曝光
+### 422. 复古报摊双重曝光
 
 作者 [@AiwithZohaib](https://x.com/AiwithZohaib) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-222#portrait-222)** · [原帖](https://x.com/AiwithZohaib/status/2063754827017101475)
 
@@ -323,7 +335,7 @@ Follow : @AiwithZohaib
 ```
 
 <a id="portrait-223"></a>
-### 402. 时装选角联系表
+### 423. 时装选角联系表
 
 作者 [@Ciri_ai](https://x.com/Ciri_ai) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-223#portrait-223)** · [原帖](https://x.com/Ciri_ai/status/2064027400426709259)
 
@@ -336,7 +348,7 @@ Black-and-white fashion casting contact sheet of [HUMAN] with [HAIR], arranged i
 ```
 
 <a id="portrait-224"></a>
-### 403. 锁定身份的人像修改
+### 424. 锁定身份的人像修改
 
 作者 [@Kashberg_0](https://x.com/Kashberg_0) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-224#portrait-224)** · [原帖](https://x.com/Kashberg_0/status/2064022776600760625)
 
@@ -422,7 +434,7 @@ Negative prompt:
 ```
 
 <a id="portrait-225"></a>
-### 404. 高角度电影感人像
+### 425. 高角度电影感人像
 
 作者 [@AvelyrahnAI](https://x.com/AvelyrahnAI) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-225#portrait-225)** · [原帖](https://x.com/AvelyrahnAI/status/2064547040508662240)
 
@@ -443,7 +455,7 @@ Foto ini memiliki atmosfer yang sangat melankolis, artistik, dan sinematik. Komp
 ```
 
 <a id="portrait-226"></a>
-### 405. 明暗对照超写实人像
+### 426. 明暗对照超写实人像
 
 作者 [@iamsofiaijaz](https://x.com/iamsofiaijaz) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-226#portrait-226)** · [原帖](https://x.com/iamsofiaijaz/status/2064545265521217953)
 
@@ -459,7 +471,7 @@ The background is solid seamless black. Use strong directional studio lighting w
 ```
 
 <a id="portrait-228"></a>
-### 406. 单色矢量 Vogue 风人像
+### 427. 单色矢量 Vogue 风人像
 
 作者 [@noorlewisx](https://x.com/noorlewisx) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-228#portrait-228)** · [原帖](https://x.com/noorlewisx/status/2064539506305561076)
 
@@ -478,7 +490,7 @@ Set against a pure black background, emphasizing strong contrast and visual impa
 ```
 
 <a id="portrait-229"></a>
-### 407. 极简 Vogue 杂志封面
+### 428. 极简 Vogue 杂志封面
 
 作者 [@vireonixx](https://x.com/vireonixx) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-229#portrait-229)** · [原帖](https://x.com/vireonixx/status/2064536416592552092)
 
@@ -508,7 +520,7 @@ Thin silver metal-frame eyeglasses with minimalist design. Luxury wristwatch fea
 ```
 
 <a id="portrait-230"></a>
-### 408. 电影感街拍人像
+### 429. 电影感街拍人像
 
 作者 [@frametheory058](https://x.com/frametheory058) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-230#portrait-230)** · [原帖](https://x.com/frametheory058/status/2064536055366480248)
 
@@ -573,7 +585,7 @@ Aspect ratio: 4:5
 ```
 
 <a id="portrait-231"></a>
-### 409. 冬日狼电影感人像
+### 430. 冬日狼电影感人像
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-231#portrait-231)** · [原帖](https://x.com/iamaiistudio/status/2064409499906224232)
 
@@ -592,7 +604,7 @@ Cinematic winter portrait of a young pale-skinned woman with long dark snow-dust
 ```
 
 <a id="portrait-232"></a>
-### 410. 白椅男士全身照
+### 431. 白椅男士全身照
 
 作者 [@JamilAI55](https://x.com/JamilAI55) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-232#portrait-232)** · [原帖](https://x.com/JamilAI55/status/2064548739419947299)
 
@@ -605,7 +617,7 @@ A full shot of a man sitting on a white chair with his legs crossed, wearing a d
 ```
 
 <a id="portrait-233"></a>
-### 411. 埃菲尔铁塔低角度时尚人像
+### 432. 埃菲尔铁塔低角度时尚人像
 
 作者 [@CHAseUnre](https://x.com/CHAseUnre) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-233#portrait-233)** · [原帖](https://x.com/CHAseUnre/status/2064514382756012487)
 
@@ -622,7 +634,7 @@ A full shot of a man sitting on a white chair with his legs crossed, wearing a d
 ```
 
 <a id="portrait-234"></a>
-### 412. 动漫感粉彩连帽衫人像
+### 433. 动漫感粉彩连帽衫人像
 
 作者 [@de_mon010](https://x.com/de_mon010) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-234#portrait-234)** · [原帖](https://x.com/de_mon010/status/2065247896287744162)
 
@@ -635,7 +647,7 @@ Semi-realistic anime-inspired portrait of a stylish man, delicate round-frame gl
 ```
 
 <a id="portrait-235"></a>
-### 413. 意大利夏日午后人像
+### 434. 意大利夏日午后人像
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-235#portrait-235)** · [原帖](https://x.com/iamaiistudio/status/2065209349132501265)
 
@@ -652,7 +664,7 @@ Ultra photorealistic portrait of a young woman with long straight dark brown hai
 ```
 
 <a id="portrait-236"></a>
-### 414. 雨夜电影感人像
+### 435. 雨夜电影感人像
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-236#portrait-236)** · [原帖](https://x.com/iamaiistudio/status/2065194222408577258)
 
@@ -669,7 +681,7 @@ Photorealistic cinematic close-up of a young woman in her early 30s, standing in
 ```
 
 <a id="portrait-237"></a>
-### 415. 七格情绪表情网格人像
+### 436. 七格情绪表情网格人像
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-237#portrait-237)** · [原帖](https://x.com/iamaiistudio/status/2065179623697306098)
 
@@ -694,7 +706,7 @@ Panel 7: Melancholy (Gray). Gray gradient. Eyes angled slightly downward. Inner 
 ```
 
 <a id="portrait-238"></a>
-### 416. 粉彩晨光俯拍生活照
+### 437. 粉彩晨光俯拍生活照
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-238#portrait-238)** · [原帖](https://x.com/iamaiistudio/status/2065149291099021650)
 
@@ -713,7 +725,7 @@ Overhead lifestyle photo shot from a slightly tilted high angle, looking down at
 ```
 
 <a id="portrait-239"></a>
-### 417. 舒适咖啡馆外的时尚女子
+### 438. 舒适咖啡馆外的时尚女子
 
 作者 [@sakshi___007](https://x.com/sakshi___007) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-239#portrait-239)** · [原帖](https://x.com/sakshi___007/status/2065118696788631921)
 
@@ -726,7 +738,7 @@ An ultra-realistic lifestyle portrait of a stylish young woman standing outside 
 ```
 
 <a id="portrait-240"></a>
-### 418. 奢华街头潮牌镀铬椅人像
+### 439. 奢华街头潮牌镀铬椅人像
 
 作者 [@AiwithLariab](https://x.com/AiwithLariab) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-240#portrait-240)** · [原帖](https://x.com/AiwithLariab/status/2065115460820218326)
 
@@ -761,7 +773,7 @@ Poster design quality: luxury fashion campaign level.
 ```
 
 <a id="portrait-241"></a>
-### 419. 韩国涂鸦街头艺术人像
+### 440. 韩国涂鸦街头艺术人像
 
 作者 [@Kashberg_0](https://x.com/Kashberg_0) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-241#portrait-241)** · [原帖](https://x.com/Kashberg_0/status/2065112085269504508)
 
@@ -788,7 +800,7 @@ thelifeafptfiti b--'ground,TikTok
 ```
 
 <a id="portrait-242"></a>
-### 420. 韩漫情侣自拍
+### 441. 韩漫情侣自拍
 
 作者 [@Taaruk_](https://x.com/Taaruk_) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-242#portrait-242)** · [原帖](https://x.com/Taaruk_/status/2065105428862886301)
 
@@ -805,7 +817,7 @@ Transform the uploaded photo into a cute hand-painted Korean webtoon illustratio
 ```
 
 <a id="portrait-243"></a>
-### 421. 不存在的 1870 年代老照片
+### 442. 不存在的 1870 年代老照片
 
 作者 [@Arminn_Ai](https://x.com/Arminn_Ai) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-243#portrait-243)** · [原帖](https://x.com/Arminn_Ai/status/2065104900590109130)
 
@@ -829,7 +841,7 @@ Greatly increase the wear of the photo, including small tears, missing corners, 
 ```
 
 <a id="portrait-244"></a>
-### 422. 玩偶化概念人像
+### 443. 玩偶化概念人像
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-244#portrait-244)** · [原帖](https://x.com/iamaiistudio/status/2065104023011868884)
 
@@ -852,7 +864,7 @@ Bold blue-and-orange color palette with dramatic lighting throughout. Cyberpunk 
 ```
 
 <a id="portrait-245"></a>
-### 423. 霓虹涂鸦画廊快照模板
+### 444. 霓虹涂鸦画廊快照模板
 
 作者 [@im_shahid7](https://x.com/im_shahid7) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-245#portrait-245)** · [原帖](https://x.com/im_shahid7/status/2065099049938878503)
 
@@ -899,7 +911,7 @@ watermark, username, creator ID, platform logo, app mark, QR code, clean vector 
 ```
 
 <a id="portrait-246"></a>
-### 424. 面部参考一致人像
+### 445. 面部参考一致人像
 
 作者 [@john_my07](https://x.com/john_my07) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-246#portrait-246)** · [原帖](https://x.com/john_my07/status/2065092295092051994)
 
@@ -922,7 +934,7 @@ Photographed in the style of an international fashion magazine cover, with warm 
 ```
 
 <a id="portrait-247"></a>
-### 425. 便利店店员昼夜对比照
+### 446. 便利店店员昼夜对比照
 
 作者 [@johnAGI168](https://x.com/johnAGI168) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-247#portrait-247)** · [原帖](https://x.com/johnAGI168/status/2065080792548618431)
 
@@ -950,7 +962,7 @@ Style: realistic live-action Japanese drama still, 3:4 vertical portrait, waist-
 ```
 
 <a id="portrait-248"></a>
-### 426. 梦幻云朵脸人像
+### 447. 梦幻云朵脸人像
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-248#portrait-248)** · [原帖](https://x.com/iamaiistudio/status/2065073375463325883)
 
@@ -976,7 +988,7 @@ Ultra-realistic cloud texture, high resolution, seamless blending, no watermarks
 ```
 
 <a id="portrait-249"></a>
-### 427. 保留面部的超写实人像
+### 448. 保留面部的超写实人像
 
 作者 [@Rainlanded](https://x.com/Rainlanded) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-249#portrait-249)** · [原帖](https://x.com/Rainlanded/status/2065071103316484451)
 
@@ -991,7 +1003,7 @@ low quality, blurry, distorted face, bad anatomy, extra limbs, stiff pose, unnat
 ```
 
 <a id="portrait-250"></a>
-### 428. 锐利数字人像插画
+### 449. 锐利数字人像插画
 
 作者 [@JamilAI55](https://x.com/JamilAI55) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-250#portrait-250)** · [原帖](https://x.com/JamilAI55/status/2065060797861023948)
 
@@ -1012,7 +1024,7 @@ Ultra-detailed digital portrait illustration of a confident young man with sharp
 ```
 
 <a id="portrait-251"></a>
-### 429. 巴黎路灯旁倚靠的感性全身照
+### 450. 巴黎路灯旁倚靠的感性全身照
 
 作者 [@CHAseUnre](https://x.com/CHAseUnre) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-251#portrait-251)** · [原帖](https://x.com/CHAseUnre/status/2065240920283398353)
 
@@ -1025,7 +1037,7 @@ Ultra-detailed digital portrait illustration of a confident young man with sharp
 ```
 
 <a id="portrait-252"></a>
-### 430. 深夜调酒师暗红酒吧封面照
+### 451. 深夜调酒师暗红酒吧封面照
 
 作者 [@liyue_ai](https://x.com/liyue_ai) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-252#portrait-252)** · [原帖](https://x.com/liyue_ai/status/2064965712406556931)
 
@@ -1040,7 +1052,7 @@ Ultra-detailed digital portrait illustration of a confident young man with sharp
 ```
 
 <a id="portrait-253"></a>
-### 431. 针毡羊毛微缩人偶
+### 452. 针毡羊毛微缩人偶
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-253#portrait-253)** · [原帖](https://x.com/iamaiistudio/status/2066206049464660301)
 
@@ -1057,7 +1069,7 @@ Camera: macro photography, close-up shot. Soft studio lighting with warm highlig
 ```
 
 <a id="portrait-254"></a>
-### 432. 空气感日系窗边人像
+### 453. 空气感日系窗边人像
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-254#portrait-254)** · [原帖](https://x.com/iamaiistudio/status/2066643592366727581)
 
@@ -1070,7 +1082,7 @@ Camera: macro photography, close-up shot. Soft studio lighting with warm highlig
 ```
 
 <a id="portrait-255"></a>
-### 433. 公园长椅冰咖啡人像
+### 454. 公园长椅冰咖啡人像
 
 作者 [@saniaspeaks_](https://x.com/saniaspeaks_) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-255#portrait-255)** · [原帖](https://x.com/saniaspeaks_/status/2067451160991084677)
 
@@ -1085,7 +1097,7 @@ Beautiful young Japanese girl with long straight dark brown hair and soft full b
 ```
 
 <a id="portrait-256"></a>
-### 434. 窗帘刘海近景人像
+### 455. 窗帘刘海近景人像
 
 作者 [@iamsofiaijaz](https://x.com/iamsofiaijaz) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-256#portrait-256)** · [原帖](https://x.com/iamsofiaijaz/status/2067450336378544407)
 
@@ -1100,7 +1112,7 @@ A long zip-up hoodie over the one shoulder The composition is intimate and casua
 ```
 
 <a id="portrait-257"></a>
-### 435. 赛博义肢近景特写
+### 456. 赛博义肢近景特写
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-257#portrait-257)** · [原帖](https://x.com/iamaiistudio/status/2067732972351222060)
 
@@ -1123,7 +1135,7 @@ Color grade: Muted cool palette, high contrast. Photorealistic digital art style
 ```
 
 <a id="portrait-258"></a>
-### 436. 地中海小巷日照人像
+### 457. 地中海小巷日照人像
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-258#portrait-258)** · [原帖](https://x.com/iamaiistudio/status/2067474399431979223)
 
@@ -1136,7 +1148,7 @@ Ultra-realistic photo of a woman seated on stone steps in a vibrant Mediterranea
 ```
 
 <a id="portrait-259"></a>
-### 437. 玩具相机阳台随拍
+### 458. 玩具相机阳台随拍
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-259#portrait-259)** · [原帖](https://x.com/iamaiistudio/status/2068501129059783072)
 
@@ -1167,7 +1179,7 @@ Negative prompt: beauty filter, modern smartphone quality, DSLR quality, cinemat
 ```
 
 <a id="portrait-260"></a>
-### 438. 祖母绿头巾时尚社论人像
+### 459. 祖母绿头巾时尚社论人像
 
 作者 [@bmx_ai13](https://x.com/bmx_ai13) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-260#portrait-260)** · [原帖](https://x.com/bmx_ai13/status/2068462145319444778)
 
@@ -1182,7 +1194,7 @@ Negative Prompt: text, logo, watermark, extra face paint, messy fabric, distorte
 ```
 
 <a id="portrait-261"></a>
-### 439. 深夜办公室闪光灯人像
+### 460. 深夜办公室闪光灯人像
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-261#portrait-261)** · [原帖](https://x.com/iamaiistudio/status/2068395305624871253)
 
@@ -1195,7 +1207,7 @@ CCD flash photography style, late-night office setting, whiteboard covered in ma
 ```
 
 <a id="portrait-262"></a>
-### 440. 复古动态模糊街头人像
+### 461. 复古动态模糊街头人像
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-262#portrait-262)** · [原帖](https://x.com/iamaiistudio/status/2068887185269616803)
 
@@ -1208,7 +1220,7 @@ A stylish woman standing still with hands in pockets, wearing a loose sage-green
 ```
 
 <a id="portrait-263"></a>
-### 441. 俯拍航拍棚拍人像
+### 462. 俯拍航拍棚拍人像
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-263#portrait-263)** · [原帖](https://x.com/iamaiistudio/status/2069568331821318277)
 
@@ -1239,7 +1251,7 @@ Mood: minimalist, modern, contemplative. Strong subject isolation and visual cla
 ```
 
 <a id="portrait-264"></a>
-### 442. 强制透视运动鞋人像
+### 463. 强制透视运动鞋人像
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-264#portrait-264)** · [原帖](https://x.com/iamaiistudio/status/2069538312357114324)
 
@@ -1252,7 +1264,7 @@ A cinematic forced-perspective street photography scene where a giant worn-out s
 ```
 
 <a id="portrait-265"></a>
-### 443. 云绽时尚编辑人像
+### 464. 云绽时尚编辑人像
 
 作者 [@ChillaiKalan__](https://x.com/ChillaiKalan__) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-265#portrait-265)** · [原帖](https://x.com/ChillaiKalan__/status/2069471846890959183)
 
@@ -1267,7 +1279,7 @@ Photorealistic high-fashion editorial image, vertical 4:5. A young adult fashion
 ```
 
 <a id="portrait-266"></a>
-### 444. 富士胶片情侣人像
+### 465. 富士胶片情侣人像
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-266#portrait-266)** · [原帖](https://x.com/iamaiistudio/status/2069961089719353505)
 
@@ -1302,7 +1314,7 @@ Quality: ultra-realistic, analog film character, gentle grain, slight softness, 
 ```
 
 <a id="portrait-267"></a>
-### 445. 提灯徒步者棚拍人像
+### 466. 提灯徒步者棚拍人像
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 1:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-267#portrait-267)** · [原帖](https://x.com/iamaiistudio/status/2069812774277087740)
 
@@ -1315,7 +1327,7 @@ Quality: ultra-realistic, analog film character, gentle grain, slight softness, 
 ```
 
 <a id="portrait-268"></a>
-### 446. 单色棚拍人像九宫格
+### 467. 单色棚拍人像九宫格
 
 作者 [@harboriis](https://x.com/harboriis) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-268#portrait-268)** · [原帖](https://x.com/harboriis/status/2071068008341262538)
 
@@ -1332,7 +1344,7 @@ Shot on an 85mm full frame lens at f/2.2, shallow depth of field, soft editorial
 ```
 
 <a id="portrait-269"></a>
-### 447. 海岸白日梦胶片人像
+### 468. 海岸白日梦胶片人像
 
 作者 [@mehvishs25](https://x.com/mehvishs25) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-269#portrait-269)** · [原帖](https://x.com/mehvishs25/status/2071043508346183695)
 
@@ -1354,7 +1366,7 @@ no ultra-clean digital sharpness, no CGI appearance, no beauty-retouching, no fa
 ```
 
 <a id="portrait-270"></a>
-### 448. 阴郁 GQ 海滩封面
+### 469. 阴郁 GQ 海滩封面
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-270#portrait-270)** · [原帖](https://x.com/iamaiistudio/status/2071772854908326260)
 
@@ -1367,7 +1379,7 @@ Cinematic GQ Style magazine cover — male model with a dark beard and messy cur
 ```
 
 <a id="portrait-271"></a>
-### 449. 镀铬面罩侧面肖像
+### 470. 镀铬面罩侧面肖像
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-271#portrait-271)** · [原帖](https://x.com/iamaiistudio/status/2071712457262080034)
 
@@ -1380,7 +1392,7 @@ Photorealistic sci-fi portrait, young woman in left-facing side profile, dressed
 ```
 
 <a id="portrait-272"></a>
-### 450. 日系胶片公交窗边柔光人像
+### 471. 日系胶片公交窗边柔光人像
 
 作者 [@BubbleBrain](https://x.com/BubbleBrain) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-272#portrait-272)** · [原帖](https://x.com/BubbleBrain/status/2047594078695518338)
 
@@ -1393,7 +1405,7 @@ Japanese negative film aesthetic, bus window seat, soft daylight streaming in, s
 ```
 
 <a id="portrait-273"></a>
-### 451. 冷调室内镜面多重倒影时尚人像
+### 472. 冷调室内镜面多重倒影时尚人像
 
 作者 [@BubbleBrain](https://x.com/BubbleBrain) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-273#portrait-273)** · [原帖](https://x.com/BubbleBrain/status/2046900795229217063)
 
@@ -1406,7 +1418,7 @@ Stunningly beautiful woman with a cool, aloof atmospheric vibe, exquisite and re
 ```
 
 <a id="portrait-274"></a>
-### 452. 胶片感夏日光影窗边吃冰淇淋少女
+### 473. 胶片感夏日光影窗边吃冰淇淋少女
 
 作者 [@BubbleBrain](https://x.com/BubbleBrain) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-274#portrait-274)** · [原帖](https://x.com/BubbleBrain/status/2047507039417696486)
 
@@ -1419,7 +1431,7 @@ Japanese negative film aesthetic, quiet summer afternoon, natural candid moment,
 ```
 
 <a id="portrait-275"></a>
-### 453. 落日球场男孩踢巨型前景足球大片
+### 474. 落日球场男孩踢巨型前景足球大片
 
 作者 [@ShamiWeb3](https://x.com/ShamiWeb3) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-275#portrait-275)** · [原帖](https://x.com/ShamiWeb3/status/2048287581868302683)
 
@@ -1432,7 +1444,7 @@ A dramatic cinematic action shot of a 12-year-old boy with messy dark hair power
 ```
 
 <a id="portrait-276"></a>
-### 454. 暗黑风暴天球门与群鸦环绕男子肖像
+### 475. 暗黑风暴天球门与群鸦环绕男子肖像
 
 作者 [@jzaib4269](https://x.com/jzaib4269) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-276#portrait-276)** · [原帖](https://x.com/jzaib4269/status/2048949396222489081)
 
@@ -1447,7 +1459,7 @@ He is surrounded by a dramatic flock of large black vultures and ravens. Some vu
 ```
 
 <a id="portrait-277"></a>
-### 455. 粉调影棚红发女子持火柴与蛋糕
+### 476. 粉调影棚红发女子持火柴与蛋糕
 
 作者 [@mizq06](https://x.com/mizq06) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-277#portrait-277)** · [原帖](https://x.com/mizq06/status/2049189070732157408)
 
@@ -1466,7 +1478,7 @@ He is surrounded by a dramatic flock of large black vultures and ravens. Some vu
 ```
 
 <a id="portrait-278"></a>
-### 456. 浅粉宋制汉服古风庭院全身人像
+### 477. 浅粉宋制汉服古风庭院全身人像
 
 作者 [@Shinning1010](https://x.com/Shinning1010) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-278#portrait-278)** · [原帖](https://x.com/Shinning1010/status/2049013833021145235)
 
@@ -1481,7 +1493,7 @@ An 18-year-old Chinese Internet celebrity beauty, with a model figure, exquisite
 ```
 
 <a id="portrait-279"></a>
-### 457. 清冷藤紫改良和风抓拍人像
+### 478. 清冷藤紫改良和风抓拍人像
 
 作者 [@AIVideoHub_](https://x.com/AIVideoHub_) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-279#portrait-279)** · [原帖](https://x.com/AIVideoHub_/status/2094607634351755671)
 
@@ -1522,7 +1534,7 @@ An 18-year-old Chinese Internet celebrity beauty, with a model figure, exquisite
 ```
 
 <a id="portrait-280"></a>
-### 458. 冷调CCD直闪夜店女王人像
+### 479. 冷调CCD直闪夜店女王人像
 
 作者 [@BubbleBrain](https://x.com/BubbleBrain) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-280#portrait-280)** · [原帖](https://x.com/BubbleBrain/status/2075943661909823766)
 
@@ -1547,7 +1559,7 @@ Mood: cold glamorous nightlife queen, aloof, seductive, expensive, hard to appro
 ```
 
 <a id="portrait-281"></a>
-### 459. 人物视角摄影风格抽卡提示技巧
+### 480. 人物视角摄影风格抽卡提示技巧
 
 作者 [@94vanAI](https://x.com/94vanAI) · 1:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-281#portrait-281)** · [原帖](https://x.com/94vanAI/status/2079924115650256936)
 
@@ -1573,7 +1585,7 @@ Mood: cold glamorous nightlife queen, aloof, seductive, expensive, hard to appro
 ```
 
 <a id="portrait-282"></a>
-### 460. 浅蓝棒球帽卧室暖光手机自拍
+### 481. 浅蓝棒球帽卧室暖光手机自拍
 
 作者 [@Aqsahere_](https://x.com/Aqsahere_) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-282#portrait-282)** · [原帖](https://x.com/Aqsahere_/status/2077677938724770283)
 
@@ -1588,7 +1600,7 @@ Ultra-realistic smartphone portrait, looks genuinely captured with a mobile phon
 ```
 
 <a id="portrait-283"></a>
-### 461. 东京公寓浴室深夜直闪写真
+### 482. 东京公寓浴室深夜直闪写真
 
 作者 [@BubbleBrain](https://x.com/BubbleBrain) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-283#portrait-283)** · [原帖](https://x.com/BubbleBrain/status/2074436218289582268)
 
@@ -1613,7 +1625,7 @@ Lighting: strong direct flash, shiny skin highlights, subtle halation, visible f
 ```
 
 <a id="portrait-284"></a>
-### 462. 咖啡馆玻璃倒影清冷孤独人像
+### 483. 咖啡馆玻璃倒影清冷孤独人像
 
 作者 [@Taaruk_](https://x.com/Taaruk_) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-284#portrait-284)** · [原帖](https://x.com/Taaruk_/status/2076525346028134426)
 
@@ -1630,7 +1642,7 @@ Intimate candid composition, subject looking sideways or subtly toward the camer
 ```
 
 <a id="portrait-285"></a>
-### 463. 晴日公园林荫道扎马尾自拍
+### 484. 晴日公园林荫道扎马尾自拍
 
 作者 [@saniaspeaks_](https://x.com/saniaspeaks_) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-285#portrait-285)** · [原帖](https://x.com/saniaspeaks_/status/2077954146024796413)
 
@@ -1645,7 +1657,7 @@ Ultra-realistic smartphone selfie, looks genuinely captured with a mobile phone,
 ```
 
 <a id="portrait-286"></a>
-### 464. 浅黄复古踏板车夏日街拍抓拍
+### 485. 浅黄复古踏板车夏日街拍抓拍
 
 作者 [@saniaspeaks_](https://x.com/saniaspeaks_) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-286#portrait-286)** · [原帖](https://x.com/saniaspeaks_/status/2076329404129525901)
 
@@ -1660,7 +1672,7 @@ Ultra-realistic smartphone photo, looks genuinely captured with a mobile phone, 
 ```
 
 <a id="portrait-287"></a>
-### 465. 欧式教堂长头纱电影感婚纱人像
+### 486. 欧式教堂长头纱电影感婚纱人像
 
 作者 [@ToroJushiAi](https://x.com/ToroJushiAi) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-287#portrait-287)** · [原帖](https://x.com/ToroJushiAi/status/2076667967631470645)
 
@@ -1701,7 +1713,7 @@ Ultra-realistic smartphone photo, looks genuinely captured with a mobile phone, 
 ```
 
 <a id="portrait-288"></a>
-### 466. 斜切构图右半侧颜时尚编辑人像
+### 487. 斜切构图右半侧颜时尚编辑人像
 
 作者 [@VIBEQUIRKLABS](https://x.com/VIBEQUIRKLABS) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-288#portrait-288)** · [原帖](https://x.com/VIBEQUIRKLABS/status/2078328105496678456)
 
@@ -1720,7 +1732,7 @@ A 20s seductive stunning Japanese or Korean woman, Tall slim fashion body, 80-58
 ```
 
 <a id="portrait-289"></a>
-### 467. 露天咖啡座阳光彩虹光斑胶片人像
+### 488. 露天咖啡座阳光彩虹光斑胶片人像
 
 作者 [@AIwithSarah_](https://x.com/AIwithSarah_) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-289#portrait-289)** · [原帖](https://x.com/AIwithSarah_/status/2077705170696446286)
 
@@ -1735,7 +1747,7 @@ warm sunlit film portrait, young woman sitting relaxed at a small café terrace 
 ```
 
 <a id="portrait-290"></a>
-### 468. 午后列车窗畔田园光影通勤人像
+### 489. 午后列车窗畔田园光影通勤人像
 
 作者 [@ChillaiKalan__](https://x.com/ChillaiKalan__) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-290#portrait-290)** · [原帖](https://x.com/ChillaiKalan__/status/2077424077539783074)
 
@@ -1750,7 +1762,7 @@ A hyper-realistic photorealistic portrait of a beautiful young Korean woman with
 ```
 
 <a id="portrait-291"></a>
-### 469. 天台边缘晨曦柔焦梦核仰拍人像
+### 490. 天台边缘晨曦柔焦梦核仰拍人像
 
 作者 [@VoxcatAI](https://x.com/VoxcatAI) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-291#portrait-291)** · [原帖](https://x.com/VoxcatAI/status/2076918868589850764)
 
@@ -1769,7 +1781,7 @@ A hyper-realistic photorealistic portrait of a beautiful young Korean woman with
 ```
 
 <a id="portrait-292"></a>
-### 470. 破损老照片去划痕修复与自然上色
+### 491. 破损老照片去划痕修复与自然上色
 
 作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-292#portrait-292)** · [原帖](https://x.com/Goodmanprotocol/status/2077626016969924859)
 
@@ -1784,7 +1796,7 @@ Restore and enhance an old damaged photo. Remove scratches, stains, and noise. R
 ```
 
 <a id="portrait-293"></a>
-### 471. 都市夜色霓虹微光皮衣质感人像
+### 492. 都市夜色霓虹微光皮衣质感人像
 
 作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-293#portrait-293)** · [原帖](https://x.com/Goodmanprotocol/status/2078175211900588255)
 
@@ -1799,7 +1811,7 @@ Photorealistic cinematic night portrait of a young woman standing on a city stre
 ```
 
 <a id="portrait-294"></a>
-### 472. 复古木雕豪宅金链腰带全身人像
+### 493. 复古木雕豪宅金链腰带全身人像
 
 作者 [@ToroJushiAi](https://x.com/ToroJushiAi) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-294#portrait-294)** · [原帖](https://x.com/ToroJushiAi/status/2076365980469690685)
 
@@ -1824,7 +1836,7 @@ Photorealistic cinematic night portrait of a young woman standing on a city stre
 ```
 
 <a id="portrait-295"></a>
-### 473. 花影前景白栏杆探头低仰角人像
+### 494. 花影前景白栏杆探头低仰角人像
 
 作者 [@meng_dagg695](https://x.com/meng_dagg695) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-295#portrait-295)** · [原帖](https://x.com/meng_dagg695/status/2077252531810373925)
 
@@ -1842,7 +1854,7 @@ Same extreme low-angle balcony peeking composition at golden hour, young woman w
 ```
 
 <a id="portrait-296"></a>
-### 474. 落日海滩漫步梦幻双重曝光人像
+### 495. 落日海滩漫步梦幻双重曝光人像
 
 作者 [@Minahil42298354](https://x.com/Minahil42298354) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-296#portrait-296)** · [原帖](https://x.com/Minahil42298354/status/2074450071098171724)
 
@@ -1857,7 +1869,7 @@ A stunning double exposure artistic portrait of a woman with her eyes closed and
 ```
 
 <a id="portrait-297"></a>
-### 475. 海滩木船米色针织长裙时尚人像
+### 496. 海滩木船米色针织长裙时尚人像
 
 作者 [@mehvishs25](https://x.com/mehvishs25) · 5:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-297#portrait-297)** · [原帖](https://x.com/mehvishs25/status/2076491020787937579)
 
@@ -1873,7 +1885,7 @@ In the background, there are wild green reeds, distant palm trees, and a clear b
 ```
 
 <a id="portrait-298"></a>
-### 476. 首尔雨夜复古书店窗畔暖光人像
+### 497. 首尔雨夜复古书店窗畔暖光人像
 
 作者 [@NoOneIsHere2603](https://x.com/NoOneIsHere2603) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-298#portrait-298)** · [原帖](https://x.com/NoOneIsHere2603/status/2074437044743590288)
 
@@ -1888,7 +1900,7 @@ A breathtaking 22-year-old Korean woman with long silky black hair wearing a cre
 ```
 
 <a id="portrait-299"></a>
-### 477. 天桥日落Y2K耳机涂唇彩回眸人像
+### 498. 天桥日落Y2K耳机涂唇彩回眸人像
 
 作者 [@Aiwithkami](https://x.com/Aiwithkami) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-299#portrait-299)** · [原帖](https://x.com/Aiwithkami/status/2076344387098095795)
 
@@ -1904,7 +1916,7 @@ dutch angle, stray cat tail --ar 9:16
 ```
 
 <a id="portrait-300"></a>
-### 478. 全白宽檐礼帽羽毛披肩名媛人像
+### 499. 全白宽檐礼帽羽毛披肩名媛人像
 
 作者 [@AyeshaEvie](https://x.com/AyeshaEvie) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-300#portrait-300)** · [原帖](https://x.com/AyeshaEvie/status/2117244630064415223)
 
@@ -1919,7 +1931,7 @@ A high-resolution, close-up portrait of a woman with long, dark, wavy hair and w
 ```
 
 <a id="portrait-301"></a>
-### 479. 姜黄钩织渔夫帽虞美人印花人像
+### 500. 姜黄钩织渔夫帽虞美人印花人像
 
 作者 [@AizaAi12](https://x.com/AizaAi12) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-301#portrait-301)** · [原帖](https://x.com/AizaAi12/status/2123380215317676180)
 
@@ -1940,7 +1952,7 @@ Soft studio lighting, warm golden tones, high-end fashion aesthetic, sharp focus
 ```
 
 <a id="portrait-302"></a>
-### 480. 红砖街午后怀抱红玫瑰高机位人像
+### 501. 红砖街午后怀抱红玫瑰高机位人像
 
 作者 [@auqibhabib](https://x.com/auqibhabib) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-302#portrait-302)** · [原帖](https://x.com/auqibhabib/status/2076317088315322765)
 
@@ -1967,7 +1979,7 @@ Ultra-realistic cinematic portrait of a beautiful young East Asian woman standin
 ```
 
 <a id="portrait-303"></a>
-### 481. 暗夜火柴暖焰半面明暗特写人像
+### 502. 暗夜火柴暖焰半面明暗特写人像
 
 作者 [@Hassanlaurent](https://x.com/Hassanlaurent) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-303#portrait-303)** · [原帖](https://x.com/Hassanlaurent/status/2113518423456297040)
 
@@ -1982,7 +1994,7 @@ Create an ultra-realistic, cinematic close-up portrait of a beautiful young woma
 ```
 
 <a id="portrait-304"></a>
-### 482. 碧海礁石粉白条纹毛衣全身人像
+### 503. 碧海礁石粉白条纹毛衣全身人像
 
 作者 [@AIwithRubii](https://x.com/AIwithRubii) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-304#portrait-304)** · [原帖](https://x.com/AIwithRubii/status/2122950449246715945)
 
@@ -1997,7 +2009,7 @@ Ultra-realistic full-body fashion portrait of a beautiful young adult woman stan
 ```
 
 <a id="portrait-305"></a>
-### 483. 绿篱背景红开衫条纹连体裤人像
+### 504. 绿篱背景红开衫条纹连体裤人像
 
 作者 [@AIwithRubii](https://x.com/AIwithRubii) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-305#portrait-305)** · [原帖](https://x.com/AIwithRubii/status/2124136460114956664)
 
@@ -2012,7 +2024,7 @@ A photorealistic cinematic portrait of a beautiful young woman standing outdoors
 ```
 
 <a id="portrait-306"></a>
-### 484. 黄金酥脆炸鸡电影级美食广告大片
+### 505. 黄金酥脆炸鸡电影级美食广告大片
 
 作者 [@AaqibVx](https://x.com/AaqibVx) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-306#portrait-306)** · [原帖](https://x.com/AaqibVx/status/2112468197828153506)
 
@@ -2031,7 +2043,7 @@ Create an ultra-photorealistic, world-class cinematic food advertisement featuri
 ```
 
 <a id="portrait-307"></a>
-### 485. 暖秋条纹毛绒毛衣卧室床畔人像
+### 506. 暖秋条纹毛绒毛衣卧室床畔人像
 
 作者 [@AIwithRubii](https://x.com/AIwithRubii) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-307#portrait-307)** · [原帖](https://x.com/AIwithRubii/status/2122742391270723825)
 
@@ -2046,7 +2058,7 @@ A beautiful young woman with long, naturally wavy dark brown hair, wearing an ov
 ```
 
 <a id="portrait-308"></a>
-### 486. 奶油黄方领短裙长榻侧倚全身人像
+### 507. 奶油黄方领短裙长榻侧倚全身人像
 
 作者 [@ziyouzhixu](https://x.com/ziyouzhixu) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-308#portrait-308)** · [原帖](https://x.com/ziyouzhixu/status/2122911489304736090)
 
@@ -2083,7 +2095,7 @@ A beautiful young woman with long, naturally wavy dark brown hair, wearing an ov
 ```
 
 <a id="portrait-309"></a>
-### 487. 约旦瓦迪拉姆金色沙漠日落旅行大片
+### 508. 约旦瓦迪拉姆金色沙漠日落旅行大片
 
 作者 [@AIwithRubii](https://x.com/AIwithRubii) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-309#portrait-309)** · [原帖](https://x.com/AIwithRubii/status/2121522846048678162)
 
@@ -2098,7 +2110,7 @@ A stunning photorealistic full-body travel portrait of a beautiful young woman s
 ```
 
 <a id="portrait-310"></a>
-### 488. 林间苔藓石阶登山徒步活力全身照
+### 509. 林间苔藓石阶登山徒步活力全身照
 
 作者 [@ziyouzhixu](https://x.com/ziyouzhixu) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-310#portrait-310)** · [原帖](https://x.com/ziyouzhixu/status/2122643020537614640)
 
@@ -2123,7 +2135,7 @@ A stunning photorealistic full-body travel portrait of a beautiful young woman s
 ```
 
 <a id="portrait-311"></a>
-### 489. 风衣绅士手捧绿保龄球反差人像
+### 510. 风衣绅士手捧绿保龄球反差人像
 
 作者 [@mhlester](https://x.com/mhlester) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-311#portrait-311)** · [原帖](https://x.com/mhlester/status/2110080496277540890)
 
@@ -2148,7 +2160,7 @@ GPT Image 2 Low on
 ```
 
 <a id="portrait-312"></a>
-### 490. 直闪六宫格日常自拍拼图
+### 511. 直闪六宫格日常自拍拼图
 
 作者 [@MissDelulu9](https://x.com/MissDelulu9) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-312#portrait-312)** · [原帖](https://x.com/MissDelulu9/status/2075098749777674475)
 
@@ -2169,7 +2181,7 @@ Instagram photo dump aesthetic. Six unique expressions/poses:
 ```
 
 <a id="portrait-313"></a>
-### 491. 演唱会后台前置摄像头抓拍自拍
+### 512. 演唱会后台前置摄像头抓拍自拍
 
 作者 [@doctorwasif](https://x.com/doctorwasif) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-313#portrait-313)** · [原帖](https://x.com/doctorwasif/status/2069286390333153746)
 
@@ -2188,7 +2200,7 @@ Background softly blurred: backstage hallway, LED lights, equipment cases, staff
 ```
 
 <a id="portrait-314"></a>
-### 492. 千禧年日系CCD直闪柔焦特写
+### 513. 千禧年日系CCD直闪柔焦特写
 
 作者 [@MANISH1027512](https://x.com/MANISH1027512) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-314#portrait-314)** · [原帖](https://x.com/MANISH1027512/status/2069448713031094575)
 
@@ -2203,7 +2215,7 @@ Background softly blurred: backstage hallway, LED lights, equipment cases, staff
 ```
 
 <a id="portrait-315"></a>
-### 493. 上下对半实拍与莫兰迪蜡笔手绘卡
+### 514. 上下对半实拍与莫兰迪蜡笔手绘卡
 
 作者 [@Sairah_0](https://x.com/Sairah_0) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-315#portrait-315)** · [原帖](https://x.com/Sairah_0/status/2093212900160868430)
 
@@ -2226,7 +2238,7 @@ Create a quiet, nostalgic Morandi-style aesthetic with generous negative space. 
 ```
 
 <a id="portrait-316"></a>
-### 494. 亚洲夜市霓虹灯下手机抓拍人像
+### 515. 亚洲夜市霓虹灯下手机抓拍人像
 
 作者 [@saniaspeaks_](https://x.com/saniaspeaks_) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-316#portrait-316)** · [原帖](https://x.com/saniaspeaks_/status/2069625960979399121)
 
@@ -2241,7 +2253,7 @@ Young Japanese girl with long straight black hair, soft bangs, and a cute black 
 ```
 
 <a id="portrait-317"></a>
-### 495. 日本深夜街头iPhone漫步抓拍
+### 516. 日本深夜街头iPhone漫步抓拍
 
 作者 [@MissDelulu9](https://x.com/MissDelulu9) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-317#portrait-317)** · [原帖](https://x.com/MissDelulu9/status/2084208041998823543)
 
@@ -2256,7 +2268,7 @@ A candid cinematic night street portrait of a young woman walking in Japan, capt
 ```
 
 <a id="portrait-318"></a>
-### 496. 暗调忧郁氛围东亚少女面部特写
+### 517. 暗调忧郁氛围东亚少女面部特写
 
 作者 [@AIwithSarah_](https://x.com/AIwithSarah_) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-318#portrait-318)** · [原帖](https://x.com/AIwithSarah_/status/2074079683583566319)
 
@@ -2271,7 +2283,7 @@ A cinematic close-up portrait of a young East Asian woman with long slightly mes
 ```
 
 <a id="portrait-319"></a>
-### 497. 美食广场废片感故障CCD直拍
+### 518. 美食广场废片感故障CCD直拍
 
 作者 [@VIBEQUIRKLABS](https://x.com/VIBEQUIRKLABS) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-319#portrait-319)** · [原帖](https://x.com/VIBEQUIRKLABS/status/2067871975218053305)
 
@@ -2286,7 +2298,7 @@ A seductive stunning 20-year-old Japanese or Korean woman wearing a satin slip m
 ```
 
 <a id="portrait-320"></a>
-### 498. 粉蓝晴空古董保时捷车顶时尚大片
+### 519. 粉蓝晴空古董保时捷车顶时尚大片
 
 作者 [@ChillaiKalan__](https://x.com/ChillaiKalan__) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-320#portrait-320)** · [原帖](https://x.com/ChillaiKalan__/status/2073251156739211475)
 
@@ -2301,7 +2313,7 @@ A dreamy editorial fashion photograph of a minimalist young woman sitting gracef
 ```
 
 <a id="portrait-321"></a>
-### 499. 纯黑背景极窄轮廓光黑白侧影
+### 520. 纯黑背景极窄轮廓光黑白侧影
 
 作者 [@Emmma___0](https://x.com/Emmma___0) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-321#portrait-321)** · [原帖](https://x.com/Emmma___0/status/2073618225070277055)
 
@@ -2321,7 +2333,7 @@ irectly behind and slightly to the side of the subject, creating a bright, glowi
 ```
 
 <a id="portrait-322"></a>
-### 500. 川内伦子风东京清晨白床单胶片写真
+### 521. 川内伦子风东京清晨白床单胶片写真
 
 作者 [@BubbleBrain](https://x.com/BubbleBrain) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-322#portrait-322)** · [原帖](https://x.com/BubbleBrain/status/2073647166070178105)
 
@@ -2352,7 +2364,7 @@ Overall mood: a quiet, private moment of joy — everyday life turned into poetr
 ```
 
 <a id="portrait-323"></a>
-### 501. 巨型柔光箱逆光背影持刀硬汉棚拍
+### 522. 巨型柔光箱逆光背影持刀硬汉棚拍
 
 作者 [@Xaroon_x](https://x.com/Xaroon_x) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-323#portrait-323)** · [原帖](https://x.com/Xaroon_x/status/2075531198760210491)
 
@@ -2369,7 +2381,7 @@ Full-body cinematic studio portrait of an athletic man From reference image stan
 ```
 
 <a id="portrait-324"></a>
-### 502. 日式和室榻榻米VHS录像带复古剧照
+### 523. 日式和室榻榻米VHS录像带复古剧照
 
 作者 [@VIBEQUIRKLABS](https://x.com/VIBEQUIRKLABS) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-324#portrait-324)** · [原帖](https://x.com/VIBEQUIRKLABS/status/2067627641717563837)
 
@@ -2384,7 +2396,7 @@ A seductive stunning 20-year-old Japanese or Korean woman wearing a soft doll-li
 ```
 
 <a id="portrait-325"></a>
-### 503. 黄金时刻砂岩建筑前齐肩波波头街拍
+### 524. 黄金时刻砂岩建筑前齐肩波波头街拍
 
 作者 [@Aiwithkami](https://x.com/Aiwithkami) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-325#portrait-325)** · [原帖](https://x.com/Aiwithkami/status/2074010203083911243)
 
@@ -2400,7 +2412,7 @@ She wears an oversized off-shoulder white sweatshirt with three black stripes ru
 ```
 
 <a id="portrait-326"></a>
-### 504. 仰拍红大衣与斜切几何色块时装大片
+### 525. 仰拍红大衣与斜切几何色块时装大片
 
 作者 [@meng_dagg695](https://x.com/meng_dagg695) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-326#portrait-326)** · [原帖](https://x.com/meng_dagg695/status/2073326024197333191)
 
@@ -2415,7 +2427,7 @@ High-fashion editorial portrait, young woman with sleek pulled-back dark hair, l
 ```
 
 <a id="portrait-327"></a>
-### 505. 蓝调时刻都市霓虹直闪街拍人像
+### 526. 蓝调时刻都市霓虹直闪街拍人像
 
 作者 [@MissDelulu9](https://x.com/MissDelulu9) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-327#portrait-327)** · [原帖](https://x.com/MissDelulu9/status/2075540314115502355)
 
@@ -2432,7 +2444,7 @@ Multiple cute candid poses: softly touching her hair, hand resting on cheek, pla
 ```
 
 <a id="portrait-328"></a>
-### 506. 欧式复古巷道金光摇滚吉他型男肖像
+### 527. 欧式复古巷道金光摇滚吉他型男肖像
 
 作者 [@NoOneIsHere2603](https://x.com/NoOneIsHere2603) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-328#portrait-328)** · [原帖](https://x.com/NoOneIsHere2603/status/2064596064087527636)
 
@@ -2450,7 +2462,7 @@ Make the pose different and powerful — standing with the guitar slightly lower
 ```
 
 <a id="portrait-329"></a>
-### 507. 暖阳露天咖啡馆85mm定焦柔美肖像
+### 528. 暖阳露天咖啡馆85mm定焦柔美肖像
 
 作者 [@oju689](https://x.com/oju689) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-329#portrait-329)** · [原帖](https://x.com/oju689/status/2073641339695276380)
 
@@ -2465,7 +2477,7 @@ Make the pose different and powerful — standing with the guitar slightly lower
 ```
 
 <a id="portrait-330"></a>
-### 508. 多表情暖光居家日常自拍拼图
+### 529. 多表情暖光居家日常自拍拼图
 
 作者 [@Minahil42298354](https://x.com/Minahil42298354) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-330#portrait-330)** · [原帖](https://x.com/Minahil42298354/status/2068329420322963487)
 
@@ -2480,7 +2492,7 @@ A photo collage featuring a young woman with long, effortlessly messy dark brown
 ```
 
 <a id="portrait-331"></a>
-### 509. 黑白留色琥珀橙墨镜冷峻棚拍肖像
+### 530. 黑白留色琥珀橙墨镜冷峻棚拍肖像
 
 作者 [@harboriis](https://x.com/harboriis) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-331#portrait-331)** · [原帖](https://x.com/harboriis/status/2073699666651419038)
 
@@ -2499,7 +2511,7 @@ Style: editorial luxury fashion portrait, photorealistic, professional studio ph
 ```
 
 <a id="portrait-332"></a>
-### 510. 绿野狂风中开怀大笑的三件套西装男模
+### 531. 绿野狂风中开怀大笑的三件套西装男模
 
 作者 [@meng_dagg695](https://x.com/meng_dagg695) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-332#portrait-332)** · [原帖](https://x.com/meng_dagg695/status/2074332327329890768)
 
@@ -2514,7 +2526,7 @@ Candid fashion editorial portrait of handsome young man with medium-length dark 
 ```
 
 <a id="portrait-333"></a>
-### 511. 夕阳逆光发丝光晕都市柔美肖像
+### 532. 夕阳逆光发丝光晕都市柔美肖像
 
 作者 [@Ciri_ai](https://x.com/Ciri_ai) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-333#portrait-333)** · [原帖](https://x.com/Ciri_ai/status/2073456321773568422)
 
@@ -2526,6 +2538,239 @@ Candid fashion editorial portrait of handsome young man with medium-length dark 
 
 ```text
 Photorealistic cinematic portrait of a tanned beautiful european woman standing outdoors in the city during golden hour, warm sun glowing behind her and creating a soft backlit halo around her hair. She has a softly long hair, natural beauty, and wears a white tank top with dark denim overalls or a dark strap detail visible on the shoulder. She looks directly into the camera with a calm, intimate, slightly dreamy expression. Warm golden sunlight, slightly warmer color grading, soft lens flare, glowing bokeh lights in the blurred urban background, gentle summer atmosphere, candid editorial feel, realistic skin, subtle film grain, quiet emotional mood, natural and effortless composition --ar 4:5 --raw --profile hq8ipax --stylize 75 --weird 4 --hd --preview
+```
+
+<a id="portrait-334"></a>
+### 533. 祖母绿巴基斯坦刺绣礼服全身人像
+
+作者 [@ZarnishNael](https://x.com/ZarnishNael) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-334#portrait-334)** · [原帖](https://x.com/ZarnishNael/status/2105896803975462957)
+
+自然柔光室内背景下，南亚年轻女性身着精致红花刺绣祖母绿传统服饰与银饰的全身时尚写实人像。
+
+<a href="https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-334#portrait-334"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/portrait-334.webp" width="320" alt="祖母绿巴基斯坦刺绣礼服全身人像 – GPT Image 2"></a>
+
+**提示词:**
+
+```text
+Create a highly realistic full-body portrait of a young South Asian woman wearing an elegant deep emerald-green traditional Pakistani outfit with delicate red floral embroidery. She has long, naturally wavy dark-brown hair, center-parted and softly framing her face, warm fair skin, expressive brown eyes, natural eyebrows, soft pink lips, and realistic facial features. Preserve a natural human appearance with visible skin texture and subtle imperfections.
+She wears a matching sheer embroidered dupatta draped gracefully over her shoulders, ornate silver jhumka earrings, and multiple green bangles. Her hands are gently placed together near her waist. The outfit features intricate red rose and floral embroidery across the sleeves, bodice, dupatta, and lower dress.
+Soft natural daylight, elegant indoor setting, light neutral background with blurred green plants and red flowers, shallow depth of field, soft bokeh, realistic fabric texture, cinematic portrait photography, 85mm lens, natural proportions, photorealistic skin, high detail, sophisticated Pakistani fashion editorial, vertical composition, 4:5 aspect ratio.
+```
+
+<a id="portrait-335"></a>
+### 534. 超广角低机位猫咪凑镜合影
+
+作者 [@Sairah_0](https://x.com/Sairah_0) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-335#portrait-335)** · [原帖](https://x.com/Sairah_0/status/2082010749220917253)
+
+浅粉背景下采用夸张超广角低角度拍摄，好奇猫咪的鼻尖紧贴镜头前景，与人物趣味同框。
+
+<a href="https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-335#portrait-335"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/portrait-335.webp" width="320" alt="超广角低机位猫咪凑镜合影 – GPT Image 2"></a>
+
+**提示词:**
+
+```text
+Create an image of me in the same frame as a cat. In a realistic photographic style, use a low-angle composition to capture a soft, curious cat. The cat’s nose is extremely close to the camera lens and dominates the foreground of the image. Its eyes are positioned symmetrically on the left and right. Show the cat’s entire body. The background is light pink, with the exaggerated sense of depth created by a distorted ultra-wide-angle lens, producing a unique visual effect. Because the nose is so close to the lens, it appears slightly out of focus, highlighting the natural texture of the nose, fur, and whiskers. I am also visible in the same frame. Aspect ratio: 9:16.
+```
+
+<a id="portrait-336"></a>
+### 535. Y2K复古人像模切贴纸套装
+
+作者 [@Sairah_0](https://x.com/Sairah_0) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-336#portrait-336)** · [原帖](https://x.com/Sairah_0/status/2073610801903173657)
+
+六张粗白边人像抓拍贴纸排列于亮面印张上，搭配翻盖手机、蝴蝶发夹等Y2K怀旧小贴纸。
+
+<a href="https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-336#portrait-336"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/portrait-336.webp" width="320" alt="Y2K复古人像模切贴纸套装 – GPT Image 2"></a>
+
+**提示词:**
+
+```text
+A die-cut sticker sheet design featuring [HUMAN], printed like a trending Y2K sticker pack with thick white borders around every cutout. [HUMAN] wears a baby-blue zip-up track jacket over a white graphic tee, low-rise cargo pants and platform sneakers. The mechanic is six individually die-cut photo stickers arranged on a glossy printed sheet with a faint grid of registration marks, each sticker featuring a thick white sticker outline and a tiny drop shadow, plus scattered bonus stickers of a flip phone, a butterfly clip and a heart doodle filling the gaps. Panels: a peace-sign selfie cutout, a candid shot laughing on a staircase, a low-angle cutout from a skate park curb, a blurry cutout mid-jump, a close-up cutout adjusting sunglasses, and a mirror cutout in a bathroom with disposable-camera flash glare. Expressions range from playful smirk to full laugh to a cool deadpan stare. Rich baby blue, white, hot pink and silver-chrome palette. Y2K internet nostalgia mixed with premium sticker-sheet design, aspect ratio 4:5.
+```
+
+<a id="portrait-337"></a>
+### 536. 极暗黑白轮廓光侧颜剪影人像
+
+作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-337#portrait-337)** · [原帖](https://x.com/Naiknelofar788/status/2073795757937996061)
+
+纯黑背景下仅以一道锐利逆光轮廓线勾勒人物侧脸与肩背线条，营造深沉克制的黑白艺术氛围。
+
+<a href="https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-337#portrait-337"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/portrait-337.webp" width="320" alt="极暗黑白轮廓光侧颜剪影人像 – GPT Image 2"></a>
+
+**提示词:**
+
+```text
+Use my face with same hairstyle to generate the image with this prompt
+​“A stark, high-contrast, black-and-white (monochromatic) side-profile portrait of a person (gender-neutral, perhaps male or ambiguous) emerging from absolute darkness. The figure is almost entirely a silhouette, defined solely by a very intense, narrow rim light (edge lighting) that traces the outline of their head, back, and arm. They are wearing a dark, form-fitting turtleneck or sweater, which completely
+disappears into the pure black background, emphasizing the glowing contour. The person is looking slightly upwards and to the side, conveying contemplation or a sense of aspiration.”
+​ Details to Enhance Realism & Mood
+​Subject: Gender-neutral or male figure, short hair, clean profile. The face is mostly in shadow, but the sharp line of light defines the jawline and brow.
+​Lighting: Single, very hard, concentrated light source positioned
+irectly behind and slightly to the side of the subject, creating a bright, glowing halo effect
+```
+
+<a id="portrait-338"></a>
+### 537. 天蓝珍珠纱丽奢华商场时尚人像
+
+作者 [@TaliaAariz](https://x.com/TaliaAariz) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-338#portrait-338)** · [原帖](https://x.com/TaliaAariz/status/2075241375918883250)
+
+明亮柔焦的奢华商场光影下，身着天蓝珍珠纱丽、佩戴钻石首饰的印度年轻女性优雅侧眸时尚大片。
+
+<a href="https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-338#portrait-338"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/portrait-338.webp" width="320" alt="天蓝珍珠纱丽奢华商场时尚人像 – GPT Image 2"></a>
+
+**提示词:**
+
+```text
+Fair Beautiful fair-skinned young 
+Indian woman in a sky-blue pearl saree, matching blouse, elegant handbag, mehndi hands, soft curls, diamond jewelry, graceful side glance, Ultra-realistic, luxury shopping mall background, soft bokeh lights, cinematic bright lighting, DSLR photography, shallow depth of field, premium fashion editorial, highly detailed, masterpiece, 8K,
+```
+
+<a id="portrait-341"></a>
+### 538. 冷幽默夸张比例杂志风卡通插画
+
+作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-341#portrait-341)** · [原帖](https://x.com/Naiknelofar788/status/2074685057961447460)
+
+粗黑手绘线条与扁平四色块勾勒出夸张手脚、古怪神态的冷幽默全身卡通角色，支持自定义场景与配色。
+
+<a href="https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-341#portrait-341"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/portrait-341.webp" width="320" alt="冷幽默夸张比例杂志风卡通插画 – GPT Image 2"></a>
+
+**提示词:**
+
+```text
+Bold graphic cartoon illustration of [HUMAN], full body, wearing [CLOTHING], mid-stride with a deadpan expression, uneven grin, bulging oval eyes, chunky teeth, exaggerated hands and oversized shoes, slightly awkward human proportions, dry absurd humor, thick clean black outlines, flat vector color fills, slightly wobbly hand-drawn line quality, controlled palette of [COLOR1], [COLOR2], [COLOR3], and [COLOR4], set in [SCENERY] with a few simple background elements and open space, clean high-contrast editorial cartoon composition.
+```
+
+<a id="portrait-342"></a>
+### 539. 精品酒店暖夜宝丽来宽银幕人像
+
+作者 [@VIBEQUIRKLABS](https://x.com/VIBEQUIRKLABS) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-342#portrait-342)** · [原帖](https://x.com/VIBEQUIRKLABS/status/2073360718230163907)
+
+低光暖夜的精品酒店客房内，以变形宽银幕镜头与褪色粉彩宝丽来胶片质感定格俏皮灵动的时尚大片。
+
+<a href="https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-342#portrait-342"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/portrait-342.webp" width="480" alt="精品酒店暖夜宝丽来宽银幕人像 – GPT Image 2"></a>
+
+**提示词:**
+
+```text
+A stunning mid-20s Japanese or Korean woman. poses for a photoshoot, in boutique hotel room, crisp bed with white sheets, under indoor low-light warm night ambience with diagonal rear-side subject light, captured in film photography style with Inspired by Ellen von Unwerth, playful editorial image language, anamorphic widescreen optics, shallow depth of field, Polaroid instant-film rendering, faded pastel color response.
+```
+
+<a id="portrait-343"></a>
+### 540. 金色林间木桥素雅长裙全身人像
+
+作者 [@ZarnishNael](https://x.com/ZarnishNael) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-343#portrait-343)** · [原帖](https://x.com/ZarnishNael/status/2105572027645977038)
+
+温暖黄金时刻的葱郁林间木桥上，身着深棕花卉刺绣象牙白长裙与棕色头巾的女性展现静谧优雅的户外时尚感。
+
+<a href="https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-343#portrait-343"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/portrait-343.webp" width="320" alt="金色林间木桥素雅长裙全身人像 – GPT Image 2"></a>
+
+**提示词:**
+
+```text
+A beautiful young South Asian woman standing gracefully on a rustic wooden bridge in a lush green forest during warm golden-hour daylight. She is wearing a long elegant off-white/ivory modest maxi dress with wide bell sleeves, featuring intricate dark brown floral embroidery along the sleeve borders and dark brown cuffs. A flowing dark chocolate-brown hijab/scarf is draped naturally around her head, neck, and down the front. She carries a small cream-colored shoulder bag. Natural soft makeup, subtle red lipstick, gentle pleasant expression, looking slightly to the side. Full-body composition, one hand resting on the wooden railing and the other relaxed by her side. Tall trees, dense green foliage, rocks, wooden railings and a peaceful forest pathway in the background. Warm sunlight filtering through leaves, realistic skin texture, natural fabric folds, photorealistic fashion photography, cinematic depth of field, soft bokeh, highly detailed, realistic proportions, vertical portrait, 9:16.
+```
+
+<a id="portrait-345"></a>
+### 541. 巴黎孚日广场草坪斑驳树影胶片照
+
+作者 [@VIBEQUIRKLABS](https://x.com/VIBEQUIRKLABS) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-345#portrait-345)** · [原帖](https://x.com/VIBEQUIRKLABS/status/2074034667079250143)
+
+正午斑驳树影落在巴黎孚日广场草坪边缘，身着真丝缎面衬衫的女性斜卧其间，呈现奶油高光与青绿暗调的日系胶片感。
+
+<a href="https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-345#portrait-345"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/portrait-345.webp" width="480" alt="巴黎孚日广场草坪斑驳树影胶片照 – GPT Image 2"></a>
+
+**提示词:**
+
+```text
+A stunning mid-20s Japanese or Korean woman. wearing front hem half-tucked into the bottoms and silk satin blouse, lying down, in Place des Vosges lawn edge, clipped grass border, under harsh midday environment with dappled leaf-shadow light on the subject, captured as an editorial film still with glossy Japanese color grade with creamy highlights, warm peach skin, and cyan-green shadows.
+```
+
+<a id="portrait-346"></a>
+### 542. 雨天新宿自动贩卖机角落富士胶片人像
+
+作者 [@VIBEQUIRKLABS](https://x.com/VIBEQUIRKLABS) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-346#portrait-346)** · [原帖](https://x.com/VIBEQUIRKLABS/status/2073239006754857297)
+
+阴雨天的新宿金属自动贩卖机转角处，强烈背部轮廓光勾勒人物身影，以85mm浅景深与富士Provia正片质感呈现。
+
+<a href="https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-346#portrait-346"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/portrait-346.webp" width="480" alt="雨天新宿自动贩卖机角落富士胶片人像 – GPT Image 2"></a>
+
+**提示词:**
+
+```text
+A stunning mid-20s Japanese or Korean woman poses for a photoshoot in a Shinjuku vending machine corner, metallic vending-machine surfaces surrounding her, under rainy overcast environment with strong back rim light outlining the subject, captured in film photography style inspired by Richard Avedon, stripped-down editorial image language, 85mm telephoto compression, shallow depth of field, Fujifilm Provia film simulation, clean balanced color.
+```
+
+<a id="portrait-347"></a>
+### 543. 夏日雏菊花海风动微醺卧姿人像
+
+作者 [@lovimg_com](https://x.com/lovimg_com) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-347#portrait-347)** · [原帖](https://x.com/lovimg_com/status/2077036746198618336)
+
+4:5微俯拍日系写真，身着白色棉质吊带裙的女性闭目静卧白黄橘小花丛中，前景花影随夏风斜向虚化流动。
+
+<a href="https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-347#portrait-347"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/portrait-347.webp" width="320" alt="夏日雏菊花海风动微醺卧姿人像 – GPT Image 2"></a>
+
+**提示词:**
+
+```text
+主題：
+花風のまどろみ
+
+主体：
+縦長4:5の写真風ポートレート。白と黄色のマーガレット、オレンジ色の小花が密に咲く夏の草花畑に、成熟した大人の女性が仰向けで静かに横たわっている。人物は画面下部から中央にかけて大きく入り、顔は中央やや右、胸元から肩までは画面下側に収まる。周囲の花が画面全体を埋め、対角線方向に流れる花のモーションブラーが前景を横切る。
+
+人物・表情：
+自然で現実感のある日系ポートレート。暗めのブラウンロングヘアに、薄い前髪と顔まわりのやわらかな毛束。目を閉じ、眉は力が抜け、唇は軽く閉じた穏やかな表情。頬と鼻先に自然な血色、肌には過度な補正をせず細かな質感を残す。首筋、鎖骨、頬に夏の日差しが当たり、静かに眠っているような落ち着いた雰囲気。
+
+服装・ポーズ：
+白い夏用キャミソールワンピース。細い肩紐、胸元の控えめなレース、中央の小さなリボン、薄手のコットン素材。人物の両肩は草花に自然に沈み、片腕は画面下側で花に隠れて見切れる。体は画面左下から右上へ少し斜めに置かれ、髪は草の上に広がり、風で数本だけ額にかかる。
+
+背景・光：
+郊外にある小さな花畑のような、生活感のある自然な草花の密度。背景はすべて緑の葉と白・黄色・オレンジの花で構成し、人工物や読める文字は入れない。高めの位置から差す夏の太陽光。光はやや硬めで暖かく、顔の左側と首筋、肩に明るいハイライトが入り、花と髪の影が肌に細く落ちる。草の反射で下側に淡い緑の返り光。
+
+構図・カメラ：
+やや俯瞰の近距離撮影。85mm相当の自然な圧縮感、人物の顔にピントを合わせ、周辺の花は浅い被写界深度で少しぼける。前景の花だけが風に流され、白・黄色・オレンジの細長い光跡として左上から右下へ走る。顔まわりはブラーを弱め、表情と肌の質感をはっきり見せる。
+
+質感・スタイル：
+リアルな写真表現。夏の日差し、透明感のある肌、柔らかな髪の束感、薄手コットンのしわ、草花の細密な質感。ナチュラルな色調で、緑を深く、白い花を明るく、オレンジの花をアクセントにする。フィルム写真のようなわずかな粒子感と、雑誌ポートレートの落ち着いた仕上がり。
+
+ネガティブ：
+不自然な顔、不自然な視線、余分な指、欠けた指、手足の融合、関節の破綻、服と体の接触不良、浮遊、不自然な重力、誤った遠近法、光源と矛盾する影、過度な美肌補正、プラスチックのような肌、文字化け、ロゴ、透かし。
+```
+
+<a id="portrait-348"></a>
+### 544. 草莓刨冰杯底超广角鱼眼夏日人像
+
+作者 [@lovimg_com](https://x.com/lovimg_com) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-348#portrait-348)** · [原帖](https://x.com/lovimg_com/status/2077036659028484375)
+
+极具创意的杯底仰拍鱼眼视角，透过晶莹碎冰、草莓果肉与绿色吸管望向晴空老街下轻咬吸管的元气少女。
+
+<a href="https://apiko.app/zh/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=portrait-348#portrait-348"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/portrait-348.webp" width="320" alt="草莓刨冰杯底超广角鱼眼夏日人像 – GPT Image 2"></a>
+
+**提示词:**
+
+```text
+主題：
+氷越しの夏
+
+主体：
+縦長2:3のリアル写真。透明な大型プラスチックカップの内側から見上げるような超広角フィッシュアイ構図。画面下半分いっぱいに赤いいちご果肉とクラッシュアイスが迫り、中央から太いグリーンのストローが奥へ一直線に伸びる。丸く歪んだカップの開口部の向こうに、女性の顔が中央に大きく収まる。
+
+人物・表情：
+自然で現実感のある若い女性。黒髪に近いダークブラウンの髪を高めのお団子にまとめ、薄い前髪と顔まわりの後れ毛が日差しで細く光っている。透明感のあるナチュラルメイク、淡いピンクの頬、つやのあるリップ。目を大きく開いてカメラをまっすぐ見つめ、唇を小さく丸めてストローをくわえている。少し驚いたような、可愛らしく無邪気な表情。
+
+服装・ポーズ：
+白いレース素材のブラウス。首元と肩まわりに細かなフリルがあり、夏らしく軽い質感。人物はカップの向こう側に顔を近づけ、両肩は下部に少しだけ見える。ストローは人物の口元に自然に接触し、奥から手前の赤い氷へ向かって強い奥行きを作る。
+
+背景・光：
+背景は晴れた夏の日の古い商店街。木造風の店先、かき氷屋の暖簾、苺柄の看板、白い小さな旗、街路樹が見える。文字はすべてぼかされた読めない装飾として扱う。左上から強い太陽光が入り、透明カップの水滴、カップ縁、氷、赤い果肉に細かな反射とハイライトが出る。影は右下へ落ち、白いクリームの残りがカップ内側にリング状についている。
+
+構図・カメラ：
+カメラはカップの底付近、赤い氷のすぐ上に置いたような極端なローアングル。フィッシュアイレンズでカップの円形リムが大きく湾曲し、周囲の商店街も軽く歪む。画面下45％は赤い氷と果肉の前ボケ、中央はストローと女性の顔、上部は青空とカップの透明な縁。ピントは女性の目と口元、手前の氷はきらめく浅いボケ。
+
+質感・スタイル：
+プロ用カメラで撮影した夏の広告写真風。透明プラスチックの屈折、水滴の粒、氷の冷たさ、いちご果肉の瑞々しさを高精細に表現。青空、赤い氷、グリーンのストロー、白いブラウスの色の対比を鮮やかにする。肌は自然な質感を残し、過度な美肌補正はしない。明るくポップで、少しユーモラスな日本の夏スイーツ写真。
+
+ネガティブ：
+実在ブランドロゴ、読める文字、商標の再現、不自然な顔、不自然な視線、歯や唇の崩れ、ストローとの接触不良、余分な指、欠けた指、手足の融合、氷の浮遊、不自然な重力、誤った遠近法、光源と矛盾する影、文字化け、透かし、過度な美肌補正、プラスチックのような肌。
 ```
 
 [← 返回 README](../README_zh-CN.md)

@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2-prompts"><img src="assets/banner.jpg" alt="Awesome GPT Image 2 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-1133_cases-111111)](README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-1206_cases-111111)](README_ko.md#menu)
 [![Try GPT Image 2 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2-on_APIKO-4F46E5)](https://apiko.app/ko/models/gpt-image-2?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2-prompts&utm_content=model_try)
 [![GPT Image 2 API docs](https://img.shields.io/badge/GPT_Image_2-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2/gpt-image-2-image-generation?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2-prompts&utm_content=docs)
 
@@ -19,7 +19,7 @@
 <a id="introduction"></a>
 ## 🌟 소개
 
-**GPT Image 2 프롬프트 1133개를 결과 이미지와 함께 무료로 복사해 쓰세요. 광고, 캐릭터, 이커머스, 포스터, UI를 담았습니다.**
+**GPT Image 2 프롬프트 1206개를 결과 이미지와 함께 무료로 복사해 쓰세요. 광고, 캐릭터, 이커머스, 포스터, UI를 담았습니다.**
 
 결과 이미지가 붙은 GPT Image 2 프롬프트를 일곱 가지 분류로 모았습니다. 복사하거나 모델 페이지로 바로 보내 보세요.
 
@@ -84,12 +84,12 @@ done
 ## 📑 목차
 
 - [⭐ 추천](#featured) (6)
-- [📣 광고](prompts/ad-creative_ko.md) (115) — 캠페인 포스터, 제품 광고, 브랜드 보드. 헤드라인과 슬로건, 가격 문구까지 프롬프트에 적습니다.
-- [🧩 캐릭터](prompts/character_ko.md) (52) — 캐릭터 시트, 게임 키 아트, 애니 카드. 포즈와 컷이 달라도 하나의 디자인을 유지합니다.
-- [🛍️ 이커머스](prompts/ecommerce_ko.md) (39) — 상품 메인 이미지, 스튜디오 컷, 상세 인포그래픽과 같은 제품의 광고 스토리보드입니다.
-- [📷 인물](prompts/portrait_ko.md) (305) — 에디토리얼 컷, 셀카, 필름 감성, 아이돌 그리드, 애니 프로필. 대부분 카메라나 조명 스타일을 지정합니다.
-- [🪧 포스터](prompts/poster_ko.md) (401) — 여행, 영화, 음식, 별자리 포스터와 인포그래픽, 콜라주. 레이아웃과 글자가 곧 디자인입니다.
-- [🖥️ UI](prompts/ui_ko.md) (142) — 화면 캡처, 브랜드 보드, 스토리보드, 인포그래픽. 이름 붙인 패널을 이어 붙여 구성합니다.
+- [📣 광고](prompts/ad-creative_ko.md) (129) — 캠페인 포스터, 제품 광고, 브랜드 보드. 헤드라인과 슬로건, 가격 문구까지 프롬프트에 적습니다.
+- [🧩 캐릭터](prompts/character_ko.md) (58) — 캐릭터 시트, 게임 키 아트, 애니 카드. 포즈와 컷이 달라도 하나의 디자인을 유지합니다.
+- [🛍️ 이커머스](prompts/ecommerce_ko.md) (40) — 상품 메인 이미지, 스튜디오 컷, 상세 인포그래픽과 같은 제품의 광고 스토리보드입니다.
+- [📷 인물](prompts/portrait_ko.md) (317) — 에디토리얼 컷, 셀카, 필름 감성, 아이돌 그리드, 애니 프로필. 대부분 카메라나 조명 스타일을 지정합니다.
+- [🪧 포스터](prompts/poster_ko.md) (422) — 여행, 영화, 음식, 별자리 포스터와 인포그래픽, 콜라주. 레이아웃과 글자가 곧 디자인입니다.
+- [🖥️ UI](prompts/ui_ko.md) (161) — 화면 캡처, 브랜드 보드, 스토리보드, 인포그래픽. 이름 붙인 패널을 이어 붙여 구성합니다.
 - [🆚 비교 테스트](prompts/comparison_ko.md) (79) — 나란히 비교한 프롬프트 테스트와 디테일 쇼케이스, 스토리보드 시트, 화면 모사를 모았습니다.
 - [❓ 자주 묻는 질문](#faq)
 - [🔗 관련 링크](#related)
@@ -124,7 +124,7 @@ A hyper-detailed cinematic isometric miniature city model of {argument name="lan
 ```
 
 <a id="poster-95"></a>
-### 597. 두 세기를 넘나드는 뉴욕 시네마틱 포스터
+### 630. 두 세기를 넘나드는 뉴욕 시네마틱 포스터
 
 작성자 [@Shinning1010](https://x.com/Shinning1010) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-95#poster-95)** · [원본 게시물](https://x.com/Shinning1010/status/2049460661109879022)
 
@@ -137,7 +137,7 @@ Create a cinematic 3:4 vertical poster of New York City that feels truly epic an
 ```
 
 <a id="poster-176"></a>
-### 675. 고대 문명 미니어처 디오라마
+### 708. 고대 문명 미니어처 디오라마
 
 작성자 [@Naiknelofar788](https://x.com/Naiknelofar788) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-176#poster-176)** · [원본 게시물](https://x.com/Naiknelofar788/status/2054221110372405534)
 
@@ -152,7 +152,7 @@ Soft cinematic lighting with warm natural sunlight from a nearby window, shallow
 ```
 
 <a id="ui-73"></a>
-### 970. 박물관식 분해 조립도
+### 1024. 박물관식 분해 조립도
 
 작성자 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ui-73#ui-73)** · [원본 게시물](https://x.com/Gdgtify/status/2052498708521259162)
 
@@ -165,7 +165,7 @@ Soft cinematic lighting with warm natural sunlight from a nearby window, shallow
 ```
 
 <a id="character-16"></a>
-### 130. 스타일화 3D 스케이터 캐릭터
+### 144. 스타일화 3D 스케이터 캐릭터
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-16#character-16)** · [원본 게시물](https://x.com/iamaiistudio/status/2062038112398954712)
 
@@ -202,12 +202,12 @@ Add stickers, embroidered patches, smiley pins, doodles, skate-culture details, 
 Aspect ratio: 4:5 vertical.
 ```
 
-- **[📣 광고 전체 115개 보기](prompts/ad-creative_ko.md)**
-- **[🧩 캐릭터 전체 52개 보기](prompts/character_ko.md)**
-- **[🛍️ 이커머스 전체 39개 보기](prompts/ecommerce_ko.md)**
-- **[📷 인물 전체 305개 보기](prompts/portrait_ko.md)**
-- **[🪧 포스터 전체 401개 보기](prompts/poster_ko.md)**
-- **[🖥️ UI 전체 142개 보기](prompts/ui_ko.md)**
+- **[📣 광고 전체 129개 보기](prompts/ad-creative_ko.md)**
+- **[🧩 캐릭터 전체 58개 보기](prompts/character_ko.md)**
+- **[🛍️ 이커머스 전체 40개 보기](prompts/ecommerce_ko.md)**
+- **[📷 인물 전체 317개 보기](prompts/portrait_ko.md)**
+- **[🪧 포스터 전체 422개 보기](prompts/poster_ko.md)**
+- **[🖥️ UI 전체 161개 보기](prompts/ui_ko.md)**
 - **[🆚 비교 테스트 전체 79개 보기](prompts/comparison_ko.md)**
 
 <a id="faq"></a>
@@ -290,6 +290,7 @@ POST /v1/uploads/images로 이미지를 올린 뒤 돌려받은 공개 HTTPS 주
 
 **다른 프롬프트 모음**
 
+- [Awesome Kling 4.5 Prompts](https://github.com/tong0619453646-dev/awesome-kling-4.5-prompts/blob/main/README_ko.md)
 - [Awesome HappyWan Prompts](https://github.com/tong0619453646-dev/awesome-happywan-prompts/blob/main/README_ko.md)
 - [Awesome Seedance 2.5 Prompts](https://github.com/tong0619453646-dev/awesome-seedance-2.5-prompts/blob/main/README_ko.md)
 - [Awesome Seedance 2.0 Prompts](https://github.com/tong0619453646-dev/awesome-seedance-2.0-prompts/blob/main/README_ko.md)

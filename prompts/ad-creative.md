@@ -3,7 +3,7 @@
 <a href="https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-1133_cases-111111)](../README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-1206_cases-111111)](../README.md#menu)
 [![Try GPT Image 2 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2-on_APIKO-4F46E5)](https://apiko.app/models/gpt-image-2?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2-prompts&utm_content=model_try)
 [![GPT Image 2 API docs](https://img.shields.io/badge/GPT_Image_2-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2/gpt-image-2-image-generation?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 📣 Ads · Awesome GPT Image 2 Prompts
 
-[← Back to the README](../README.md) · 115 cases on this page. The prompts are not translated.
+[← Back to the README](../README.md) · 129 cases on this page. The prompts are not translated.
 
 > Campaign posters, product ads and brand boards, with the headline, tagline and price text written into the prompt.
 
@@ -135,6 +135,20 @@
 - [Warm Burgundy Studio Portrait With Amber Sunglasses](#ad-creative-118)
 - [Product Photo With Technical Blueprint Overlay](#ad-creative-119)
 - [Dark Moody Luxury Beauty Close-Up Portrait](#ad-creative-120)
+- [Volumetric Light Rays & Fog Scene](#ad-creative-122)
+- [Travel Souvenir Landscape Enamel Pin](#ad-creative-124)
+- [Low-Key Monochrome Men's Editorial Portrait](#ad-creative-125)
+- [2D Children's Storybook Character Portrait](#ad-creative-126)
+- [Quirky Hand-Drawn Ink Doodle Portrait](#ad-creative-127)
+- [Overhead Sunlit Garden Couple Portrait](#ad-creative-128)
+- [Italian Dolce Vita Retro Kitchen Portrait](#ad-creative-130)
+- [Backlit Warehouse Black Leather Editorial](#ad-creative-131)
+- [Golden-Hour Sunlit Window Knitwear Portrait](#ad-creative-132)
+- [Moonlit Rome Cafe Cross-Processed Editorial](#ad-creative-133)
+- [Candid European Street-Style Leather Jacket Shot](#ad-creative-134)
+- [Cobalt-Blue Architectural Pop-Art Summer Editorial](#ad-creative-136)
+- [Victorian Mansion Sailor-Uniform Film Editorial](#ad-creative-137)
+- [Spring Cherry Blossom Over-the-Shoulder Portrait](#ad-creative-138)
 
 <a id="ad-creative-01"></a>
 ### 1. 4-Panel Japanese Digital Ad Banner Grid
@@ -3128,6 +3142,589 @@ Preserves exact facial identity in an 85mm close-up beauty shot with sleek hair 
 Use the uploaded reference image as the strict identity reference. Preserve the girl’s facial identity exactly as shown in the reference image. Do not alter her facial structure, facial proportions, eye shape, nose, lips, jawline, skin tone, expression, or any defining facial features. She must be instantly recognizable as the same person from the reference. Keep her hairstyle, hair color, and overall facial characteristics consistent with the reference unless explicitly changed below.
 
 Create an ultra-realistic close-up beauty portrait of the same girl from the reference. She has long, sleek black hair gracefully framing her face while she partially hides behind her shoulder, creating a natural, elegant pose. She makes intense eye contact with the camera, conveying quiet confidence and sophistication. Her makeup is refined and editorial, featuring softly defined brows matching the reference, subtle winged eyeliner, naturally long eyelashes, delicate soft pink blush, luminous glowing skin with realistic pores, and naturally glossy lips. She wears a minimal outfit with a thin shoulder strap to keep the focus on her face. The lighting is soft and cinematic with warm tones, set against a dark, moody background with a shallow depth of field. Captured as high-end editorial fashion photography using an 85mm lens, featuring ultra-realistic skin texture, subtle film grain, exceptional facial detail, and an authentic luxury beauty campaign aesthetic in 8K resolution.
+```
+
+<a id="ad-creative-122"></a>
+### 116. Volumetric Light Rays & Fog Scene
+
+by [@azed_ai](https://x.com/azed_ai) · 3:2 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-122#ad-creative-122)** · [Original post](https://x.com/azed_ai/status/2074086236906725393)
+
+A cinematic scene template enveloping any subject in dense atmospheric fog, volumetric light beams, and glowing warm particles.
+
+<a href="https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-122#ad-creative-122"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/ad-creative-122.webp" width="480" alt="Volumetric Light Rays &amp; Fog Scene – GPT Image 2"></a>
+
+**Prompt:**
+
+```text
+A cinematic rendering of the [subject] shrouded in volumetric light rays, with dense fog breaking the scene into atmospheric layers. Warm backlights and glowing particles enhance the mood and mystery
+
+Try it and share your art ✨
+```
+
+<a id="ad-creative-124"></a>
+### 117. Travel Souvenir Landscape Enamel Pin
+
+by [@Emmma___0](https://x.com/Emmma___0) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-124#ad-creative-124)** · [Original post](https://x.com/Emmma___0/status/2093194689222705645)
+
+Transforms a reference travel photo into a glossy gold-outlined enamel pin badge centered on dark navy linen, preserving landscape scale.
+
+<a href="https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-124#ad-creative-124"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/ad-creative-124.webp" width="320" alt="Travel Souvenir Landscape Enamel Pin – GPT Image 2"></a>
+
+**Prompt:**
+
+```text
+Turn the reference photo into a travel souvenir enamel pin badge. Compose it as a SCENE, not a single isolated object.
+
+Subject hierarchy: the defining landscape, terrain or landmark of the photo forms the main body of the badge and occupies most of its area. If a person appears prominently in the photo, keep them in the badge as a small, simplified figure at true relative scale within that landscape — the person is an accent, the landscape is the subject.Preserve the original spatial relationship and scale between the figure and the surroundings.
+
+How to render the person: flat enamel color blocks matching their real clothing and hair color from the photo. The face is a smooth plain area of light skin-tone enamel with no drawn facial features — do NOT render the person as a dark or black silhouette, and do NOT black out the face or head. Skin reads as a warm light enamel color, clearly lighter than the clothing.Styling: thin polished gold outline around the silhouette and along every internal divider, glossy enamel color fill, gentle even lighting with only a soft sheen on the gold lines, very subtle drop shadow. Outer contour follows the scene's own shape, not a plain rectangle.
+
+Background: flat dark navy coarse linen texture. Badge centered, filling about 60% of the frame.Avoid: black silhouette figure, blacked-out face, dark featureless head, portrait close-up, detailed facial features, person dominating the badge, cropping out the landscape, three-quarter angle, macro product photography, heavy specular glare, cartoon, realistic scene, text, watermark.
+```
+
+<a id="ad-creative-125"></a>
+### 118. Low-Key Monochrome Men's Editorial Portrait
+
+by [@kingofdairyque](https://x.com/kingofdairyque) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-125#ad-creative-125)** · [Original post](https://x.com/kingofdairyque/status/2075226498416431473)
+
+A dramatic black-and-white men's fashion portrait transferring a target face into a brooding low-key side-profile studio pose.
+
+<a href="https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-125#ad-creative-125"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/ad-creative-125.webp" width="320" alt="Low-Key Monochrome Men's Editorial Portrait – GPT Image 2"></a>
+
+> 📎 Upload your own reference image for this one.
+
+**Prompt:**
+
+```text
+Photorealistic, hyperrealistic black-and-white men’s fashion editorial portrait using the uploaded dramatic B&W side portrait as the exact, non-negotiable reference for: vertical framing, medium close-up crop (upper torso to slightly above hair),three-quarter side profile facing frame-right, camera height slightly below/level with face, head inclination downward toward the raised hand, hand-to-face gesture, wristwatch placement in the lower-left central area, torso direction, shoulder placement, negative space, dark studio background, lens perspective, depth of field, grain, contrast curve, shadow density, highlight intensity, and cinematic mood.
+
+Replace ONLY the original subject with the person from the uploaded target character reference image, preserving the target’s identity with maximum facial/anatomical accuracy (head shape, facial proportions, hairstyle/hairline/texture, brows, eyes, nose profile, lips, cheekbones, jaw/chin, ears, skin tone, facial hair if present, neck/shoulders, hand proportions, natural build). Do not merge identities.
+
+Maintain serious, introspective expression: eyes down, subtle brow contraction, neutral lips.
+
+Dark long-sleeved knitwear with visible woven texture and minimal silhouette. Understated elegant analog wristwatch, round face, dark/neutral strap.
+
+Low-key studio lighting: hard-to-medium key from high frame-left, angled downward, sculpted highlights and deep shadows, minimal fill. 85–105mm lens, f/2.8–f/4, compressed perspective, shallow DOF, sharp focus on illuminated eye area, nose bridge, hand, watch; rear shoulder/background softly blurred.
+
+Preserve dominant black tonal mass on frame-right and softer mid-gray illumination on frame-left. 8K resolution, ultra high definition, highly detailed, sharp focus, professional photography, masterful composition, matte monochrome finish, fine analog grain; no text, logos, extra jewelry, background objects, direct eye contact, smile, pose changes, brightened shadows, overexposure, artificial sharpening.
+```
+
+<a id="ad-creative-126"></a>
+### 119. 2D Children's Storybook Character Portrait
+
+by [@Sairah_0](https://x.com/Sairah_0) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-126#ad-creative-126)** · [Original post](https://x.com/Sairah_0/status/2090321208441262454)
+
+Transforms an uploaded portrait into a charming gouache-and-crayon 2D picture-book character while faithfully keeping hair and outfit.
+
+<a href="https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-126#ad-creative-126"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/ad-creative-126.webp" width="480" alt="2D Children's Storybook Character Portrait – GPT Image 2"></a>
+
+> 📎 Upload your own reference image for this one.
+
+**Prompt:**
+
+```text
+Use the single uploaded photo as the only visual reference. Transform the person into an adorable hand-drawn 2D children’s storybook character, while keeping their identity immediately recognizable.
+
+Preserve exactly from the photo:
+- Facial features and skin tone
+- Real hairstyle, length, texture, and color
+- Exact clothing, colors, patterns, and layering
+- Glasses, jewelry, headwear, bags, and all visible accessories
+
+Do not invent or copy hairstyles, outfits, accessories, braids, pigtails, bows, bonnets, or headscarves from any reference artwork.
+
+### Character
+Use an oversized rounded head, tiny compact body, short arms, narrow shoulders, soft rounded silhouette, and cute childlike proportions. Keep the head visually dominant. Avoid realistic anatomy.
+
+### Face
+Simplify into tiny dot/oval eyes, minimal nose, tiny smiling mouth, rounded cheeks, and soft peach/pink blush. Keep recognizable facial characteristics. No realistic eyes, detailed lips, anime features, glossy 3D rendering, or heavy shading.
+
+### Hair & Clothing
+Recreate the exact hairstyle and outfit from the uploaded photo, simplified into chunky hand-drawn shapes. Preserve important colors, patterns, jewelry, glasses, and other recognizable details.
+
+### Style
+Handmade 2D picture-book aesthetic using soft gouache, wax crayon, colored pencil, and dry pastel. Use slightly irregular dark-brown linework, subtle paper grain, uneven pigment, soft brush marks, and imperfect painted edges. Avoid clean vector art, CGI, anime, or photorealism.
+
+### Composition
+Square 1:1 portrait, chest/waist-up, centered and facing mostly forward, with balanced negative space. Use a relaxed, charming pose.
+
+### Background
+Simple warm mustard, butter yellow, ochre, or cream background with subtle paper texture. No scenery, objects, text, borders, or distractions.
+
+Final feeling: the same person lovingly redrawn as an extremely cute, warm, wholesome, nostalgic, handcrafted children’s-book character—same identity, same hair, same clothes, same accessories, completely simplified and adorable.
+```
+
+<a id="ad-creative-127"></a>
+### 120. Quirky Hand-Drawn Ink Doodle Portrait
+
+by [@Sairah_0](https://x.com/Sairah_0) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-127#ad-creative-127)** · [Original post](https://x.com/Sairah_0/status/2092473965927334071)
+
+Turns a reference photo into a minimalist notebook-style ink and pencil doodle character with loose sketch lines and soft blush.
+
+<a href="https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-127#ad-creative-127"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/ad-creative-127.webp" width="480" alt="Quirky Hand-Drawn Ink Doodle Portrait – GPT Image 2"></a>
+
+> 📎 Upload your own reference image for this one.
+
+**Prompt:**
+
+```text
+Transform the subject from the reference image into a cute, quirky hand-drawn doodle illustration.
+
+Use a minimalist children’s storybook / fashion sketch aesthetic with loose, imperfect black ink lines, visible scribbly pencil strokes, subtle cross-hatching, and a charming handmade feel. Keep the character’s recognizable facial features, hairstyle, face shape, clothing, accessories, and overall identity from the reference while simplifying them into a cute illustrated character.
+
+Character design:
+- Oversized head and small simplified body
+- Simple dot-like eyes and tiny minimal mouth
+- Soft rounded facial features
+- Slight rosy pink blush on the cheeks
+- Messy, expressive hand-drawn hair with many loose sketch lines
+- Slightly exaggerated, playful proportions
+- Natural, relaxed pose with a whimsical fashion-illustration feel
+
+Art style:
+- Black-and-white pencil/ink doodle drawing
+- Rough, imperfect sketch lines rather than clean digital outlines
+- Dense scribbled hair and clothing details
+- Light hand-colored accents
+- Subtle watercolor/crayon-like coloring
+- Minimal shading
+- White or off-white clean background
+- Lots of negative space
+- Cute, innocent, playful, cozy aesthetic
+- Looks like an original handmade notebook/fashion doodle illustration
+
+Preserve the important details of the reference image while converting everything into this consistent doodle-art style. The final image should feel hand-sketched, slightly imperfect, adorable, expressive, and effortlessly stylish, not like polished vector art or 3D cartoon art.
+```
+
+<a id="ad-creative-128"></a>
+### 121. Overhead Sunlit Garden Couple Portrait
+
+by [@auqibhabib](https://x.com/auqibhabib) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-128#ad-creative-128)** · [Original post](https://x.com/auqibhabib/status/2075118943509889318)
+
+A romantic vertical top-down portrait of a couple lying head-to-head on lush summer grass holding hands under dappled tree light.
+
+<a href="https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-128#ad-creative-128"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/ad-creative-128.webp" width="320" alt="Overhead Sunlit Garden Couple Portrait – GPT Image 2"></a>
+
+**Prompt:**
+
+```text
+> Ultra-realistic lifestyle couple portrait captured from a perfectly vertical top-down overhead perspective. A handsome young man (Face given in refrance image 1) and a beautiful young woman (FACE GIVEN IN REFRANCE IMAGE 2 ) are lying closely together on lush, vibrant green grass in a peaceful garden during a warm summer afternoon. Their heads gently touch while they hold hands naturally with intertwined fingers, creating an intimate and romantic moment.
+
+The woman has soft medium-length wavy chestnut-brown hair spread naturally on the grass, flawless fair skin, delicate facial features, warm brown eyes, a genuine bright smile, elegant gold drop earrings, wearing a fitted deep red sleeveless camisole and dark denim jeans. One hand rests naturally on her waist while the other holds her partner's hand.
+
+The man has thick textured black hair with natural volume, light stubble, sharp masculine facial features, expressive brown eyes, and a subtle relaxed smile. He wears a fitted black crew-neck t-shirt and lies upside down relative to the camera, with one arm extended above his head and the other reaching toward the woman while holding her hand.
+
+Soft natural sunlight filters through nearby tree branches, creating beautiful dappled leaf shadows across their faces, clothing, and the surrounding grass. Out-of-focus flowers, leaves, and branches frame the foreground, producing dreamy depth and a cinematic composition. Rich green grass texture, realistic skin pores, natural hair strands, subtle fabric folds, authentic lighting, shallow depth of field, creamy bokeh, peaceful romantic atmosphere, editorial lifestyle photography, premium fashion campaign aesthetic.
+
+Camera: Full-frame DSLR, 50mm lens, f/2.2, ISO 100, 1/500s, overhead drone-style composition, HDR, ultra-sharp focus on both faces, natural color grading, 8K photorealistic, highly detailed, balanced exposure, realistic skin tones, no text, no watermark, vertical 9:16 composition.
+```
+
+<a id="ad-creative-130"></a>
+### 122. Italian Dolce Vita Retro Kitchen Portrait
+
+by [@hey_am_cherry](https://x.com/hey_am_cherry) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-130#ad-creative-130)** · [Original post](https://x.com/hey_am_cherry/status/2081587013648846994)
+
+A warm Leica-style lifestyle portrait of a laughing Italian woman holding an avocado-green rotary phone in a sunlit Mediterranean kitchen.
+
+<a href="https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-130#ad-creative-130"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/ad-creative-130.webp" width="320" alt="Italian Dolce Vita Retro Kitchen Portrait – GPT Image 2"></a>
+
+**Prompt:**
+
+```text
+Create a beautiful young Italian woman with olive-fair skin, warm brown eyes, and curly dark bob hair.
+
+She wears a luxurious terracotta linen dress with embroidered sleeves, vintage pearl earrings, and a cream head scarf.
+
+She is laughing while holding an avocado green rotary telephone beside an old marble kitchen counter filled with fresh lemons, herbs, espresso cups, and handmade pasta.
+
+Background features colorful ceramic tiles, rustic wooden shelves, Mediterranean sunlight, and warm earthy tones.
+
+Luxury lifestyle editorial, Dolce Vita aesthetic, cinematic realism, Leica photography, ultra photorealistic.
+```
+
+<a id="ad-creative-131"></a>
+### 123. Backlit Warehouse Black Leather Editorial
+
+by [@ChillaiKalan__](https://x.com/ChillaiKalan__) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-131#ad-creative-131)** · [Original post](https://x.com/ChillaiKalan__/status/2073804504571761056)
+
+A golden-hour industrial warehouse portrait of a reference subject in an oversized black leather biker jacket framed by warm rim light.
+
+<a href="https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-131#ad-creative-131"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/ad-creative-131.webp" width="320" alt="Backlit Warehouse Black Leather Editorial – GPT Image 2"></a>
+
+> 📎 Upload your own reference image for this one.
+
+**Prompt:**
+
+```text
+Use the exact person from the reference image.
+
+Preserve the exact facial identity, facial structure, eye color, skin texture, facial proportions, natural asymmetry and all unique facial characteristics.
+
+Maintain complete identity consistency.
+
+UNIVERSAL VARIABLE
+
+The following elements adapt automatically to the loaded reference image:
+
+• Person / Identity
+• Hair color
+LOCKED HAIRSTYLE
+
+Maintain the exact hairstyle shown in the original composition.
+
+Long hair worn completely loose.
+
+Natural center part with a softly irregular separation.
+
+Natural volume concentrated through the lengths.
+
+One front section falls freely across one eye.
+
+Soft editorial movement.
+
+Fine flyaways remain visible where illuminated by the backlight.
+
+Do not alter the hairstyle.
+
+Only the hair color adapts according to the reference image.
+
+━━━━━━━━━━━━━━━━━━━
+SCENE
+━━━━━━━━━━━━━━━━━━━
+
+Abandoned industrial warehouse.
+
+Large weathered steel columns.
+
+Warm concrete floor.
+
+Tall industrial windows.
+
+Sunlight enters through the windows from behind the subject.
+
+Large architectural depth.
+
+Minimal surroundings.
+
+No furniture.
+
+No decorative props.
+
+Quiet luxury meets industrial editorial photography.
+
+━━━━━━━━━━━━━━━━━━━
+POSE
+━━━━━━━━━━━━━━━━━━━
+
+Recreate the pose as precisely as possible.
+
+The subject stands naturally with relaxed posture.
+
+Body turned approximately 30 degrees away from the camera.
+
+Head turned back toward the camera.
+
+Direct eye contact.
+
+One hand rests casually inside the jacket pocket.
+
+The opposite arm hangs naturally beside the body beneath the jacket.
+
+Shoulders relaxed.
+
+Weight rests primarily on one leg.
+
+Expression remains calm, quietly confident and emotionally restrained.
+
+Lips remain naturally relaxed.
+
+No smile.
+
+━━━━━━━━━━━━━━━━━━━
+OUTFIT
+━━━━━━━━━━━━━━━━━━━
+
+Maintain exactly the same outfit.
+
+Oversized black leather biker jacket.
+
+Minimal fitted black top underneath.
+
+Slim black leather trousers.
+
+Matte black leather finish with natural creases.
+
+No visible jewelry.
+
+Minimal styling.
+
+━━━━━━━━━━━━━━━━━━━
+CAMERA
+━━━━━━━━━━━━━━━━━━━
+
+Vertical 4:5 composition.
+
+85mm lens.
+
+Medium portrait.
+
+Camera positioned at chest height.
+
+Subject positioned slightly right of center.
+
+A blurred industrial column occupies the left foreground, naturally framing the composition.
+
+Shallow depth of field.
+
+Industrial architecture softly fades into the background.
+
+━━━━━━━━━━━━━━━━━━━
+LIGHTING
+━━━━━━━━━━━━━━━━━━━
+
+Warm late-afternoon sunlight enters from behind the subject.
+
+Strong golden backlight outlines the hair, shoulders and leather jacket.
+
+Soft reflected light gently illuminates the face.
+
+Natural rim light remains prominent around the silhouette.
+
+Long soft shadows.
+
+Subtle atmospheric haze enhances the depth of the light.
+
+No flash.
+
+No secondary light sources.
+
+━━━━━━━━━━━━━━━━━━━
+COLOR GRADING
+━━━━━━━━━━━━━━━━━━━
+
+Warm cinematic editorial grading.
+
+Golden amber highlights.
+
+Rich neutral browns.
+
+Deep charcoal blacks.
+
+Soft matte finish.
+
+Fine analogue-inspired tonal separation.
+
+Natural skin rendering.
+
+Subtle filmic contrast.
+
+Ultra-realistic DSLR RAW.
+
+No HDR.
+
+No artificial sharpening.
+
+Natural skin texture preserved.
+
+━━━━━━━━━━━━━━━━━━━
+OPTICAL CHARACTERISTICS
+━━━━━━━━━━━━━━━━━━━
+
+Authentic natural backlighting.
+
+Soft atmospheric haze.
+
+Subtle optical bloom around the brightest highlights.
+
+Natural depth compression from the telephoto lens.
+
+No digital glow effects.
+
+No artificial overlays.
+```
+
+<a id="ad-creative-132"></a>
+### 124. Golden-Hour Sunlit Window Knitwear Portrait
+
+by [@Aqsahere_](https://x.com/Aqsahere_) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-132#ad-creative-132)** · [Original post](https://x.com/Aqsahere_/status/2075778756128407802)
+
+A serene Scandinavian-style indoor portrait of a young woman in an oversized cream knit sweater bathed in warm golden morning window light.
+
+<a href="https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-132#ad-creative-132"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/ad-creative-132.webp" width="320" alt="Golden-Hour Sunlit Window Knitwear Portrait – GPT Image 2"></a>
+
+**Prompt:**
+
+```text
+Dreamy sunlit portrait of a young woman with long soft light-brown hair, delicate facial features, fair luminous skin, natural rosy lips, and expressive hazel-green eyes. Wearing an oversized cream-white knitted sweater, sitting beside a large window with warm golden morning sunlight streaming through. Soft shadows from the window frame fall across her face and clothing, creating a cozy and intimate atmosphere. Gentle wind slightly tousling her hair, relaxed pose with one hand resting near her face, minimal makeup, natural beauty, Scandinavian-inspired aesthetic, soft pastel tones, shallow depth of field, creamy bokeh, cinematic lighting, ultra-realistic skin texture, editorial fashion photography, emotional storytelling, serene and elegant mood, photorealistic, masterpiece quality, 8K HDR, 85mm lens, f/1.4.
+Enhanced Cinematic Version:
+Golden-hour indoor portrait, beautiful young woman bathed in warm sunlight, sitting peacefully near a sunlit window, long flowing light-brown hair glowing with backlight, oversized cozy knit sweater, soft freckles, radiant skin, dreamy gaze toward the camera, delicate facial symmetry, warm ivory and beige tones, luxury lifestyle photography, airy atmosphere, natural light masterpiece, cinematic depth, soft highlights, premium fashion editorial, Vogue-style portrait, ultra-detailed eyes, realistic textures, high-end photography, shallow depth of field, warm glow, photorealistic, 8K.
+Negative Prompt:
+low quality, blurry, overexposed highlights, underexposed shadows, bad anatomy, distorted face, extra fingers, extra limbs, asymmetrical eyes, plastic skin, heavy makeup, oversaturated colors, noise, grain, watermark, text, logo, motion blur, CGI, cartoon, anime, unrealistic proportions, low resolution, artifacts.
+Style Keywords:
+golden hour, cozy aesthetic, soft sunlight, dreamy portrait, warm glow, cream sweater, editorial photography, Scandinavian minimalism, airy atmosphere, natural beauty, cinematic realism, luxury lifestyle
+```
+
+<a id="ad-creative-133"></a>
+### 125. Moonlit Rome Cafe Cross-Processed Editorial
+
+by [@VIBEQUIRKLABS](https://x.com/VIBEQUIRKLABS) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-133#ad-creative-133)** · [Original post](https://x.com/VIBEQUIRKLABS/status/2073789791204983122)
+
+A bold nocturnal fashion film still of a woman in transparent glasses and a leopard corset crouched on a moonlit Rome cafe terrace with cyan tones.
+
+<a href="https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-133#ad-creative-133"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/ad-creative-133.webp" width="480" alt="Moonlit Rome Cafe Cross-Processed Editorial – GPT Image 2"></a>
+
+**Prompt:**
+
+```text
+A stunning mid-20s Japanese or Korean woman with clear transparent thin-frame glasses, wearing a leopard-pattern strapless corset top, squatting beside with forward-leaning squatting arrangement, upper body angled toward the knees, grounded center of weight; head turned over one shoulder toward the camera, in Rome cafe terrace edge, outdoor chairs, under moonlit night environment with mixed warm and cool subject lighting, captured as an editorial film still with Inspired by Guy Bourdin, bold narrative fashion image language, neon cross-processed rendering, cyan-shifted cool tones.
+```
+
+<a id="ad-creative-134"></a>
+### 126. Candid European Street-Style Leather Jacket Shot
+
+by [@Sairah_0](https://x.com/Sairah_0) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-134#ad-creative-134)** · [Original post](https://x.com/Sairah_0/status/2106623836745826647)
+
+A natural smartphone-style street-fashion photograph of a woman in a black leather jacket, blue shirt, and wide-leg trousers on a sunlit European street.
+
+<a href="https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-134#ad-creative-134"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/ad-creative-134.webp" width="320" alt="Candid European Street-Style Leather Jacket Shot – GPT Image 2"></a>
+
+**Prompt:**
+
+```text
+Create a photorealistic high-fashion street-style photograph of a stylish young woman standing casually on a modern European city street. She wears a black leather jacket over a fitted blue button-up shirt, high-waisted wide-leg black trousers, a black belt, black loafers, and carries a large black tote bag. Add sleek black rectangular sunglasses and minimal elegant jewelry.
+
+She has a relaxed, confident posture with one hand in her trouser pocket, captured naturally as if photographed during a casual city walk. Full-body composition, subject centered, realistic proportions and natural body anatomy.
+
+The environment features modern urban architecture, glass-and-concrete buildings, parked cars, leafy street trees, brick pavement, road markings and subtle everyday city activity in the background.
+
+Natural bright daytime sunlight, realistic shadows, soft highlights, slightly warm tones, authentic reflections, subtle depth of field. The image should feel like a candid luxury fashion editorial shot taken on a modern smartphone, not a studio photograph.
+
+Ultra-realistic skin and clothing textures, realistic hair strands, natural facial details, accurate fabric and leather texture, true-to-life colors, slight smartphone camera grain, subtle HDR, 35mm-equivalent perspective, high dynamic range, editorial fashion photography, candid composition, premium Instagram aesthetic.
+
+Avoid excessive retouching, plastic skin, unrealistic body proportions, overly dramatic lighting, artificial-looking backgrounds, text, logos, watermarks, or CGI appearance.
+```
+
+<a id="ad-creative-136"></a>
+### 127. Cobalt-Blue Architectural Pop-Art Summer Editorial
+
+by [@Wareenaa](https://x.com/Wareenaa) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-136#ad-creative-136)** · [Original post](https://x.com/Wareenaa/status/2104067633083781131)
+
+A low-angle summer fashion photograph of a purple-haired model in a cobalt suit reclining on blue geometric architecture beside a vibrant red tote.
+
+<a href="https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-136#ad-creative-136"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/ad-creative-136.webp" width="320" alt="Cobalt-Blue Architectural Pop-Art Summer Editorial – GPT Image 2"></a>
+
+> 📎 Upload your own reference image for this one.
+
+**Prompt:**
+
+```text
+Create a photorealistic high-fashion summer editorial using the uploaded reference image as the strict character reference.
+
+CHARACTER:
+Use the exact same Wareen character from the reference image. Preserve her recognizable facial features, facial structure, purple wavy bob haircut, purple bangs, freckles across the cheeks and nose, skin tone, body proportions, and overall visual identity. Do not redesign or replace the character. Only change her outfit, pose, accessories, and environment according to the scene below.
+
+POSE & COMPOSITION:
+Full-body low-angle fashion photograph of Wareen lounging horizontally across a minimalist cobalt-blue architectural ledge. She is reclining comfortably with her back supported by the structure, knees raised and legs crossed naturally. Her head is slightly tilted back while she looks upward toward the camera with a calm, confident expression.
+
+One arm rests casually beside her near the handbag, while the other arm is relaxed along the ledge. The nearest leg and white sandal are slightly closer to the camera, creating a dramatic low-angle perspective.
+
+OUTFIT:
+- Tailored bright cobalt-blue blazer worn open
+- Plain fitted white crew-neck top underneath
+- Matching high-waisted bright cobalt-blue tailored trousers
+- Relaxed but elegant wide-leg silhouette
+- Clean white casual strap sandals with chunky grey-white soles
+- Oversized retro white-framed sunglasses
+
+ACCESSORIES:
+- Structured vibrant red leather tote handbag placed beside Wareen on the blue ledge
+- Minimal jewelry
+- Keep accessories stylish and understated
+
+BACKGROUND & ENVIRONMENT:
+Surreal minimalist 3D tropical fashion setting.
+- Clear vivid blue sky
+- Stylized palm trees with blue-painted trunks
+- Green palm leaves
+- Geometric white and blue modern architectural buildings
+- Clean cobalt-blue platforms and ledges
+- Strong color-blocked architectural shapes
+- Minimal clutter
+- Luxury summer campaign atmosphere
+
+LIGHTING:
+Bright natural summer sunlight.
+Hard directional sunlight with crisp, clean shadows.
+High contrast between cobalt blue, white and red.
+Bright vibrant exposure with realistic skin highlights.
+Clear blue-sky atmosphere.
+
+CAMERA:
+Low-angle wide-lens fashion photography.
+Full-body framing.
+Dramatic perspective with the foreground sandal slightly larger due to lens perspective.
+Strong geometric composition.
+Professional luxury fashion campaign photography.
+Sharp focus on Wareen with subtle depth of field.
+
+STYLE:
+Photorealistic high-end fashion editorial.
+Pop-art inspired summer aesthetic.
+Bold blue-and-white color-block style with a contrasting red handbag.
+Clean, sophisticated, vibrant and modern.
+Premium commercial fashion photography.
+
+QUALITY:
+Ultra-realistic, high resolution, realistic skin texture, natural anatomy, realistic hands and fingers, detailed fabric textures, accurate clothing folds, realistic sunglasses and handbag materials, natural shadows, cinematic depth, professional photography.
+
+IMPORTANT:
+Maintain the exact same Wareen character identity throughout the image. Do not change her face, hairstyle, hair color, freckles, or recognizable features. No cartoon, no anime, no artificial-looking face, no distorted hands, no extra fingers, no duplicate limbs.
+```
+
+<a id="ad-creative-137"></a>
+### 128. Victorian Mansion Sailor-Uniform Film Editorial
+
+by [@VIBEQUIRKLABS](https://x.com/VIBEQUIRKLABS) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-137#ad-creative-137)** · [Original post](https://x.com/VIBEQUIRKLABS/status/2073721826664968587)
+
+An early-morning editorial film still of a woman in thin gold glasses and a Japanese sailor uniform crouched inside a decayed Victorian mansion.
+
+<a href="https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-137#ad-creative-137"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/ad-creative-137.webp" width="480" alt="Victorian Mansion Sailor-Uniform Film Editorial – GPT Image 2"></a>
+
+**Prompt:**
+
+```text
+A stunning mid-20s Japanese or Korean woman. with gold metal thin-frame glasses. wearing a short-sleeve Japanese sailor school uniform, squatting in front of a chair with raised-heel squatting arrangement, heels lightly lifted, body balanced on the balls of the feet; head angled low near a rim or support edge with cheek and jawline close to the supporting surface, in looted Victorian mansion interior, torn wallpaper, under indoor early-morning daylight environment with flat even subject lighting, captured as an editorial film still with Inspired by Leslie Kee, polished commercial portrait image language, soft-tonal Japanese portrait color grade, luminous pale highlights.
+```
+
+<a id="ad-creative-138"></a>
+### 129. Spring Cherry Blossom Over-the-Shoulder Portrait
+
+by [@SheBuildsAI_](https://x.com/SheBuildsAI_) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-138#ad-creative-138)** · [Original post](https://x.com/SheBuildsAI_/status/2092431090095149533)
+
+A dreamy 85mm editorial portrait of a woman in a flowing linen dress glancing back with a gentle smile along a sunlit cherry blossom pathway.
+
+<a href="https://apiko.app/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ad-creative-138#ad-creative-138"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/ad-creative-138.webp" width="320" alt="Spring Cherry Blossom Over-the-Shoulder Portrait – GPT Image 2"></a>
+
+**Prompt:**
+
+```text
+{
+  "title": "WHISPERS OF SPRING",
+
+  "scene": "A peaceful pathway beneath blooming cherry blossom trees during a warm spring afternoon. Pink blossoms fill the canopy overhead while delicate petals drift gracefully through the air. Soft sunlight filters through the branches, creating a dreamy and enchanting atmosphere.",
+
+  "subject": "A young woman walks away from the camera before gently turning her head over her shoulder with a soft, mysterious smile. She wears a flowing natural linen dress that moves gracefully with the breeze, highlighting her delicate facial features and effortless elegance.",
+
+  "detail": "Wind carries countless pink cherry blossom petals across the frame while warm sunlight creates glowing highlights throughout the scene. Every strand of hair moves naturally in the breeze, with ultra realistic skin texture, lifelike fabric folds, soft floral surroundings, and subtle atmospheric haze enhancing the cinematic realism.",
+
+  "atmosphere": "Elegant, peaceful, romantic, dreamy, timeless, cinematic, graceful, and enchanting.",
+
+  "lighting": "Warm spring sunlight filtering through cherry blossom branches, soft natural illumination, glowing highlights, volumetric light rays, gentle ambient shadows, and subtle atmospheric haze.",
+
+  "composition": "Cinematic editorial portrait captured with an 85mm lens, featuring the subject in a three-quarter over-the-shoulder pose. Shallow depth of field, creamy bokeh, balanced framing with flowering trees, soft leading lines, and immersive visual storytelling.",
+
+  "style": "Photorealistic, masterpiece, editorial fashion photography, analog film aesthetic, dreamy pastel color palette, ultra realistic skin texture, highly detailed, shallow depth of field, creamy bokeh, atmospheric haze, HDR, cinematic realism, 8K."
+}
 ```
 
 [← Back to the README](../README.md)

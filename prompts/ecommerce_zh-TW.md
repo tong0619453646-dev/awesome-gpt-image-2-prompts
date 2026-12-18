@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2 提示詞" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-1133_cases-111111)](../README_zh-TW.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-1206_cases-111111)](../README_zh-TW.md#menu)
 [![Try GPT Image 2 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2-on_APIKO-4F46E5)](https://apiko.app/zh-tw/models/gpt-image-2?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2-prompts&utm_content=model_try)
 [![GPT Image 2 API docs](https://img.shields.io/badge/GPT_Image_2-API_docs-111111)](https://apiko.app/zh-tw/docs/api-manual/image-series/gpt-image-2/gpt-image-2-image-generation?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 🛍️ 電商 · Awesome GPT Image 2 提示詞
 
-[← 回到 README](../README_zh-TW.md) · 本頁共 39 則。提示詞保持原文，未翻譯。
+[← 回到 README](../README_zh-TW.md) · 本頁共 40 則。提示詞保持原文，未翻譯。
 
 > 商品主圖、棚拍圖與詳情資訊圖，也有同一件商品的廣告分鏡。
 
@@ -59,9 +59,10 @@
 - [亮澤噴霧瓶與賣點標籤廣告海報](#ecommerce-38)
 - [雙欄咖啡店服飾與外帶紙袋展示](#ecommerce-39)
 - [海邊陽光礁石防曬乳極簡產品照](#ecommerce-40)
+- [薄荷綠玻璃香水瓶冷調花植電商圖](#ecommerce-41)
 
 <a id="ecommerce-01"></a>
-### 168. 琥珀奢華香水廣告
+### 188. 琥珀奢華香水廣告
 
 作者 [@Polanco_IA](https://x.com/Polanco_IA) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-01#ecommerce-01)** · [原帖](https://x.com/Polanco_IA/status/2047689647967609037)
 
@@ -74,7 +75,7 @@ A luxurious cinematic product photograph of a classic rectangular perfume bottle
 ```
 
 <a id="ecommerce-02"></a>
-### 169. 保養品棚拍
+### 189. 保養品棚拍
 
 作者 [@Strength04_X](https://x.com/Strength04_X) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-02#ecommerce-02)** · [原帖](https://x.com/Strength04_X/status/2047636636847231222)
 
@@ -87,7 +88,7 @@ A soft {argument name="bottle color" default="cream-colored"} bottle with a {arg
 ```
 
 <a id="ecommerce-03"></a>
-### 170. 熱帶柑橘汽水海報
+### 190. 熱帶柑橘汽水海報
 
 作者 [@edimakorfr](https://x.com/edimakorfr) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-03#ecommerce-03)** · [原帖](https://x.com/edimakorfr/status/2047635133466124726)
 
@@ -100,7 +101,7 @@ Create a vibrant tropical commercial poster for a citrus soda bottle, in a brigh
 ```
 
 <a id="ecommerce-04"></a>
-### 171. 工業設計展示板
+### 191. 工業設計展示板
 
 作者 [@ShamsAmin56](https://x.com/ShamsAmin56) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-04#ecommerce-04)** · [原帖](https://x.com/ShamsAmin56/status/2047627860752621647)
 
@@ -127,7 +128,7 @@ Style & Finish: Matte textures, clean silhouettes, and sharp edges. Leave design
 ```
 
 <a id="ecommerce-05"></a>
-### 172. 奢華毛裡樂福鞋生活照
+### 192. 奢華毛裡樂福鞋生活照
 
 作者 [@dynamicwangs](https://x.com/dynamicwangs) · 4:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-05#ecommerce-05)** · [原帖](https://x.com/dynamicwangs/status/2047580984342925545)
 
@@ -140,7 +141,7 @@ A warm, editorial-style lifestyle product photo shot indoors from a low close-up
 ```
 
 <a id="ecommerce-06"></a>
-### 173. 大理石梳妝台香水廣告
+### 193. 大理石梳妝台香水廣告
 
 作者 [@MiguelMaestroIA](https://x.com/MiguelMaestroIA) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-06#ecommerce-06)** · [原帖](https://x.com/MiguelMaestroIA/status/2047555836252151831)
 
@@ -153,7 +154,7 @@ A luxury e-commerce advertising photo of a premium perfume bottle on a polished 
 ```
 
 <a id="ecommerce-07"></a>
-### 174. 微縮場景保養品廣告
+### 194. 微縮場景保養品廣告
 
 作者 [@Strength04_X](https://x.com/Strength04_X) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-07#ecommerce-07)** · [原帖](https://x.com/Strength04_X/status/2048074514278563949)
 
@@ -166,7 +167,7 @@ A hyper-realistic miniature diorama product advertisement featuring an oversized
 ```
 
 <a id="ecommerce-08"></a>
-### 175. 中國傳統工藝瓷瓶
+### 195. 中國傳統工藝瓷瓶
 
 作者 [@songguoxiansen](https://x.com/songguoxiansen) · 3:2 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-08#ecommerce-08)** · [原帖](https://x.com/songguoxiansen/status/2048046906585280977)
 
@@ -181,7 +182,7 @@ A famille rose porcelain vase featuring Lady Yang Guifei enjoying flowers, with 
 ```
 
 <a id="ecommerce-09"></a>
-### 176. 高階電競主機板棚拍
+### 196. 高階電競主機板棚拍
 
 作者 [@rojassartorio](https://x.com/rojassartorio) · 4:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-09#ecommerce-09)** · [原帖](https://x.com/rojassartorio/status/2048019666816163867)
 
@@ -194,7 +195,7 @@ A high-end enthusiast ATX gaming motherboard product photo on a dark studio back
 ```
 
 <a id="ecommerce-10"></a>
-### 177. 高階穀粉廣告板
+### 197. 高階穀粉廣告板
 
 作者 [@WooGabriel76263](https://x.com/WooGabriel76263) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-10#ecommerce-10)** · [原帖](https://x.com/WooGabriel76263/status/2047988112094101770)
 
@@ -207,7 +208,7 @@ A high-end enthusiast ATX gaming motherboard product photo on a dark studio back
 ```
 
 <a id="ecommerce-11"></a>
-### 178. 耳機電商資訊圖
+### 198. 耳機電商資訊圖
 
 作者 [@SPEEDAI07](https://x.com/SPEEDAI07) · 3:2 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-11#ecommerce-11)** · [原帖](https://x.com/SPEEDAI07/status/2047981795552153860)
 
@@ -241,7 +242,7 @@ Style: Ultra-realistic, commercial product photography, 8k resolution, sharp foc
 ```
 
 <a id="ecommerce-12"></a>
-### 179. 可種植吊牌環保 T 恤廣告
+### 199. 可種植吊牌環保 T 恤廣告
 
 作者 [@Diplomeme](https://x.com/Diplomeme) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-12#ecommerce-12)** · [原帖](https://x.com/Diplomeme/status/2047957339974828092)
 
@@ -254,7 +255,7 @@ A premium eco-conscious fashion advertisement, shot as a refined editorial produ
 ```
 
 <a id="ecommerce-13"></a>
-### 180. 優雅化妝品海報
+### 200. 優雅化妝品海報
 
 作者 [@Adam38363368936](https://x.com/Adam38363368936) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-13#ecommerce-13)** · [原帖](https://x.com/Adam38363368936/status/2047917266361360682)
 
@@ -267,7 +268,7 @@ An image in a {argument name="reference style" default="similar style"}, a produ
 ```
 
 <a id="ecommerce-14"></a>
-### 181. 極簡產品廣告 PURE CRUNCH
+### 201. 極簡產品廣告 PURE CRUNCH
 
 作者 [@Strength04_X](https://x.com/Strength04_X) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-14#ecommerce-14)** · [原帖](https://x.com/Strength04_X/status/2047917220165231011)
 
@@ -290,7 +291,7 @@ Style: ultra clean, editorial minimal, high-end branding, 8K.
 ```
 
 <a id="ecommerce-15"></a>
-### 182. 粉藍洞洞鞋時尚廣告
+### 202. 粉藍洞洞鞋時尚廣告
 
 作者 [@SPEEDAI07](https://x.com/SPEEDAI07) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-15#ecommerce-15)** · [原帖](https://x.com/SPEEDAI07/status/2047907058079650035)
 
@@ -303,7 +304,7 @@ A high-end studio advertising poster for {argument name="brand name" default="cr
 ```
 
 <a id="ecommerce-16"></a>
-### 183. 9 格產品 TVC 分鏡
+### 203. 9 格產品 TVC 分鏡
 
 作者 [@Magncsans](https://x.com/Magncsans) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-16#ecommerce-16)** · [原帖](https://x.com/Magncsans/status/2047876253898903594)
 
@@ -318,7 +319,7 @@ Using the provided reference image, transform the single casual product photo in
 ```
 
 <a id="ecommerce-18"></a>
-### 184. 高階產品棚拍範本
+### 204. 高階產品棚拍範本
 
 作者 [@PrometheanAIX](https://x.com/PrometheanAIX) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-18#ecommerce-18)** · [原帖](https://x.com/PrometheanAIX/status/2049141839882522707)
 
@@ -331,7 +332,7 @@ Create a premium product studio image of a [PRODUCT] for [BRAND], designed in li
 ```
 
 <a id="ecommerce-19"></a>
-### 185. 高階美食攝影範本
+### 205. 高階美食攝影範本
 
 作者 [@PrometheanAIX](https://x.com/PrometheanAIX) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-19#ecommerce-19)** · [原帖](https://x.com/PrometheanAIX/status/2049122713722106161)
 
@@ -344,7 +345,7 @@ Create a square [ASPECT RATIO] premium food photography image of a steaming [FOO
 ```
 
 <a id="ecommerce-20"></a>
-### 186. 漢堡主圖加 9 格廣告分鏡
+### 206. 漢堡主圖加 9 格廣告分鏡
 
 作者 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-20#ecommerce-20)** · [原帖](https://x.com/Gdgtify/status/2049449869530775877)
 
@@ -359,7 +360,7 @@ Prompt 2: Create a 9-cell hybrid keyframe-to-transition storyboard sheet for a 1
 ```
 
 <a id="ecommerce-21"></a>
-### 187. 旋轉烤肉商業美食攝影組圖
+### 207. 旋轉烤肉商業美食攝影組圖
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-21#ecommerce-21)** · [原帖](https://x.com/iamaiistudio/status/2063094917774086510)
 
@@ -388,7 +389,7 @@ Global: controlled studio lighting emphasizing meat texture and char marks, shal
 ```
 
 <a id="ecommerce-22"></a>
-### 188. 3D 像素美食變身
+### 208. 3D 像素美食變身
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-22#ecommerce-22)** · [原帖](https://x.com/iamaiistudio/status/2063171137685569561)
 
@@ -403,7 +404,7 @@ Full prompt:
 ```
 
 <a id="ecommerce-23"></a>
-### 189. 古代宮殿香水廣告
+### 209. 古代宮殿香水廣告
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-23#ecommerce-23)** · [原帖](https://x.com/iamaiistudio/status/2063187221730185227)
 
@@ -420,7 +421,7 @@ Ancient Chinese palace perfume advertisement inspired by the legendary dancer Zh
 ```
 
 <a id="ecommerce-24"></a>
-### 190. 毛絨汽水罐產品圖
+### 210. 毛絨汽水罐產品圖
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-24#ecommerce-24)** · [原帖](https://x.com/iamaiistudio/status/2063261665207239055)
 
@@ -443,7 +444,7 @@ Razor-sharp focus, vivid color saturation, clean shadows, sleek commercial produ
 ```
 
 <a id="ecommerce-25"></a>
-### 191. VOLT 進球慶祝廣告
+### 211. VOLT 進球慶祝廣告
 
 作者 [@RuzainaMeer](https://x.com/RuzainaMeer) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-25#ecommerce-25)** · [原帖](https://x.com/RuzainaMeer/status/2063513621754491039)
 
@@ -462,7 +463,7 @@ A beautiful young woman in a green and white football jersey is sitting in a pac
 ```
 
 <a id="ecommerce-26"></a>
-### 192. 雷暴超跑廣告
+### 212. 雷暴超跑廣告
 
 作者 [@iamrealsnow](https://x.com/iamrealsnow) · 3:2 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-26#ecommerce-26)** · [原帖](https://x.com/iamrealsnow/status/2063649073819959502)
 
@@ -478,7 +479,7 @@ Prompt: Supercar emerging from a storm cloud, body formed entirely from blue lig
 ```
 
 <a id="ecommerce-27"></a>
-### 193. 奢華珠寶對比行銷
+### 213. 奢華珠寶對比行銷
 
 作者 [@aziz4ai](https://x.com/aziz4ai) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-27#ecommerce-27)** · [原帖](https://x.com/aziz4ai/status/2063737218003333288)
 
@@ -509,7 +510,7 @@ Avoid repeated concepts, repeated props, repeated backgrounds, flat lighting, we
 ```
 
 <a id="ecommerce-28"></a>
-### 194. 微縮品牌宇宙球鞋
+### 214. 微縮品牌宇宙球鞋
 
 作者 [@AIwithAliya](https://x.com/AIwithAliya) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-28#ecommerce-28)** · [原帖](https://x.com/AIwithAliya/status/2064034557352202253)
 
@@ -522,7 +523,7 @@ A high-performance running shoe transformed into a miniature brand universe. The
 ```
 
 <a id="ecommerce-29"></a>
-### 195. 浪漫情侶手機場景產品圖
+### 215. 浪漫情侶手機場景產品圖
 
 作者 [@hmontilla_](https://x.com/hmontilla_) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-29#ecommerce-29)** · [原帖](https://x.com/hmontilla_/status/2065072437398589669)
 
@@ -557,7 +558,7 @@ Distorted hands, extra fingers, broken anatomy, duplicated limbs, unrealistic re
 ```
 
 <a id="ecommerce-30"></a>
-### 196. 花卉精華液產品特寫
+### 216. 花卉精華液產品特寫
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-30#ecommerce-30)** · [原帖](https://x.com/iamaiistudio/status/2067413876564795743)
 
@@ -574,7 +575,7 @@ full prompt:
 ```
 
 <a id="ecommerce-31"></a>
-### 197. 冰淇淋配料標註廣告
+### 217. 冰淇淋配料標註廣告
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-31#ecommerce-31)** · [原帖](https://x.com/iamaiistudio/status/2067465624683700642)
 
@@ -695,7 +696,7 @@ full prompt:
 ```
 
 <a id="ecommerce-32"></a>
-### 198. 香辣番茄辣醬產品特寫
+### 218. 香辣番茄辣醬產品特寫
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-32#ecommerce-32)** · [原帖](https://x.com/iamaiistudio/status/2068032837610356989)
 
@@ -710,7 +711,7 @@ Overhead shot of a glass jar of spicy tomato chili chutney on a dark stone surfa
 ```
 
 <a id="ecommerce-33"></a>
-### 199. 懸浮美食攝影組圖
+### 219. 懸浮美食攝影組圖
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-33#ecommerce-33)** · [原帖](https://x.com/iamaiistudio/status/2067851560168931394)
 
@@ -725,7 +726,7 @@ A professional studio food photography series showcasing deconstructed dishes ca
 ```
 
 <a id="ecommerce-34"></a>
-### 200. VOLT Rush 柑橘爆發
+### 220. VOLT Rush 柑橘爆發
 
 作者 [@iamaiistudio](https://x.com/iamaiistudio) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-34#ecommerce-34)** · [原帖](https://x.com/iamaiistudio/status/2071742565339320451)
 
@@ -740,7 +741,7 @@ Ultra-cinematic product photography of a neon-green energy drink can labeled "VO
 ```
 
 <a id="ecommerce-35"></a>
-### 201. 極簡攝影棚手機時尚四宮格人像
+### 221. 極簡攝影棚手機時尚四宮格人像
 
 作者 [@craftian_keskin](https://x.com/craftian_keskin) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-35#ecommerce-35)** · [原帖](https://x.com/craftian_keskin/status/2048848908999135645)
 
@@ -819,7 +820,7 @@ Ultra-cinematic product photography of a neon-green energy drink can labeled "VO
 ```
 
 <a id="ecommerce-36"></a>
-### 202. 黑手套鮮切柳橙汁商業廣告海報
+### 222. 黑手套鮮切柳橙汁商業廣告海報
 
 作者 [@ZaraIrahh](https://x.com/ZaraIrahh) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-36#ecommerce-36)** · [原帖](https://x.com/ZaraIrahh/status/2047543188626264483)
 
@@ -876,7 +877,7 @@ Sharp focus, rich contrast, high dynamic range
 ```
 
 <a id="ecommerce-37"></a>
-### 203. 暗調攝影棚街頭球衣電商促銷海報
+### 223. 暗調攝影棚街頭球衣電商促銷海報
 
 作者 [@rovvmut_](https://x.com/rovvmut_) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-37#ecommerce-37)** · [原帖](https://x.com/rovvmut_/status/2048341136427950561)
 
@@ -889,7 +890,7 @@ Create a premium high-fashion streetwear promotional poster featuring a confiden
 ```
 
 <a id="ecommerce-38"></a>
-### 204. 亮澤噴霧瓶與賣點標籤廣告海報
+### 224. 亮澤噴霧瓶與賣點標籤廣告海報
 
 作者 [@j_smeaton99](https://x.com/j_smeaton99) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-38#ecommerce-38)** · [原帖](https://x.com/j_smeaton99/status/2048961423531991526)
 
@@ -902,7 +903,7 @@ A polished, high-end product photography scene showcases a confident young woman
 ```
 
 <a id="ecommerce-39"></a>
-### 205. 雙欄咖啡店服飾與外帶紙袋展示
+### 225. 雙欄咖啡店服飾與外帶紙袋展示
 
 作者 [@im_shahid7](https://x.com/im_shahid7) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-39#ecommerce-39)** · [原帖](https://x.com/im_shahid7/status/2048976229626499285)
 
@@ -921,7 +922,7 @@ Only the lower torso and hand should be visible for a stylish editorial composit
 ```
 
 <a id="ecommerce-40"></a>
-### 206. 海邊陽光礁石防曬乳極簡產品照
+### 226. 海邊陽光礁石防曬乳極簡產品照
 
 作者 [@Strength04_X](https://x.com/Strength04_X) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-40#ecommerce-40)** · [原帖](https://x.com/Strength04_X/status/2048792190948938130)
 
@@ -931,6 +932,21 @@ Only the lower torso and hand should be visible for a stylish editorial composit
 
 ```text
 A sleek white sunscreen lotion tube stands upright on a sunlit rock by the sea. Light reflects off the gentle blue waves behind it, while fine droplets sparkle on the surface of the tube. The background sky fades into soft cyan, creating a clean and luxurious summer aesthetic. Simple composition, minimalist tone, bright daylight photography, ultra-sharp details, high-definition realism, stock photo quality.
+```
+
+<a id="ecommerce-41"></a>
+### 227. 薄荷綠玻璃香水瓶冷調花植電商圖
+
+作者 [@lovimg_com](https://x.com/lovimg_com) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-41#ecommerce-41)** · [原帖](https://x.com/lovimg_com/status/2077036313832996893)
+
+完整保留原圖香水瓶身、木紋球蓋與標籤文字，配以米色織帶、薄荷綠玫瑰與冷調逆光柔焦，適配直式輕奢電商詳情頁。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-41#ecommerce-41"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/ecommerce-41.webp" width="320" alt="薄荷綠玻璃香水瓶冷調花植電商圖 – GPT Image 2"></a>
+
+**提示詞:**
+
+```text
+100%完整保留上传的原图香水瓶的全部原始外观细节，瓶身造型、薄荷绿玻璃质感、木纹球形瓶盖、原有标签文字完全不做任何修改；瓶身环绕米色织带，周围簇拥薄荷绿玫瑰和浅绿色植物，冷调渐变浅留白背景，冷调逆光柔焦光影，低饱和度冷清高级色调，景深虚化突出香水主体，超写实C4D质感，轻奢高级ins风，适配竖版电商详情页，2K高清
 ```
 
 [← 回到 README](../README_zh-TW.md)

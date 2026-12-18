@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-1133_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-1206_cases-111111)](../README_ko.md#menu)
 [![Try GPT Image 2 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2-on_APIKO-4F46E5)](https://apiko.app/ko/models/gpt-image-2?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2-prompts&utm_content=model_try)
 [![GPT Image 2 API docs](https://img.shields.io/badge/GPT_Image_2-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2/gpt-image-2-image-generation?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 🧩 캐릭터 · Awesome GPT Image 2 프롬프트
 
-[← README로 돌아가기](../README_ko.md) · 이 페이지에 52개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
+[← README로 돌아가기](../README_ko.md) · 이 페이지에 58개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
 
 > 캐릭터 시트, 게임 키 아트, 애니 카드. 포즈와 컷이 달라도 하나의 디자인을 유지합니다.
 
@@ -72,9 +72,15 @@
 - [실사 인물과 똑같은 옷차림의 치비 클론 투샷](#character-52)
 - [파스텔 다층 페이퍼 컷 디오라마 커플 일러스트](#character-53)
 - [붉은 마카 선화 배경 속 실사 거울 셀카](#character-54)
+- [거대 플러시 인형과 함께한 코지 스튜디오 화보](#character-55)
+- [고풍 중국 드라마 여주인공 실사 삼면도](#character-56)
+- [80년대 레트로 순정 셀 애니메이션 고양이 일러스트](#character-57)
+- [빈티지 필름 카메라·스크랩북 월 패션 화보](#character-58)
+- [애니 감성 보라색 눈 안경 포트레이트 화보](#character-59)
+- [암흑 극장 6중 볼류메트릭 레이저 평면 화보](#character-60)
 
 <a id="character-01"></a>
-### 116. 레고 축구 콜렉터블 피규어
+### 130. 레고 축구 콜렉터블 피규어
 
 작성자 [@ChillaiKalan__](https://x.com/ChillaiKalan__) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-01#character-01)** · [원본 게시물](https://x.com/ChillaiKalan__/status/2068717001145778630)
 
@@ -89,7 +95,7 @@ A highly detailed collectible toy figure inspired by a LEGO-style minifigure, st
 ```
 
 <a id="character-02"></a>
-### 117. 페르소나 5 캐릭터 레퍼런스 카드
+### 131. 페르소나 5 캐릭터 레퍼런스 카드
 
 작성자 [@iamrednightS](https://x.com/iamrednightS) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-02#character-02)** · [원본 게시물](https://x.com/iamrednightS/status/2045075682837836265)
 
@@ -106,7 +112,7 @@ A highly detailed collectible toy figure inspired by a LEGO-style minifigure, st
 ```
 
 <a id="character-03"></a>
-### 118. 갈게임 캐릭터 소개 페이지
+### 132. 갈게임 캐릭터 소개 페이지
 
 작성자 [@09lyco](https://x.com/09lyco) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-03#character-03)** · [원본 게시물](https://x.com/09lyco/status/2045281845391323175)
 
@@ -129,7 +135,7 @@ A highly detailed collectible toy figure inspired by a LEGO-style minifigure, st
 ```
 
 <a id="character-04"></a>
-### 119. 일본식 공식 캐릭터 시트
+### 133. 일본식 공식 캐릭터 시트
 
 작성자 [@Toshi_nyaruo_AI](https://x.com/Toshi_nyaruo_AI) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-04#character-04)** · [원본 게시물](https://x.com/Toshi_nyaruo_AI/status/2045025277538107420)
 
@@ -149,7 +155,7 @@ A highly detailed collectible toy figure inspired by a LEGO-style minifigure, st
 ```
 
 <a id="character-06"></a>
-### 120. 성투사 성의 골드 세인트 카드 그리드
+### 134. 성투사 성의 골드 세인트 카드 그리드
 
 작성자 [@songguoxiansen](https://x.com/songguoxiansen) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-06#character-06)** · [원본 게시물](https://x.com/songguoxiansen/status/2046476566537080849)
 
@@ -162,7 +168,7 @@ A highly detailed collectible toy figure inspired by a LEGO-style minifigure, st
 ```
 
 <a id="character-07"></a>
-### 121. 카오스 노트 얼굴 가린 캐릭터 아트
+### 135. 카오스 노트 얼굴 가린 캐릭터 아트
 
 작성자 [@loglogrog](https://x.com/loglogrog) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-07#character-07)** · [원본 게시물](https://x.com/loglogrog/status/2046448773162033240)
 
@@ -209,7 +215,7 @@ A highly detailed collectible toy figure inspired by a LEGO-style minifigure, st
 ```
 
 <a id="character-08"></a>
-### 122. 애니풍 무술 대결 일러스트
+### 136. 애니풍 무술 대결 일러스트
 
 작성자 [@Tanemomi_Ver2](https://x.com/Tanemomi_Ver2) · 5:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-08#character-08)** · [원본 게시물](https://x.com/Tanemomi_Ver2/status/2046063806846214265)
 
@@ -222,7 +228,7 @@ An anime-style illustration of a {argument name="action type" default="high-impa
 ```
 
 <a id="character-09"></a>
-### 123. GTA 6 방갈로르 꽃시장
+### 137. GTA 6 방갈로르 꽃시장
 
 작성자 [@ismajc](https://x.com/ismajc) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-09#character-09)** · [원본 게시물](https://x.com/ismajc/status/2048174302164394493)
 
@@ -235,7 +241,7 @@ An anime-style illustration of a {argument name="action type" default="high-impa
 ```
 
 <a id="character-10"></a>
-### 124. GTA 6 신주쿠 바 장면
+### 138. GTA 6 신주쿠 바 장면
 
 작성자 [@ismajc](https://x.com/ismajc) · 5:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-10#character-10)** · [원본 게시물](https://x.com/ismajc/status/2048166630933282995)
 
@@ -248,7 +254,7 @@ An anime-style illustration of a {argument name="action type" default="high-impa
 ```
 
 <a id="character-11"></a>
-### 125. 백묘 프로젝트의 엘리너
+### 139. 백묘 프로젝트의 엘리너
 
 작성자 [@yume00112211](https://x.com/yume00112211) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-11#character-11)** · [원본 게시물](https://x.com/yume00112211/status/2048309139013853421)
 
@@ -262,7 +268,7 @@ An anime-style illustration of a {argument name="action type" default="high-impa
 ```
 
 <a id="character-12"></a>
-### 126. 실루엣 콜라주 캐릭터 키 비주얼 포스터
+### 140. 실루엣 콜라주 캐릭터 키 비주얼 포스터
 
 작성자 [@SimplyAnnisa](https://x.com/SimplyAnnisa) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-12#character-12)** · [원본 게시물](https://x.com/SimplyAnnisa/status/2049468867106189319)
 
@@ -275,7 +281,7 @@ A character promotional poster titled “INPUT NAME,” designed in a unified ve
 ```
 
 <a id="character-13"></a>
-### 127. 드라마 소재 픽셀 게임 콘셉트 보드
+### 141. 드라마 소재 픽셀 게임 콘셉트 보드
 
 작성자 [@sciencedegens](https://x.com/sciencedegens) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-13#character-13)** · [원본 게시물](https://x.com/sciencedegens/status/2049359171594903856)
 
@@ -292,7 +298,7 @@ A character promotional poster titled “INPUT NAME,” designed in a unified ve
 ```
 
 <a id="character-14"></a>
-### 128. 폴더블폰 애니 배경화면: 컬러풀 감성
+### 142. 폴더블폰 애니 배경화면: 컬러풀 감성
 
 작성자 [@THX-night](https://x.com/THX-night) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-14#character-14)** · [원본 게시물](https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/issues/18)
 
@@ -305,7 +311,7 @@ A character promotional poster titled “INPUT NAME,” designed in a unified ve
 ```
 
 <a id="character-15"></a>
-### 129. 폴더블폰 애니 배경화면: 다크 쿨 스타일
+### 143. 폴더블폰 애니 배경화면: 다크 쿨 스타일
 
 작성자 [@THX-night](https://x.com/THX-night) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-15#character-15)** · [원본 게시물](https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/issues/19)
 
@@ -318,7 +324,7 @@ A character promotional poster titled “INPUT NAME,” designed in a unified ve
 ```
 
 <a id="character-16"></a>
-### 130. 스타일화 3D 스케이터 캐릭터
+### 144. 스타일화 3D 스케이터 캐릭터
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-16#character-16)** · [원본 게시물](https://x.com/iamaiistudio/status/2062038112398954712)
 
@@ -356,7 +362,7 @@ Aspect ratio: 4:5 vertical.
 ```
 
 <a id="character-17"></a>
-### 131. 40K 파워 아머 분대 초상
+### 145. 40K 파워 아머 분대 초상
 
 작성자 [@EvaGlitchAI](https://x.com/EvaGlitchAI) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-17#character-17)** · [원본 게시물](https://x.com/EvaGlitchAI/status/2065204081363435604)
 
@@ -533,7 +539,7 @@ Do not use photorealism unless specifically requested.
 ```
 
 <a id="character-18"></a>
-### 132. 세로형 캐릭터 콘셉트 시트
+### 146. 세로형 캐릭터 콘셉트 시트
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-18#character-18)** · [원본 게시물](https://x.com/iamaiistudio/status/2065118633198829601)
 
@@ -586,7 +592,7 @@ Ultra-detailed, 4K quality, glossy magazine finish, cinematic lighting, sharp fo
 ```
 
 <a id="character-19"></a>
-### 133. 3D 곡예 점프 에디토리얼 카툰
+### 147. 3D 곡예 점프 에디토리얼 카툰
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-19#character-19)** · [원본 게시물](https://x.com/iamaiistudio/status/2065058228585844954)
 
@@ -621,7 +627,7 @@ Rendered in C4D or Blender: stylized soft-sculpture aesthetic, matte clay finish
 ```
 
 <a id="character-21"></a>
-### 134. 초현실 카툰 인물 템플릿
+### 148. 초현실 카툰 인물 템플릿
 
 작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-21#character-21)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2066048157805629937)
 
@@ -638,7 +644,7 @@ Vertical bizarre flat cartoon portrait of [SUBJECT from the attached photo] with
 ```
 
 <a id="character-22"></a>
-### 135. 한국 댄스 모션 시트
+### 149. 한국 댄스 모션 시트
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-22#character-22)** · [원본 게시물](https://x.com/iamaiistudio/status/2066659127485718574)
 
@@ -678,7 +684,7 @@ no cluttered backgrounds
 ```
 
 <a id="character-23"></a>
-### 136. 루미넌트 아키비스트 캐릭터 포스터
+### 150. 루미넌트 아키비스트 캐릭터 포스터
 
 작성자 [@92digitalartArt](https://x.com/92digitalartArt) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-23#character-23)** · [원본 게시물](https://x.com/92digitalartArt/status/2066558474650095890)
 
@@ -694,7 +700,7 @@ human-like alien, humanoid face, eyes, nose, mouth, jaw, blue-skinned human, elf
 ```
 
 <a id="character-24"></a>
-### 137. 비주얼 노벨 캐릭터 프로필
+### 151. 비주얼 노벨 캐릭터 프로필
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-24#character-24)** · [원본 게시물](https://x.com/iamaiistudio/status/2067308176715001944)
 
@@ -715,7 +721,7 @@ Catchphrase: "(line here)"
 ```
 
 <a id="character-25"></a>
-### 138. 중세 연금술사 캐릭터 시트
+### 152. 중세 연금술사 캐릭터 시트
 
 작성자 [@itsPixieVerse](https://x.com/itsPixieVerse) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-25#character-25)** · [원본 게시물](https://x.com/itsPixieVerse/status/2067750004178215241)
 
@@ -756,7 +762,7 @@ Ensure complete character and costume consistency across all sections. The Hero 
 ```
 
 <a id="character-26"></a>
-### 139. 픽사풍 바나나 히어로 캐릭터
+### 153. 픽사풍 바나나 히어로 캐릭터
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-26#character-26)** · [원본 게시물](https://x.com/iamaiistudio/status/2068003049600380972)
 
@@ -769,7 +775,7 @@ Pixar-style 3D animated banana character, single fruit brought to life. A charis
 ```
 
 <a id="character-27"></a>
-### 140. 파스텔 카와이 동물 친구들
+### 154. 파스텔 카와이 동물 친구들
 
 작성자 [@Taaruk_](https://x.com/Taaruk_) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-27#character-27)** · [원본 게시물](https://x.com/Taaruk_/status/2068351521016955098)
 
@@ -782,7 +788,7 @@ Cute minimalist pastel doodle illustration, kawaii character standing side-by-si
 ```
 
 <a id="character-28"></a>
-### 141. 포근한 일상 스티커 그리드
+### 155. 포근한 일상 스티커 그리드
 
 작성자 [@RuzainaMeer](https://x.com/RuzainaMeer) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-28#character-28)** · [원본 게시물](https://x.com/RuzainaMeer/status/2071097968846057649)
 
@@ -805,7 +811,7 @@ Consistent character design across all panels. Soft lineart, warm skin tone, exp
 ```
 
 <a id="character-29"></a>
-### 142. 1990년대 애니메 반항아 포트레이트
+### 156. 1990년대 애니메 반항아 포트레이트
 
 작성자 [@oggii_0](https://x.com/oggii_0) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-29#character-29)** · [원본 게시물](https://x.com/oggii_0/status/2071084089084613037)
 
@@ -824,7 +830,7 @@ Preserve the person's key facial features and likeness from the original photo, 
 ```
 
 <a id="character-30"></a>
-### 143. 월드컵 바블헤드 피규어
+### 157. 월드컵 바블헤드 피규어
 
 작성자 [@SaasJunctionHQ](https://x.com/SaasJunctionHQ) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-30#character-30)** · [원본 게시물](https://x.com/SaasJunctionHQ/status/2070943717238919211)
 
@@ -860,7 +866,7 @@ Format
 ```
 
 <a id="character-31"></a>
-### 144. 다이아 그릴즈 캐리커처 피규어
+### 158. 다이아 그릴즈 캐리커처 피규어
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-31#character-31)** · [원본 게시물](https://x.com/iamaiistudio/status/2071470936973533271)
 
@@ -885,7 +891,7 @@ Render: Octane Render quality, cinematic 8K, sharp edges, masterpiece level, no 
 ```
 
 <a id="character-32"></a>
-### 145. 실사와 카툰 일러스트 믹스미디어 화보
+### 159. 실사와 카툰 일러스트 믹스미디어 화보
 
 작성자 [@Sheldon056](https://x.com/Sheldon056) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-32#character-32)** · [원본 게시물](https://x.com/Sheldon056/status/2047991391763243032)
 
@@ -912,7 +918,7 @@ High contrast, HDR lighting, sharp focus, fashion editorial composition, surreal
 ```
 
 <a id="character-33"></a>
-### 146. 3D 프랑스 여학생 게임 캐릭터 시트
+### 160. 3D 프랑스 여학생 게임 캐릭터 시트
 
 작성자 [@OlivioSarikas](https://x.com/OlivioSarikas) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-33#character-33)** · [원본 게시물](https://x.com/OlivioSarikas/status/2048353349960085692)
 
@@ -927,7 +933,7 @@ a highly detailed 3D gaming character sheet,
 ```
 
 <a id="character-34"></a>
-### 147. 볼드한 손그림 스타일 귀여운 스티커 일러스트
+### 161. 볼드한 손그림 스타일 귀여운 스티커 일러스트
 
 작성자 [@aleenaamiir](https://x.com/aleenaamiir) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-34#character-34)** · [원본 게시물](https://x.com/aleenaamiir/status/2048702250856694031)
 
@@ -940,7 +946,7 @@ Hand-drawn sticker-style illustration of [Subject/Object], bold clean outlines, 
 ```
 
 <a id="character-35"></a>
-### 148. 실사 이미지를 애니메이션 장면 스냅샷으로 변환
+### 162. 실사 이미지를 애니메이션 장면 스냅샷으로 변환
 
 작성자 [@Thereallo1026](https://x.com/Thereallo1026) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-35#character-35)** · [원본 게시물](https://x.com/Thereallo1026/status/2044241997163311569)
 
@@ -953,7 +959,7 @@ Show me the attached image as a snapshot from an actual anime
 ```
 
 <a id="character-36"></a>
-### 149. 3분할 캐릭터 설정 레퍼런스 시트
+### 163. 3분할 캐릭터 설정 레퍼런스 시트
 
 작성자 [@johnAGI168](https://x.com/johnAGI168) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-36#character-36)** · [원본 게시물](https://x.com/johnAGI168/status/2078089955247632740)
 
@@ -980,7 +986,7 @@ Show me the attached image as a snapshot from an actual anime
 ```
 
 <a id="character-37"></a>
-### 150. 로즈핑크 웨이브 벨벳 원피스 시트
+### 164. 로즈핑크 웨이브 벨벳 원피스 시트
 
 작성자 [@johnAGI168](https://x.com/johnAGI168) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-37#character-37)** · [원본 게시물](https://x.com/johnAGI168/status/2077766771025530962)
 
@@ -1011,7 +1017,7 @@ Show me the attached image as a snapshot from an actual anime
 ```
 
 <a id="character-38"></a>
-### 151. 여백이 살아있는 수채화 문구 일러스트
+### 165. 여백이 살아있는 수채화 문구 일러스트
 
 작성자 [@Taaruk_](https://x.com/Taaruk_) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-38#character-38)** · [원본 게시물](https://x.com/Taaruk_/status/2074351525405892838)
 
@@ -1038,7 +1044,7 @@ Hand-painted watercolor textures, soft shadows, elegant brush strokes, muted ear
 ```
 
 <a id="character-39"></a>
-### 152. 빈티지 과슈 동화책 일러스트 변환
+### 166. 빈티지 과슈 동화책 일러스트 변환
 
 작성자 [@Sairah_0](https://x.com/Sairah_0) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-39#character-39)** · [원본 게시물](https://x.com/Sairah_0/status/2117849881054437427)
 
@@ -1067,7 +1073,7 @@ Final Look: A richly detailed, full-frame traditional children's storybook illus
 ```
 
 <a id="character-40"></a>
-### 153. 보그 스타일 3x3 패션 스토리보드 그리드
+### 167. 보그 스타일 3x3 패션 스토리보드 그리드
 
 작성자 [@Maddox_Digital](https://x.com/Maddox_Digital) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-40#character-40)** · [원본 게시물](https://x.com/Maddox_Digital/status/2076848355381277060)
 
@@ -1096,7 +1102,7 @@ Close ups highlighting emotion, skin texture, makeup, fabrics, accessories, and 
 ```
 
 <a id="character-41"></a>
-### 154. 한국 포토이즘 스타일 6컷 인생네컷
+### 168. 한국 포토이즘 스타일 6컷 인생네컷
 
 작성자 [@jzaib4269](https://x.com/jzaib4269) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-41#character-41)** · [원본 게시물](https://x.com/jzaib4269/status/2076939037827604747)
 
@@ -1115,7 +1121,7 @@ The overall mood should be fun, sporty, slightly chaotic, fashionable, and stree
 ```
 
 <a id="character-42"></a>
-### 155. 창가 바닥에 기대앉은 일상 필름 인물
+### 169. 창가 바닥에 기대앉은 일상 필름 인물
 
 작성자 [@ToroJushiAi](https://x.com/ToroJushiAi) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-42#character-42)** · [원본 게시물](https://x.com/ToroJushiAi/status/2076184782677872656)
 
@@ -1152,7 +1158,7 @@ painted, not illustration, not anime.
 ```
 
 <a id="character-43"></a>
-### 156. 고전 그리스·로마 대리석 조각상 아바타
+### 170. 고전 그리스·로마 대리석 조각상 아바타
 
 작성자 [@AIwithkhan](https://x.com/AIwithkhan) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-43#character-43)** · [원본 게시물](https://x.com/AIwithkhan/status/2123423368301138088)
 
@@ -1169,7 +1175,7 @@ Turn the uploaded photo into a hyper-realistic marble sculpture avatar in classi
 ```
 
 <a id="character-44"></a>
-### 157. 보라 단발 딸기 보바 겨울 스크랩북 화보
+### 171. 보라 단발 딸기 보바 겨울 스크랩북 화보
 
 작성자 [@Wareenaa](https://x.com/Wareenaa) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-44#character-44)** · [원본 게시물](https://x.com/Wareenaa/status/2122551075098284096)
 
@@ -1192,7 +1198,7 @@ Use soft diffused winter studio lighting, cool pastel blue tones, warm cozy deta
 ```
 
 <a id="character-45"></a>
-### 158. 실사 인물과 손그림 졸라맨 줄다리기 화보
+### 172. 실사 인물과 손그림 졸라맨 줄다리기 화보
 
 작성자 [@MrGafish](https://x.com/MrGafish) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-45#character-45)** · [원본 게시물](https://x.com/MrGafish/status/2121800940743520742)
 
@@ -1245,7 +1251,7 @@ Use soft diffused winter studio lighting, cool pastel blue tones, warm cozy deta
 ```
 
 <a id="character-46"></a>
-### 159. 수채 과슈·색연필 손그림 동화책 템플릿
+### 173. 수채 과슈·색연필 손그림 동화책 템플릿
 
 작성자 [@JackieLiu_13](https://x.com/JackieLiu_13) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-46#character-46)** · [원본 게시물](https://x.com/JackieLiu_13/status/2120182176390037876)
 
@@ -1268,7 +1274,7 @@ Use soft diffused winter studio lighting, cool pastel blue tones, warm cozy deta
 ```
 
 <a id="character-47"></a>
-### 160. 뒤에서 안아주는 두들 캐릭터 스튜디오 화보
+### 174. 뒤에서 안아주는 두들 캐릭터 스튜디오 화보
 
 작성자 [@saniaspeaks_](https://x.com/saniaspeaks_) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-47#character-47)** · [원본 게시물](https://x.com/saniaspeaks_/status/2073718421586428035)
 
@@ -1283,7 +1289,7 @@ A cute minimalist portrait of a young woman sitting casually on the floor in a c
 ```
 
 <a id="character-48"></a>
-### 161. 아늑한 일본식 원룸 침대 위 일상 셀프 스냅
+### 175. 아늑한 일본식 원룸 침대 위 일상 셀프 스냅
 
 작성자 [@saniaspeaks_](https://x.com/saniaspeaks_) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-48#character-48)** · [원본 게시물](https://x.com/saniaspeaks_/status/2068182767783821462)
 
@@ -1303,7 +1309,7 @@ child, teenager, underage, schoolgirl, revealing clothing, suggestive pose, low 
 ```
 
 <a id="character-49"></a>
-### 162. 나뭇잎 그림자가 드리운 드라마틱 클로즈업
+### 176. 나뭇잎 그림자가 드리운 드라마틱 클로즈업
 
 작성자 [@Minahil42298354](https://x.com/Minahil42298354) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-49#character-49)** · [원본 게시물](https://x.com/Minahil42298354/status/2073729428669006122)
 
@@ -1318,7 +1324,7 @@ A dramatic close-up portrait photograph of the woman seen in the referenced imag
 ```
 
 <a id="character-50"></a>
-### 163. 자연광 가득한 일본 아파트 침실 라이프스타일 컷
+### 177. 자연광 가득한 일본 아파트 침실 라이프스타일 컷
 
 작성자 [@doctorwasif](https://x.com/doctorwasif) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-50#character-50)** · [원본 게시물](https://x.com/doctorwasif/status/2068309340805869803)
 
@@ -1336,7 +1342,7 @@ low resolution, blurry, heavy makeup, studio lighting, cinematic grading, unreal
 ```
 
 <a id="character-51"></a>
-### 164. 색연필·크레용 감성 일본풍 치비 커플 일러스트
+### 178. 색연필·크레용 감성 일본풍 치비 커플 일러스트
 
 작성자 [@Sairah_0](https://x.com/Sairah_0) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-51#character-51)** · [원본 게시물](https://x.com/Sairah_0/status/2093929087010246754)
 
@@ -1365,7 +1371,7 @@ with whatever you want, e.g.:
 ```
 
 <a id="character-52"></a>
-### 165. 실사 인물과 똑같은 옷차림의 치비 클론 투샷
+### 179. 실사 인물과 똑같은 옷차림의 치비 클론 투샷
 
 작성자 [@Taaruk_](https://x.com/Taaruk_) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-52#character-52)** · [원본 게시물](https://x.com/Taaruk_/status/2073677659398357166)
 
@@ -1383,7 +1389,7 @@ A cozy bedroom mirror selfie captured in natural daylight. A stylish young man s
 ```
 
 <a id="character-53"></a>
-### 166. 파스텔 다층 페이퍼 컷 디오라마 커플 일러스트
+### 180. 파스텔 다층 페이퍼 컷 디오라마 커플 일러스트
 
 작성자 [@iamsofiaijaz](https://x.com/iamsofiaijaz) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-53#character-53)** · [원본 게시물](https://x.com/iamsofiaijaz/status/2075418875207078128)
 
@@ -1410,7 +1416,7 @@ Art style: premium layered papercraft illustration, 3D paper cut collage, cute r
 ```
 
 <a id="character-54"></a>
-### 167. 붉은 마카 선화 배경 속 실사 거울 셀카
+### 181. 붉은 마카 선화 배경 속 실사 거울 셀카
 
 작성자 [@Emmma___0](https://x.com/Emmma___0) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-54#character-54)** · [원본 게시물](https://x.com/Emmma___0/status/2075791794688675870)
 
@@ -1424,6 +1430,112 @@ Art style: premium layered papercraft illustration, 3D paper cut collage, cute r
 Transform the original mirror selfie into a minimalist illustration-over-photo artwork. Keep the person completely photorealistic while replacing the surrounding environment with bold hand-drawn red marker line art. Outline the ornate vintage mirror frame, hallway, elevator, plants, tray, bottle, wicker basket, and foreground objects using loose sketchy red ink lines on a clean white background. Preserve the original pose, outfit (black baseball cap, beige overshirt, white T-shirt), facial expression, lighting, and composition. Create a high-contrast mixed-media effect where only the subject remains realistic and everything else appears as an expressive monochrome red line drawing. Modern editorial aesthetic, clean negative space, minimalist, artistic, high detail.
 Negative Prompt:
 Full illustration, anime, cartoon character, low quality, blurry, distorted face, extra limbs, duplicated objects, colored background, watercolor, heavy shading, text, logo, watermark, messy lines, oversaturated colors.
+```
+
+<a id="character-55"></a>
+### 182. 거대 플러시 인형과 함께한 코지 스튜디오 화보
+
+작성자 [@mehvishs25](https://x.com/mehvishs25) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-55#character-55)** · [원본 게시물](https://x.com/mehvishs25/status/2076708450856509641)
+
+따뜻한 베이지 스튜디오에서 캐주얼 차림의 여성이 뒤에서 감싸 안아주는 초대형 흰색 인형과 미소 짓는 사진입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-55#character-55"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/character-55.webp" width="320" alt="거대 플러시 인형과 함께한 코지 스튜디오 화보 – GPT Image 2"></a>
+
+**프롬프트:**
+
+```text
+​A high-quality, studio-style photograph featuring a young woman with a warm smile, sitting cross-legged on the floor. She is wearing a black T-shirt with a stylized graphic character on the front, paired with blue denim shorts, white socks, and white sneakers. Her hair is styled in a messy top bun accented with a black ribbon bow. She is being gently embraced from behind by a giant, plush, off-white rounded character with a minimalist black smiling face. The background is a solid, neutral beige color, creating a clean and cozy aesthetic.
+```
+
+<a id="character-56"></a>
+### 183. 고풍 중국 드라마 여주인공 실사 삼면도
+
+작성자 [@liyue_ai](https://x.com/liyue_ai) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-56#character-56)** · [원본 게시물](https://x.com/liyue_ai/status/2075591495890166059)
+
+왼쪽의 몽환적인 정면 클로즈업과 오른쪽의 하늘색 배경 전신 삼면도를 결합한 실사풍 고풍 캐릭터 시트입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-56#character-56"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/character-56.webp" width="480" alt="고풍 중국 드라마 여주인공 실사 삼면도 – GPT Image 2"></a>
+
+**프롬프트:**
+
+```text
+生成一个古风，富家千金小姐人物角色，她是高端女频短剧里的白月光女主，五官精致对称，脸型是非常精致的鹅蛋脸，面中饱满，整体轮廓偏窄，面部留白少，下半张脸收的很紧，腮部内收明显，下颚线纤细清晰，下巴小巧，尖细，略微修长。 
+皮肤白皙通透，有轻微真实肤质和柔和磨皮，微微水光肌肤，严谨塑料感，鼻梁细直，鼻尖有小面积明亮高光，脸颊有大面积的明显粉橘色的腮红，嘴唇是橙粉色水光唇釉，唇形精致，唇面有清透光亮。 
+非常大的杏眼，瞳孔清澈湿润，有玻璃一样的水光反射，卧蚕饱满柔和，下眼睑有粉橘色眼妆，睫毛很长，卷翘，根根分明，上下睫毛都精致自然。 
+黑色长发，中分，额前有几缕碎发。  
+图片左边是人物的近景肖像（正面），人物的眼睛要看向镜头，浅蓝色虚化背景，柔焦镜头，浅景深，冷调柔光，面部有梦幻的柔光滤镜。 
+图片右边是人物站立的三视图，背景是自然的天空蓝。 
+绝对注意事项 严禁风格跑偏，绝对不能有插画感觉，二次元感，塑料感，仿真人感，数字人CG感
+```
+
+<a id="character-57"></a>
+### 184. 80년대 레트로 순정 셀 애니메이션 고양이 일러스트
+
+작성자 [@vireonixx](https://x.com/vireonixx) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-57#character-57)** · [원본 게시물](https://x.com/vireonixx/status/2076125026273972480)
+
+빈티지 아이보리 블라우스와 은 목걸이를 한 푸른 눈의 여성이 복슬복슬한 태비 고양이를 안고 있는 80년대 셀 애니풍 일러스트입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-57#character-57"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/character-57.webp" width="320" alt="80년대 레트로 순정 셀 애니메이션 고양이 일러스트 – GPT Image 2"></a>
+
+**프롬프트:**
+
+```text
+Create an ultra-detailed retro Japanese anime illustration inspired by authentic late-1980s and early-1990s shoujo cel animation. Depict a beautiful young woman with porcelain skin, striking crystal-blue eyes, long flowing raven-black hair with soft curtain bangs, and calm confident expression. She wears an oversized ivory vintage blouse accessorized with layered oxidized silver necklaces, a black leather choker, hoop earrings, and delicate bracelets. She gently cradles a fluffy long-haired brown tabby cat with cream and white markings, both looking toward the viewer. Place them against a simple soft grey background with subtle paper texture to emphasize the characters. Illuminate the portrait using soft diffused studio lighting that produces elegant cel-shaded highlights and gentle shadows. Render with authentic hand-painted cel animation, clean vintage ink linework, delicate film grain, nostalgic color grading, painterly textures, and ultra-high-resolution remastered anime quality.
+```
+
+<a id="character-58"></a>
+### 185. 빈티지 필름 카메라·스크랩북 월 패션 화보
+
+작성자 [@Wareenaa](https://x.com/Wareenaa) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-58#character-58)** · [원본 게시물](https://x.com/Wareenaa/status/2120015247125959083)
+
+말린 데이지와 엽서, 우표가 붙은 레트로 스크랩북 벽 앞에서 빈티지 카메라를 든 보라색 단발 모델의 인디 그런지 화보입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-58#character-58"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/character-58.webp" width="320" alt="빈티지 필름 카메라·스크랩북 월 패션 화보 – GPT Image 2"></a>
+
+> 📎 이 예시는 참조 이미지를 직접 올려야 합니다.
+
+**프롬프트:**
+
+```text
+Create a hyper-realistic full-body vintage fashion portrait of the same young adult female character from the reference image, preserving her signature vivid violet-purple chin-length straight bob with soft bangs, fair porcelain skin, natural freckles across her nose and cheeks, hazel/light-brown almond-shaped eyes, delicate facial features, glossy lips, and slim physique.
+
+She stands casually with a confident relaxed posture, holding a vintage analog camera up to her face with both hands as if taking a photograph. She wears an oversized olive-green utility jacket over a graphic band T-shirt, light-wash high-waisted distressed denim jeans with slight knee rips, and tan suede platform ankle boots. Add layered necklaces and stacked bracelets on both wrists.
+
+The background features a textured light olive-green and beige studio wall decorated with pressed dried yellow and olive daisies, vintage handwritten letters, postcards, postage stamps, torn paper edges, and visible adhesive tape effects, creating a beautiful retro scrapbook collage.
+
+Use soft warm studio lighting, earthy vintage tones, realistic skin texture, detailed purple hair strands, authentic denim and fabric textures, cinematic depth, subtle film grain, indie-grunge streetwear aesthetic, photorealistic, ultra-detailed 8K, premium fashion editorial photography.
+```
+
+<a id="character-59"></a>
+### 186. 애니 감성 보라색 눈 안경 포트레이트 화보
+
+작성자 [@ninaxmee](https://x.com/ninaxmee) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-59#character-59)** · [원본 게시물](https://x.com/ninaxmee/status/2075461923483902043)
+
+참조 인물의 특징을 살려 흑발과 선명한 보라색 눈, 세련된 안경을 애니 감성으로 풀어낸 프로페셔널 인물 화보입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-59#character-59"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/character-59.webp" width="320" alt="애니 감성 보라색 눈 안경 포트레이트 화보 – GPT Image 2"></a>
+
+> 📎 이 예시는 참조 이미지를 직접 올려야 합니다.
+
+**프롬프트:**
+
+```text
+Generate a professional photoshoot of a beautiful the same women from reference image 25-year-old with black hair, full lips, vivid purple eyes, stylish eyeglasses, a petite and slim figure, and an anime-inspired aesthetic.
+```
+
+<a id="character-60"></a>
+### 187. 암흑 극장 6중 볼류메트릭 레이저 평면 화보
+
+작성자 [@daaihq](https://x.com/daaihq) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-60#character-60)** · [원본 게시물](https://x.com/daaihq/status/2090246237094310178)
+
+칠흑 같은 극장 공간을 6개의 안개 낀 레이저 광면으로 분할하고 교차점의 인물과 투명 소품 굴절광을 극적으로 연출한 포스터입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=character-60#character-60"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/character-60.webp" width="320" alt="암흑 극장 6중 볼류메트릭 레이저 평면 화보 – GPT Image 2"></a>
+
+**프롬프트:**
+
+```text
+从全黑剧场开始，像切标本一样用六片真实体积激光把空间分层。光面必须有明确起点、透视和薄雾中的厚度，人物站在交汇点，透明道具折射出一小束异色光扇。构图沿左下至右上的对角线推进，脸只用一道克制边光揭示；标题与其中一片光面共享透视，小字留在纯黑负空间。每次替换主题与角色时，不得退化成夜店模板、HUD、霓虹城市或无物理来源的光线。
 ```
 
 [← README로 돌아가기](../README_ko.md)

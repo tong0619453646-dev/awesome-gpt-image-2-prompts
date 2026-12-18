@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2 提示詞" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-1133_cases-111111)](../README_zh-TW.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-1206_cases-111111)](../README_zh-TW.md#menu)
 [![Try GPT Image 2 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2-on_APIKO-4F46E5)](https://apiko.app/zh-tw/models/gpt-image-2?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2-prompts&utm_content=model_try)
 [![GPT Image 2 API docs](https://img.shields.io/badge/GPT_Image_2-API_docs-111111)](https://apiko.app/zh-tw/docs/api-manual/image-series/gpt-image-2/gpt-image-2-image-generation?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 🪧 海報 (3/3) · Awesome GPT Image 2 提示詞
 
-[← 回到 README](../README_zh-TW.md) · 本頁共 401 則。提示詞保持原文，未翻譯。
+[← 回到 README](../README_zh-TW.md) · 本頁共 422 則。提示詞保持原文，未翻譯。
 
 分頁: [1](poster_zh-TW.md) · [2](poster-2_zh-TW.md) · **3**
 
@@ -99,9 +99,30 @@
 - [日系雜誌感雙身影深紅巨字排印海報](#poster-420)
 - [黑白攝影棚巨幅側臉投影高訂西裝肖像](#poster-421)
 - [奢華海島渡假村八幕黃金時刻分鏡海報](#poster-422)
+- [奢華網球運動時尚三格拼貼海報](#poster-423)
+- [紅寶石絲絨晚禮服宴會時尚肖像](#poster-424)
+- [巨型足球創意運動廣告海報](#poster-425)
+- [文藝片陽光特寫飄髮人像劇照](#poster-426)
+- [3D破框Y2K運動潮牌雜誌海報](#poster-427)
+- [超現實瓷白面孔與緋紅之手概念肖像](#poster-429)
+- [好萊塢動作大片IMAX電影海報](#poster-430)
+- [海景陽台老錢風男士度假時尚人像](#poster-431)
+- [私人飛機停機坪輕奢出行時尚大片](#poster-432)
+- [實景聖誕街頭手繪Q版人物融合照](#poster-433)
+- [曲面清水混凝土攝影棚日系極簡大片](#poster-434)
+- [幼兒水果英文詞彙啟蒙教學卡片](#poster-435)
+- [粗獷手繪墨線人物與動物平面海報](#poster-436)
+- [90年代頹廢搖滾風紫髮棚拍時尚大片](#poster-437)
+- [正紅極簡攝影棚休閒椅男裝時尚大片](#poster-438)
+- [今日穿搭OOTD瓷盤貼紙拼貼海報](#poster-439)
+- [東方禪意極簡池畔金魚燈海報](#poster-440)
+- [高山草脊手牽巨型白雲氣球夢幻人像](#poster-441)
+- [倫敦夏日四宮格一致角色旅拍拼貼](#poster-442)
+- [美諾吸塵器透明剖面深紫氣壓圖海報](#poster-444)
+- [福特F-150猛禽沙塵暴巨鷹隱現海報](#poster-445)
 
 <a id="poster-346"></a>
-### 836. 博物館級地景檔案立體地圖模型
+### 869. 博物館級地景檔案立體地圖模型
 
 作者 [@MrLarus](https://x.com/MrLarus) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-346#poster-346)** · [原帖](https://x.com/MrLarus/status/2047634434497622270)
 
@@ -181,7 +202,7 @@
 ```
 
 <a id="poster-347"></a>
-### 837. 建築藍圖與秋楓解構拼貼人像海報
+### 870. 建築藍圖與秋楓解構拼貼人像海報
 
 作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-347#poster-347)** · [原帖](https://x.com/Goodmanprotocol/status/2047537816532549643)
 
@@ -194,7 +215,7 @@ A high-fashion cinematic portrait of a young woman with a thoughtful expression,
 ```
 
 <a id="poster-348"></a>
-### 838. 白色手寫註解風格角色檔案手札海報
+### 871. 白色手寫註解風格角色檔案手札海報
 
 作者 [@BubbleBrain](https://x.com/BubbleBrain) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-348#poster-348)** · [原帖](https://x.com/BubbleBrain/status/2048019378319630782)
 
@@ -207,7 +228,7 @@ Generate a character profile journal for this portrait in a white handwritten an
 ```
 
 <a id="poster-349"></a>
-### 839. 祖母綠緞面禮服奢華時尚雜誌封面
+### 872. 祖母綠緞面禮服奢華時尚雜誌封面
 
 作者 [@Ozayrr_irl](https://x.com/Ozayrr_irl) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-349#poster-349)** · [原帖](https://x.com/Ozayrr_irl/status/2048326789492003317)
 
@@ -230,7 +251,7 @@ Vertical 9:13 format. Ultra photorealistic, 8K, no text overlays, cinematic colo
 ```
 
 <a id="poster-350"></a>
-### 840. 個人化職業主題裝飾人像桌布海報
+### 873. 個人化職業主題裝飾人像桌布海報
 
 作者 [@saniaspeaks_](https://x.com/saniaspeaks_) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-350#poster-350)** · [原帖](https://x.com/saniaspeaks_/status/2048990448882942051)
 
@@ -245,7 +266,7 @@ Create a portrait size wallpaper of pride in carrying out the profession as an (
 ```
 
 <a id="poster-351"></a>
-### 841. 西方極樂世界七寶莊嚴圖景
+### 874. 西方極樂世界七寶莊嚴圖景
 
 作者 [@leyu37829](https://x.com/leyu37829) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-351#poster-351)** · [原帖](https://x.com/leyu37829/status/2047758555596661002)
 
@@ -286,7 +307,7 @@ Create a portrait size wallpaper of pride in carrying out the profession as an (
 ```
 
 <a id="poster-352"></a>
-### 842. 畢業主題雙重曝光側影水彩敘事海報
+### 875. 畢業主題雙重曝光側影水彩敘事海報
 
 作者 [@hungryturbo](https://x.com/hungryturbo) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-352#poster-352)** · [原帖](https://x.com/hungryturbo/status/2049275513634763052)
 
@@ -303,7 +324,7 @@ Create a portrait size wallpaper of pride in carrying out the profession as an (
 ```
 
 <a id="poster-353"></a>
-### 843. 床邊高俯視電影感特寫人像
+### 876. 床邊高俯視電影感特寫人像
 
 作者 [@johnAGI168](https://x.com/johnAGI168) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-353#poster-353)** · [原帖](https://x.com/johnAGI168/status/2077942129960038743)
 
@@ -340,7 +361,7 @@ Avoid: sharply alert gaze, direct confident eye contact, bright cheerful eyes, c
 ```
 
 <a id="poster-354"></a>
-### 844. 包浩斯幾何雙聯復古編輯海報
+### 877. 包浩斯幾何雙聯復古編輯海報
 
 作者 [@Taaruk_](https://x.com/Taaruk_) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-354#poster-354)** · [原帖](https://x.com/Taaruk_/status/2124358326486269975)
 
@@ -371,7 +392,7 @@ Overall aesthetic: vintage photography journal, Swiss editorial graphic design, 
 ```
 
 <a id="poster-355"></a>
-### 845. 稜鏡折射與故障實驗編輯海報
+### 878. 稜鏡折射與故障實驗編輯海報
 
 作者 [@MissDelulu9](https://x.com/MissDelulu9) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-355#poster-355)** · [原帖](https://x.com/MissDelulu9/status/2076223312448155838)
 
@@ -398,7 +419,7 @@ Monochrome charcoal, pale gray & washed lavender. Adult shaved-head male facing 
 ```
 
 <a id="poster-356"></a>
-### 846. 日系雜誌花絮感床畔自然寫真
+### 879. 日系雜誌花絮感床畔自然寫真
 
 作者 [@AI_money_club](https://x.com/AI_money_club) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-356#poster-356)** · [原帖](https://x.com/AI_money_club/status/2076139490515747158)
 
@@ -419,7 +440,7 @@ Soft daylight from a window, bright clean room, warm natural color grading, shal
 ```
 
 <a id="poster-357"></a>
-### 847. 象牙白真絲大女主時尚大片
+### 880. 象牙白真絲大女主時尚大片
 
 作者 [@frametheory058](https://x.com/frametheory058) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-357#poster-357)** · [原帖](https://x.com/frametheory058/status/2074335853498011753)
 
@@ -440,7 +461,7 @@ Quality: Hyper-realistic, photorealistic, ultra-detailed skin texture, natural h
 ```
 
 <a id="poster-358"></a>
-### 848. 千禧年復古數位相機沙發抓拍
+### 881. 千禧年復古數位相機沙發抓拍
 
 作者 [@BubbleBrain](https://x.com/BubbleBrain) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-358#poster-358)** · [原帖](https://x.com/BubbleBrain/status/2076181875866083727)
 
@@ -467,7 +488,7 @@ Mood: sleepy, private, melancholic, effortlessly attractive, slightly rebellious
 ```
 
 <a id="poster-359"></a>
-### 849. Y2K 直閃三聯自拍拼貼海報
+### 882. Y2K 直閃三聯自拍拼貼海報
 
 作者 [@MissDelulu9](https://x.com/MissDelulu9) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-359#poster-359)** · [原帖](https://x.com/MissDelulu9/status/2077323413610520663)
 
@@ -489,7 +510,7 @@ iPhone 17 Pro Max direct flash style, bright highlights, slight overexposure, vi
 ```
 
 <a id="poster-360"></a>
-### 850. 3A 遊戲角色高精度設定展板
+### 883. 3A 遊戲角色高精度設定展板
 
 作者 [@MissDelulu9](https://x.com/MissDelulu9) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-360#poster-360)** · [原帖](https://x.com/MissDelulu9/status/2076276747038060849)
 
@@ -508,7 +529,7 @@ Style options: cyberpunk neon operative, ancient Chinese hanfu scholar, or fanta
 ```
 
 <a id="poster-361"></a>
-### 851. 午後咖啡館牛仔外套回眸人像
+### 884. 午後咖啡館牛仔外套回眸人像
 
 作者 [@Aqsahere_](https://x.com/Aqsahere_) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-361#poster-361)** · [原帖](https://x.com/Aqsahere_/status/2076692481060581673)
 
@@ -526,7 +547,7 @@ blurry, low resolution, overexposed highlights, harsh shadows, distorted face, e
 ```
 
 <a id="poster-362"></a>
-### 852. 實景與日式手繪分屏旅行海報
+### 885. 實景與日式手繪分屏旅行海報
 
 作者 [@Sairah_0](https://x.com/Sairah_0) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-362#poster-362)** · [原帖](https://x.com/Sairah_0/status/2120759376063693105)
 
@@ -555,7 +576,7 @@ High detail, clean composition, beautiful visual balance, professional graphic d
 ```
 
 <a id="poster-363"></a>
-### 853. 3D 古風幻彩神女貴女近景人像
+### 886. 3D 古風幻彩神女貴女近景人像
 
 作者 [@liyue_ai](https://x.com/liyue_ai) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-363#poster-363)** · [原帖](https://x.com/liyue_ai/status/2074132656103866465)
 
@@ -586,7 +607,7 @@ high detail 3D CG render, Unreal Engine quality, Octane render look, cinematic l
 ```
 
 <a id="poster-364"></a>
-### 854. 琥珀框眼鏡韓系淡藍大學T人像
+### 887. 琥珀框眼鏡韓系淡藍大學T人像
 
 作者 [@saniaspeaks_](https://x.com/saniaspeaks_) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-364#poster-364)** · [原帖](https://x.com/saniaspeaks_/status/2074700254801203447)
 
@@ -603,7 +624,7 @@ Negative Prompt: low quality, blurry, cartoon, anime, CGI, plastic skin, AI arti
 ```
 
 <a id="poster-365"></a>
-### 855. 海邊夜色強閃風吹髮絲抓拍
+### 888. 海邊夜色強閃風吹髮絲抓拍
 
 作者 [@MissDelulu9](https://x.com/MissDelulu9) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-365#poster-365)** · [原帖](https://x.com/MissDelulu9/status/2077960427779076489)
 
@@ -622,7 +643,7 @@ Bright smartphone flash illuminates her from the front, creating strong contrast
 ```
 
 <a id="poster-366"></a>
-### 856. 純黑影棚紅唇粗針織高冷大片
+### 889. 純黑影棚紅唇粗針織高冷大片
 
 作者 [@Aqsahere_](https://x.com/Aqsahere_) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-366#poster-366)** · [原帖](https://x.com/Aqsahere_/status/2076917564060627397)
 
@@ -641,7 +662,7 @@ blurry, low resolution, low quality, bad anatomy, extra fingers, deformed hands,
 ```
 
 <a id="poster-367"></a>
-### 857. 寶藍毛衣與同色針織口罩雙組寫真
+### 890. 寶藍毛衣與同色針織口罩雙組寫真
 
 作者 [@Lianaalane](https://x.com/Lianaalane) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-367#poster-367)** · [原帖](https://x.com/Lianaalane/status/2123964230890348559)
 
@@ -658,7 +679,7 @@ Create two separate pictures of the same beautiful young woman from the referenc
 ```
 
 <a id="poster-368"></a>
-### 858. 七重實驗肌理分區上下雙聯海報
+### 891. 七重實驗肌理分區上下雙聯海報
 
 作者 [@Sairah_0](https://x.com/Sairah_0) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-368#poster-368)** · [原帖](https://x.com/Sairah_0/status/2112779843251376490)
 
@@ -703,7 +724,7 @@ OUTPUT: One high-definition 3:4 vertical poster with equal top and bottom halves
 ```
 
 <a id="poster-369"></a>
-### 859. 銀紫長髮商場明亮逛街抓拍
+### 892. 銀紫長髮商場明亮逛街抓拍
 
 作者 [@johnAGI168](https://x.com/johnAGI168) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-369#poster-369)** · [原帖](https://x.com/johnAGI168/status/2076595092391927864)
 
@@ -718,7 +739,7 @@ A candid photograph of a beautiful young East Asian woman in her early 20s stand
 ```
 
 <a id="poster-370"></a>
-### 860. 鈷藍色韓文大字劇場街頭海報
+### 893. 鈷藍色韓文大字劇場街頭海報
 
 作者 [@doctorwasif](https://x.com/doctorwasif) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-370#poster-370)** · [原帖](https://x.com/doctorwasif/status/2074351353611358488)
 
@@ -736,7 +757,7 @@ In the upper right corner, small and neatly arranged event information text in r
 ```
 
 <a id="poster-371"></a>
-### 861. 香檳金高訂刺繡 Vogue 大片
+### 894. 香檳金高訂刺繡 Vogue 大片
 
 作者 [@MissDelulu9](https://x.com/MissDelulu9) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-371#poster-371)** · [原帖](https://x.com/MissDelulu9/status/2077230666303815819)
 
@@ -757,7 +778,7 @@ Captured from a cinematic low angle using an 85mm lens with shallow depth of fie
 ```
 
 <a id="poster-372"></a>
-### 862. 藝術畫廊瑞士字體海報前極簡人像
+### 895. 藝術畫廊瑞士字體海報前極簡人像
 
 作者 [@ChillaiKalan__](https://x.com/ChillaiKalan__) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-372#poster-372)** · [原帖](https://x.com/ChillaiKalan__/status/2074342833515855902)
 
@@ -788,7 +809,7 @@ low quality, blurry, oversaturated colors, heavy makeup, exaggerated facial feat
 ```
 
 <a id="poster-373"></a>
-### 863. 東方禪意赤橘紗簾剪影極簡海報
+### 896. 東方禪意赤橘紗簾剪影極簡海報
 
 作者 [@liyue_ai](https://x.com/liyue_ai) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-373#poster-373)** · [原帖](https://x.com/liyue_ai/status/2076213533206106597)
 
@@ -812,7 +833,7 @@ low quality, blurry, oversaturated colors, heavy makeup, exaggerated facial feat
 ```
 
 <a id="poster-374"></a>
-### 864. 碧藍海濱粉開襟衫白裙度假人像
+### 897. 碧藍海濱粉開襟衫白裙度假人像
 
 作者 [@Aqsahere_](https://x.com/Aqsahere_) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-374#poster-374)** · [原帖](https://x.com/Aqsahere_/status/2076207952105713762)
 
@@ -833,7 +854,7 @@ summer aesthetic, seaside portrait, ocean breeze, soft pastel colors, feminine e
 ```
 
 <a id="poster-375"></a>
-### 865. 白色小家電三十週年極簡紀念展海報
+### 898. 白色小家電三十週年極簡紀念展海報
 
 作者 [@xiaoxiaodong](https://x.com/xiaoxiaodong) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-375#poster-375)** · [原帖](https://x.com/xiaoxiaodong/status/2120876175656710416)
 
@@ -851,7 +872,7 @@ summer aesthetic, seaside portrait, ocean breeze, soft pastel colors, feminine e
 ```
 
 <a id="poster-376"></a>
-### 866. 數位折射階梯柵格雙聯編輯海報
+### 899. 數位折射階梯柵格雙聯編輯海報
 
 作者 [@xiaoxiaodong](https://x.com/xiaoxiaodong) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-376#poster-376)** · [原帖](https://x.com/xiaoxiaodong/status/2125999282805449073)
 
@@ -868,7 +889,7 @@ summer aesthetic, seaside portrait, ocean breeze, soft pastel colors, feminine e
 ```
 
 <a id="poster-377"></a>
-### 867. 高空頂層豪宅日落西裝男士人像
+### 900. 高空頂層豪宅日落西裝男士人像
 
 作者 [@jzaib4269](https://x.com/jzaib4269) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-377#poster-377)** · [原帖](https://x.com/jzaib4269/status/2074089139088023993)
 
@@ -884,7 +905,7 @@ Behind him, floor-to-ceiling glass windows reveal a breathtaking city skyline gl
 ```
 
 <a id="poster-378"></a>
-### 868. 機場航廈午後日光純真自拍
+### 901. 機場航廈午後日光純真自拍
 
 作者 [@jzaib4269](https://x.com/jzaib4269) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-378#poster-378)** · [原帖](https://x.com/jzaib4269/status/2078307037755101314)
 
@@ -901,7 +922,7 @@ Highly detailed skin texture, natural facial proportions, realistic hair strands
 ```
 
 <a id="poster-379"></a>
-### 869. 復古白車天窗櫻花漫天春日人像
+### 902. 復古白車天窗櫻花漫天春日人像
 
 作者 [@Aqsahere_](https://x.com/Aqsahere_) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-379#poster-379)** · [原帖](https://x.com/Aqsahere_/status/2076324192853823517)
 
@@ -922,7 +943,7 @@ spring blossom aesthetic, cherry blossoms, vintage car, travel photography, cozy
 ```
 
 <a id="poster-380"></a>
-### 870. 東方水墨木刻線描留白封面海報
+### 903. 東方水墨木刻線描留白封面海報
 
 作者 [@xiaoxiaodong](https://x.com/xiaoxiaodong) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-380#poster-380)** · [原帖](https://x.com/xiaoxiaodong/status/2121587331371290946)
 
@@ -937,7 +958,7 @@ spring blossom aesthetic, cherry blossoms, vintage car, travel photography, cozy
 ```
 
 <a id="poster-381"></a>
-### 871. 地中海晴空九宮格時尚樣片合集
+### 904. 地中海晴空九宮格時尚樣片合集
 
 作者 [@aniyaintel](https://x.com/aniyaintel) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-381#poster-381)** · [原帖](https://x.com/aniyaintel/status/2116939838356345235)
 
@@ -960,7 +981,7 @@ Alternate 35mm full-body compositions with intimate 85mm portraits. Authentic sk
 ```
 
 <a id="poster-382"></a>
-### 872. 暮色海濱步道風衣連身褲人像
+### 905. 暮色海濱步道風衣連身褲人像
 
 作者 [@Emmma___0](https://x.com/Emmma___0) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-382#poster-382)** · [原帖](https://x.com/Emmma___0/status/2117475829840257141)
 
@@ -977,7 +998,7 @@ Clothing: a black fitted jumpsuit with long sleeves and a high, fully covered ne
 ```
 
 <a id="poster-383"></a>
-### 873. 滑板公園蟲視角紅球衣廣角大片
+### 906. 滑板公園蟲視角紅球衣廣角大片
 
 作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-383#poster-383)** · [原帖](https://x.com/Naiknelofar788/status/2076487175114576057)
 
@@ -999,7 +1020,7 @@ subject_and_outfit_formula": "A stylish young East Asian woman with a confident 
 ```
 
 <a id="poster-384"></a>
-### 874. 廚房冰箱前低角伸手取物抓拍
+### 907. 廚房冰箱前低角伸手取物抓拍
 
 作者 [@jzaib4269](https://x.com/jzaib4269) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-384#poster-384)** · [原帖](https://x.com/jzaib4269/status/2076497056001339754)
 
@@ -1018,7 +1039,7 @@ Style: Ultra-photorealistic, candid documentary photography, cinematic snapshot,
 ```
 
 <a id="poster-385"></a>
-### 875. 復古公寓廚房檯面文藝少女寫真
+### 908. 復古公寓廚房檯面文藝少女寫真
 
 作者 [@CliQi_AI](https://x.com/CliQi_AI) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-385#poster-385)** · [原帖](https://x.com/CliQi_AI/status/2076486773530841329)
 
@@ -1122,7 +1143,7 @@ No AI look
 ```
 
 <a id="poster-386"></a>
-### 876. 2099 賽博雨夜藍瞳風衣大片
+### 909. 2099 賽博雨夜藍瞳風衣大片
 
 作者 [@mon010_de](https://x.com/mon010_de) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-386#poster-386)** · [原帖](https://x.com/mon010_de/status/2117099197984112704)
 
@@ -1163,7 +1184,7 @@ Pro tip: For an AI video, start with the character standing still in the rain, t
 ```
 
 <a id="poster-387"></a>
-### 877. 咖啡館攝影與水彩手帳分欄海報
+### 910. 咖啡館攝影與水彩手帳分欄海報
 
 作者 [@Taaruk_](https://x.com/Taaruk_) · 4:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-387#poster-387)** · [原帖](https://x.com/Taaruk_/status/2093931420079321245)
 
@@ -1180,7 +1201,7 @@ Create a cohesive editorial travel-journal image inspired by the provided refere
 ```
 
 <a id="poster-388"></a>
-### 878. 韓系簡約手繪塗鴉生活插畫
+### 911. 韓系簡約手繪塗鴉生活插畫
 
 作者 [@Sairah_0](https://x.com/Sairah_0) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-388#poster-388)** · [原帖](https://x.com/Sairah_0/status/2072237844794585184)
 
@@ -1245,7 +1266,7 @@ over-rendered characters.
 ```
 
 <a id="poster-389"></a>
-### 879. 復古日系賽璐珞旅行時尚海報
+### 912. 復古日系賽璐珞旅行時尚海報
 
 作者 [@yyyole](https://x.com/yyyole) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-389#poster-389)** · [原帖](https://x.com/yyyole/status/2073774407181643780)
 
@@ -1260,7 +1281,7 @@ over-rendered characters.
 ```
 
 <a id="poster-390"></a>
-### 880. 暗調炭灰高訂男裝攝影棚海報
+### 913. 暗調炭灰高訂男裝攝影棚海報
 
 作者 [@john_my07](https://x.com/john_my07) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-390#poster-390)** · [原帖](https://x.com/john_my07/status/2075071069073862733)
 
@@ -1277,7 +1298,7 @@ Ultra-realistic DSLR photography, premium men's fashion editorial, shallow depth
 ```
 
 <a id="poster-391"></a>
-### 881. 高對比黑白輪廓字體實驗海報
+### 914. 高對比黑白輪廓字體實驗海報
 
 作者 [@HustleXR](https://x.com/HustleXR) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-391#poster-391)** · [原帖](https://x.com/HustleXR/status/2093206386012230000)
 
@@ -1292,7 +1313,7 @@ High-contrast black and white typographic portrait poster of [HUMAN], shown in s
 ```
 
 <a id="poster-392"></a>
-### 882. 手持白雛菊清冷少女極簡棚拍
+### 915. 手持白雛菊清冷少女極簡棚拍
 
 作者 [@saniaspeaks_](https://x.com/saniaspeaks_) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-392#poster-392)** · [原帖](https://x.com/saniaspeaks_/status/2073617594355966094)
 
@@ -1307,7 +1328,7 @@ A soft minimalist portrait of a young woman with sleek dark violet-black bob hai
 ```
 
 <a id="poster-393"></a>
-### 883. 復古水彩鋼筆城市公園天際線海報
+### 916. 復古水彩鋼筆城市公園天際線海報
 
 作者 [@Taaruk_](https://x.com/Taaruk_) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-393#poster-393)** · [原帖](https://x.com/Taaruk_/status/2090307485374578755)
 
@@ -1322,7 +1343,7 @@ Create a vertical editorial travel illustration inspired by vintage European tra
 ```
 
 <a id="poster-394"></a>
-### 884. 先鋒雜誌風日常Cosplay海報
+### 917. 先鋒雜誌風日常Cosplay海報
 
 作者 [@VoxcatAI](https://x.com/VoxcatAI) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-394#poster-394)** · [原帖](https://x.com/VoxcatAI/status/2070303665773310258)
 
@@ -1349,7 +1370,7 @@ Create a vertical editorial travel illustration inspired by vintage European tra
 ```
 
 <a id="poster-395"></a>
-### 885. 厚塗刮刀肌理建築油畫藝術版畫
+### 918. 厚塗刮刀肌理建築油畫藝術版畫
 
 作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-395#poster-395)** · [原帖](https://x.com/Naiknelofar788/status/2093948869000495565)
 
@@ -1392,7 +1413,7 @@ Vertical composition, centered architecture, generous off-white negative space a
 ```
 
 <a id="poster-396"></a>
-### 886. 瑞士先鋒四宮格模組化排版海報
+### 919. 瑞士先鋒四宮格模組化排版海報
 
 作者 [@SimplyAnnisa](https://x.com/SimplyAnnisa) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-396#poster-396)** · [原帖](https://x.com/SimplyAnnisa/status/2073433391530455535)
 
@@ -1407,7 +1428,7 @@ Avant-garde graphic design poster page, elegant editorial layout, off-white back
 ```
 
 <a id="poster-397"></a>
-### 887. 藍莓檸檬冰飲飛濺商業廣告海報
+### 920. 藍莓檸檬冰飲飛濺商業廣告海報
 
 作者 [@rovvmut_](https://x.com/rovvmut_) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-397#poster-397)** · [原帖](https://x.com/rovvmut_/status/2073638890842517632)
 
@@ -1427,7 +1448,7 @@ Use a minimal luxury branding style with excellent typography hierarchy and gene
 ```
 
 <a id="poster-398"></a>
-### 888. 街頭彩色塗鴉牆前iPhone日常街拍
+### 921. 街頭彩色塗鴉牆前iPhone日常街拍
 
 作者 [@saniaspeaks_](https://x.com/saniaspeaks_) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-398#poster-398)** · [原帖](https://x.com/saniaspeaks_/status/2072522340337090717)
 
@@ -1442,7 +1463,7 @@ Photorealistic candid iPhone snapshot of a stylish young East Asian woman standi
 ```
 
 <a id="poster-399"></a>
-### 889. 雨境3D CG東方水系幻想角色海報
+### 922. 雨境3D CG東方水系幻想角色海報
 
 作者 [@liyue_ai](https://x.com/liyue_ai) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-399#poster-399)** · [原帖](https://x.com/liyue_ai/status/2065107695557075460)
 
@@ -1471,7 +1492,7 @@ high detail 3D CG render, Unreal Engine quality, Octane render look, cinematic l
 ```
 
 <a id="poster-400"></a>
-### 890. 昏暗地下停車場動態模糊街拍抓拍
+### 923. 昏暗地下停車場動態模糊街拍抓拍
 
 作者 [@Ciri_ai](https://x.com/Ciri_ai) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-400#poster-400)** · [原帖](https://x.com/Ciri_ai/status/2073808543141245317)
 
@@ -1488,7 +1509,7 @@ the other hand holding a jacket at her side, skirt swinging slightly, handheld e
 ```
 
 <a id="poster-401"></a>
-### 891. 手工立體剪紙微縮鄉村人像畫
+### 924. 手工立體剪紙微縮鄉村人像畫
 
 作者 [@AiwithLariab](https://x.com/AiwithLariab) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-401#poster-401)** · [原帖](https://x.com/AiwithLariab/status/2090297565732585554)
 
@@ -1585,7 +1606,7 @@ Vertical 4:5 portrait composition, full-body framing, ultra-detailed, high resol
 ```
 
 <a id="poster-402"></a>
-### 892. 手作橡皮章旅行手記分欄海報
+### 925. 手作橡皮章旅行手記分欄海報
 
 作者 [@aiwithyasmina](https://x.com/aiwithyasmina) · 4:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-402#poster-402)** · [原帖](https://x.com/aiwithyasmina/status/2092221482139349307)
 
@@ -1736,7 +1757,7 @@ Obvious dividing lines, circular seals, postage-stamp borders, perforations, wax
 ```
 
 <a id="poster-403"></a>
-### 893. 浮世繪足球武士與國家守護獸史詩海報
+### 926. 浮世繪足球武士與國家守護獸史詩海報
 
 作者 [@Taaruk_](https://x.com/Taaruk_) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-403#poster-403)** · [原帖](https://x.com/Taaruk_/status/2073614059971531121)
 
@@ -1760,7 +1781,7 @@ Japanese samurai, ukiyo-e, Hokusai waves, fantasy sports poster, mythical guardi
 ```
 
 <a id="poster-404"></a>
-### 894. 四格黑白疊框配彩色前景剪貼海報
+### 927. 四格黑白疊框配彩色前景剪貼海報
 
 作者 [@harboriis](https://x.com/harboriis) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-404#poster-404)** · [原帖](https://x.com/harboriis/status/2075084550192103712)
 
@@ -1775,7 +1796,7 @@ Modern Editorial Collage Poster Design, The Background Features Four Stacked Rou
 ```
 
 <a id="poster-405"></a>
-### 895. 月夜窗畔冷調國風漢服柔光寫真
+### 928. 月夜窗畔冷調國風漢服柔光寫真
 
 作者 [@BubbleBrain](https://x.com/BubbleBrain) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-405#poster-405)** · [原帖](https://x.com/BubbleBrain/status/2069588590158561671)
 
@@ -1798,7 +1819,7 @@ Mood: quiet, ethereal, elegant, and intimate. Cold moonlit guofeng beauty, soft 
 ```
 
 <a id="poster-406"></a>
-### 896. 黑白林布蘭光足壇傳奇優雅肖像
+### 929. 黑白林布蘭光足壇傳奇優雅肖像
 
 作者 [@Taaruk_](https://x.com/Taaruk_) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-406#poster-406)** · [原帖](https://x.com/Taaruk_/status/2073804037372448984)
 
@@ -1815,7 +1836,7 @@ Shot in a professional photography studio with a seamless dark gray gradient bac
 ```
 
 <a id="poster-407"></a>
-### 897. 柔粉彩極簡商業美食飲品攝影棚海報
+### 930. 柔粉彩極簡商業美食飲品攝影棚海報
 
 作者 [@SimplyAnnisa](https://x.com/SimplyAnnisa) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-407#poster-407)** · [原帖](https://x.com/SimplyAnnisa/status/2075111363064848511)
 
@@ -1832,7 +1853,7 @@ Use the uploaded food/beverage image as the main reference. Preserve the exact p
 ```
 
 <a id="poster-408"></a>
-### 898. 東方禪意秋日銀杏青黛階梯極簡海報
+### 931. 東方禪意秋日銀杏青黛階梯極簡海報
 
 作者 [@liyue_ai](https://x.com/liyue_ai) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-408#poster-408)** · [原帖](https://x.com/liyue_ai/status/2075456342589096113)
 
@@ -1856,7 +1877,7 @@ Use the uploaded food/beverage image as the main reference. Preserve the exact p
 ```
 
 <a id="poster-409"></a>
-### 899. 暗調攝影棚金色亮片花卉禮服紅毯大片
+### 932. 暗調攝影棚金色亮片花卉禮服紅毯大片
 
 作者 [@TaliaAariz](https://x.com/TaliaAariz) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-409#poster-409)** · [原帖](https://x.com/TaliaAariz/status/2075497033352269828)
 
@@ -1871,7 +1892,7 @@ Glamorous girl with long voluminous wavy blonde hair, soft glam makeup with wing
 ```
 
 <a id="poster-410"></a>
-### 900. 陽光斑馬線回眸落花低視角街拍大片
+### 933. 陽光斑馬線回眸落花低視角街拍大片
 
 作者 [@MissDelulu9](https://x.com/MissDelulu9) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-410#poster-410)** · [原帖](https://x.com/MissDelulu9/status/2073604918926262459)
 
@@ -1892,7 +1913,7 @@ Fujifilm Classic Negative color science, vibrant blues, deep architectural green
 ```
 
 <a id="poster-411"></a>
-### 901. 復古幾何賽車低視角收藏海報模板
+### 934. 復古幾何賽車低視角收藏海報模板
 
 作者 [@kingofdairyque](https://x.com/kingofdairyque) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-411#poster-411)** · [原帖](https://x.com/kingofdairyque/status/2073329110059978822)
 
@@ -1907,7 +1928,7 @@ Retro motorsport poster for [CAR], 4:5 vertical. Show a front-facing low-angle h
 ```
 
 <a id="poster-412"></a>
-### 902. 寫實人像與素描草圖混搭手帳拼貼
+### 935. 寫實人像與素描草圖混搭手帳拼貼
 
 作者 [@Sairah_0](https://x.com/Sairah_0) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-412#poster-412)** · [原帖](https://x.com/Sairah_0/status/2074724643609485612)
 
@@ -1922,7 +1943,7 @@ Create a premium editorial scrapbook collage featuring [SUBJECT] standing full-b
 ```
 
 <a id="poster-413"></a>
-### 903. 戶外天台拳擊手破層巨型字體運動海報
+### 936. 戶外天台拳擊手破層巨型字體運動海報
 
 作者 [@im_shahid7](https://x.com/im_shahid7) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-413#poster-413)** · [原帖](https://x.com/im_shahid7/status/2076683762172080615)
 
@@ -1937,7 +1958,7 @@ Create a 4:5 full-bleed editorial action poster for STRIKE SPORT. The brand’s 
 ```
 
 <a id="poster-414"></a>
-### 904. Y2K千禧復古做舊紙張手帳情緒板海報
+### 937. Y2K千禧復古做舊紙張手帳情緒板海報
 
 作者 [@Ziha_ai](https://x.com/Ziha_ai) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-414#poster-414)** · [原帖](https://x.com/Ziha_ai/status/2073988777379561821)
 
@@ -2001,7 +2022,7 @@ Negative Prompt: low quality, blurry, oversaturated colors, modern minimalist st
 ```
 
 <a id="poster-415"></a>
-### 905. 里斯本日落黃金光街頭漫步質感人像
+### 938. 里斯本日落黃金光街頭漫步質感人像
 
 作者 [@john_my07](https://x.com/john_my07) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-415#poster-415)** · [原帖](https://x.com/john_my07/status/2073663128202817960)
 
@@ -2016,7 +2037,7 @@ Photorealistic cinematic portrait of a young Portuguese woman strolling through 
 ```
 
 <a id="poster-416"></a>
-### 906. 足壇巨星多格手帳風賽場拼貼海報
+### 939. 足壇巨星多格手帳風賽場拼貼海報
 
 作者 [@frametheory058](https://x.com/frametheory058) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-416#poster-416)** · [原帖](https://x.com/frametheory058/status/2073349659284959274)
 
@@ -2047,7 +2068,7 @@ Aspect Ratio: 4:5.
 ```
 
 <a id="poster-417"></a>
-### 907. 柯達底片藍調與暗夜三組電影感人像
+### 940. 柯達底片藍調與暗夜三組電影感人像
 
 作者 [@Emmma___0](https://x.com/Emmma___0) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-417#poster-417)** · [原帖](https://x.com/Emmma___0/status/2073679914184692182)
 
@@ -2083,7 +2104,7 @@ Plastic skin, oversharpening, HDR, oversaturated colors, cartoon, CGI, waxy skin
 ```
 
 <a id="poster-418"></a>
-### 908. 秋楓古渡唐風輕紗仙俠女主敘事寫真
+### 941. 秋楓古渡唐風輕紗仙俠女主敘事寫真
 
 作者 [@liyue_ai](https://x.com/liyue_ai) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-418#poster-418)** · [原帖](https://x.com/liyue_ai/status/2075951932401959182)
 
@@ -2104,7 +2125,7 @@ Plastic skin, oversharpening, HDR, oversaturated colors, cartoon, CGI, waxy skin
 ```
 
 <a id="poster-419"></a>
-### 909. 金色斜陽現代豪宅沙發極簡男裝人像
+### 942. 金色斜陽現代豪宅沙發極簡男裝人像
 
 作者 [@auqibhabib](https://x.com/auqibhabib) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-419#poster-419)** · [原帖](https://x.com/auqibhabib/status/2075226842626412769)
 
@@ -2127,7 +2148,7 @@ Negative prompt: cartoon, CGI, illustration, anime, painting, overprocessed skin
 ```
 
 <a id="poster-420"></a>
-### 910. 日系雜誌感雙身影深紅巨字排印海報
+### 943. 日系雜誌感雙身影深紅巨字排印海報
 
 作者 [@harboriis](https://x.com/harboriis) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-420#poster-420)** · [原帖](https://x.com/harboriis/status/2075424378703970588)
 
@@ -2161,7 +2182,7 @@ Aspect Ratio: 9:16 vertical.
 ```
 
 <a id="poster-421"></a>
-### 911. 黑白攝影棚巨幅側臉投影高訂西裝肖像
+### 944. 黑白攝影棚巨幅側臉投影高訂西裝肖像
 
 作者 [@harboriis](https://x.com/harboriis) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-421#poster-421)** · [原帖](https://x.com/harboriis/status/2071802903271182836)
 
@@ -2182,7 +2203,7 @@ Negative Prompt: Color, smile, text, watermark, logo, extra people, extra limbs,
 ```
 
 <a id="poster-422"></a>
-### 912. 奢華海島渡假村八幕黃金時刻分鏡海報
+### 945. 奢華海島渡假村八幕黃金時刻分鏡海報
 
 作者 [@Strength04_X](https://x.com/Strength04_X) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-422#poster-422)** · [原帖](https://x.com/Strength04_X/status/2081977119811522597)
 
@@ -2221,6 +2242,695 @@ STORYBOARD:
 
 STYLE:
 Four Seasons / Aman Resorts aesthetic, cinematic travel photography, warm golden hour lighting, luxury editorial magazine, ultra realistic, 8K.
+```
+
+<a id="poster-423"></a>
+### 946. 奢華網球運動時尚三格拼貼海報
+
+作者 [@aniyaintel](https://x.com/aniyaintel) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-423#poster-423)** · [原帖](https://x.com/aniyaintel/status/2128707338840498346)
+
+深綠球場背景與醒目排版結合的三格運動時尚大片拼貼，展現自信網球女運動員風采。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-423#poster-423"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/poster-423.webp" width="480" alt="奢華網球運動時尚三格拼貼海報 – GPT Image 2"></a>
+
+**提示詞:**
+
+```text
+Cinematic sports fashion collage, 3-panel layout, top panel large hero shot of a female tennis athlete sitting confidently on an oversized tilted tennis racket, deep green luxury court backdrop, reflective glossy floor, bold oversized typography “PRECISION” in background, dramatic editorial lighting, ultra-clean composition, high-fashion athletic aesthetic
+
+bottom left panel: close-up portrait of the athlete with glowing skin, minimal makeup, soft light, text “FOCUS” and “FUEL” placed subtly
+
+bottom right panel: full-body crouched pose holding racket, strong posture, text “DISCIPLINE DRIVES DOMINANCE”, grid-based layout lines, premium sports branding feel
+
+consistent color grading, dark green and white palette, sharp details, cinematic shadows, luxury campaign style, 1: 1 aspect ratio
+Give like this with different text
+```
+
+<a id="poster-424"></a>
+### 947. 紅寶石絲絨晚禮服宴會時尚肖像
+
+作者 [@TaliaAariz](https://x.com/TaliaAariz) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-424#poster-424)** · [原帖](https://x.com/TaliaAariz/status/2109274485366907362)
+
+身著深紅絲絨露肩長裙與鑽石珠寶的女性置身暖光奢華宴會廳，呈現雜誌封面級寫實大片。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-424#poster-424"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/poster-424.webp" width="320" alt="紅寶石絲絨晚禮服宴會時尚肖像 – GPT Image 2"></a>
+
+**提示詞:**
+
+```text
+A stunning ultra-realistic 8K luxury fashion editorial portrait of an elegant adult woman with long, voluminous chestnut-brown waves, soft face-framing strands, luminous fair skin, hazel-green eyes, delicate facial features, and glossy rose-pink lips, wearing an exquisite deep ruby-red velvet evening gown featuring a sculpted sweetheart neckline, intricate pleated draping across the bodice, an off-the-shoulder design, flowing floor-length fabric, and dramatic cape-like sleeves cascading elegantly from her arms, paired with a sparkling diamond statement necklace, matching chandelier earrings, and a luxurious diamond bracelet. She poses gracefully with her hands resting delicately near her thigh, gazing directly into the camera with a confident, soft expression. The setting is an elegant upscale ballroom with a dark, warm-toned background, golden ambient lights, and a subtle mirror reflection behind her, creating a glamorous red-carpet atmosphere. Professional luxury fashion photography, cinematic warm lighting, soft highlights on the skin, realistic velvet texture, intricate fabric details, natural body proportions, shallow depth of field, 85mm portrait lens, crisp facial focus, sophisticated color grading, photorealistic skin texture, high-end magazine cover aesthetic, vertical 9:16 composition.
+```
+
+<a id="poster-425"></a>
+### 948. 巨型足球創意運動廣告海報
+
+作者 [@AIwithkhan](https://x.com/AIwithkhan) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-425#poster-425)** · [原帖](https://x.com/AIwithkhan/status/2129227747688128616)
+
+焦糖橙攝影棚背景中，身著紅白球衣的女足運動員自信坐於巨型足球之上，搭配醒目潮流英文排版。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-425#poster-425"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/poster-425.webp" width="480" alt="巨型足球創意運動廣告海報 – GPT Image 2"></a>
+
+**提示詞:**
+
+```text
+.
+
+Create a premium, ultra-realistic sports fashion advertisement featuring a confident female football athlete with long dark braided hair, wearing a stylish red-and-white football jersey (number 10), matching shorts, white football socks with red stripes, and professional football cleats.
+
+Position a gigantic black-and-white football as a monumental sculptural element. The female athlete is seated casually on top of the oversized football, one knee raised and the other leg extended naturally, creating a powerful, confident editorial pose.
+
+Use a dramatic burnt-orange studio backdrop with enormous cream-colored typography reading “GAME ON” behind the athlete, extending almost edge-to-edge. On the right side, add neatly stacked text reading “PLAY / TRAIN / COMPETE / WIN”, accompanied by a subtle red graphic underline and a minimalist sports emblem.
+
+Place everything on a glossy reflective floor with realistic shadows, cinematic studio lighting, rich textures, and premium commercial photography aesthetics.
+
+Art direction: Bold sports campaign, luxury athletic editorial, striking typography, sophisticated composition, photorealistic skin and fabric details, professional advertising photography.
+
+Aspect ratio: 1:1.
+```
+
+<a id="poster-426"></a>
+### 949. 文藝片陽光特寫飄髮人像劇照
+
+作者 [@Sairah_0](https://x.com/Sairah_0) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-426#poster-426)** · [原帖](https://x.com/Sairah_0/status/2081595356157292624)
+
+基於參考圖嚴格還原容貌的極近距離陽光人像，髮絲隨回眸輕揚，充滿細膩底片顆粒與文藝片質感。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-426#poster-426"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/poster-426.webp" width="320" alt="文藝片陽光特寫飄髮人像劇照 – GPT Image 2"></a>
+
+> 📎 這則需要你自己上傳參考圖。
+
+**提示詞:**
+
+```text
+Strictly preserve the appearance 1:1 from the uploaded reference photo: facial features, proportions, eye shape, nose, lips, natural asymmetry, and skin texture; no beautification or idealization. Cinematic look.
+
+Long, straight hair. Makeup: glowing skin, subtle contouring, dusty rose lips, long eyelashes, and softly blended winged eyeliner. An extremely close cinematic portrait. The camera is almost touching the face, shot with an 85mm lens and a very shallow depth of field. The girl sharply turns toward the camera after movement, with her hair flying chaotically across her face and partially covering one eye. Her hands are hidden inside an oversized light pink cotton shirt with thin vertical white stripes, worn off one shoulder, with the sleeve slightly slipped down and pressed against her shoulder and chin. Her expression is soft, natural, and unposed, with a gentle, sweet half-smile. Focus is only on the eyes and the line of the lips, while everything else melts into soft film grain.
+
+The framing is intentionally broken, with part of the head and shoulder cropped out. Bright, sunlit lighting, like a film still from an arthouse movie. The atmosphere is strange, intimate, and deeply cinematic.
+```
+
+<a id="poster-427"></a>
+### 950. 3D破框Y2K運動潮牌雜誌海報
+
+作者 [@Wareenaa](https://x.com/Wareenaa) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-427#poster-427)** · [原帖](https://x.com/Wareenaa/status/2121448867476676692)
+
+紫髮短髮女孩以強烈低角度透視衝出橄欖綠撕紙海報邊框，融合塗鴉氣泡與品牌標籤的Y2K潮牌廣告。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-427#poster-427"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/poster-427.webp" width="320" alt="3D破框Y2K運動潮牌雜誌海報 – GPT Image 2"></a>
+
+> 📎 這則需要你自己上傳參考圖。
+
+**提示詞:**
+
+```text
+Create a hyper-realistic 3D pop-out fashion poster featuring the same young adult female character from the reference image, preserving her signature vivid violet-purple chin-length bob with soft straight bangs, fair porcelain skin, natural freckles across her nose and cheeks, hazel/light-brown almond-shaped eyes, delicate facial features, glossy lips, and slim physique.
+
+Show her breaking out of a magazine poster frame in a dynamic low-angle full-body pose. One arm reaches forward toward the camera with an open hand while one leg is lifted prominently toward the viewer, creating an impressive 3D perspective effect. She wears a white crop top, an oversized white shirt loosely falling off her shoulders, high-waisted teal-green track pants with thick white side stripes, chunky white platform sneakers, slim white-framed retro sunglasses, and small hoop earrings.
+
+The background features a bright olive-green textured poster design with torn-paper edges and bold typography reading "STEP OUT" in large white and green letters. Add a handwritten speech bubble saying "not your basic track pants." with an arrow, a paperclip-pinned brand label reading "WEARDUDS", and the tagline "made to stand out." alongside a barcode graphic and the text "comfort | style | you".
+
+Use bright punchy studio lighting, high contrast, realistic shadows, dramatic perspective, detailed clothing textures, natural skin rendering, cinematic depth, premium Y2K sporty streetwear advertising aesthetic, photorealistic, ultra-detailed 8K, professional fashion campaign quality.
+```
+
+<a id="poster-429"></a>
+### 951. 超現實瓷白面孔與緋紅之手概念肖像
+
+作者 [@iamrealsnow](https://x.com/iamrealsnow) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-429#poster-429)** · [原帖](https://x.com/iamrealsnow/status/2075548997117432275)
+
+極簡對稱構圖中，霧面瓷白閉眼面龐被多雙鮮紅寫實雙手環繞輕覆，極具美術館級當代超現實張力。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-429#poster-429"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/poster-429.webp" width="320" alt="超現實瓷白面孔與緋紅之手概念肖像 – GPT Image 2"></a>
+
+**提示詞:**
+
+```text
+Ultra-realistic surreal conceptual portrait of a flawless matte porcelain-white female face with closed eyes and pale white lips, centered in a perfectly symmetrical composition. Multiple vivid crimson red human hands emerge from behind and around the head, gently yet firmly covering the eyes, forehead, cheeks, jawline, and neck, creating an artistic illusion of being surrounded by hands. The hands feature ultra-detailed skin texture, realistic fingernails, soft wrinkles, and lifelike anatomy. Smooth sculptural facial features with flawless skin, minimalistic expression, and no visible hair. Soft diffused cinematic studio lighting, high contrast between the white face and deep red hands, subtle ambient shadows, premium editorial fine art photography, monochromatic gray gradient background, luxury gallery aesthetic, surreal symbolism, hyper-realistic 3D rendering, extreme detail, ultra sharp focus, perfect symmetry, depth of field, volumetric lighting, Octane Render, Unreal Engine, 8K, HDR, masterpiece, museum-quality contemporary surrealism.
+```
+
+<a id="poster-430"></a>
+### 952. 好萊塢動作大片IMAX電影海報
+
+作者 [@iamrealsnow](https://x.com/iamrealsnow) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-430#poster-430)** · [原帖](https://x.com/iamrealsnow/status/2073092404278960148)
+
+將自訂人像融入身穿黑色戰術甲的主角形象，背後是夜雨爆破都市與金屬質感《SHADOW PROTOCOL》片名排版。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-430#poster-430"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/poster-430.webp" width="320" alt="好萊塢動作大片IMAX電影海報 – GPT Image 2"></a>
+
+**提示詞:**
+
+```text
+Create an epic Hollywood blockbuster movie poster featuring [YOUR FACE] as the lead protagonist. Ultra photorealistic, intense cinematic lighting, sharp facial details, confident expression, stylish slightly windswept hair, wearing a tailored black tactical suit with subtle futuristic armor accents. Standing in the foreground with a heroic pose, overlooking a sprawling modern metropolis at night. Massive explosions, burning vehicles, helicopters, smoke, rain, dramatic clouds, flying debris, and cinematic lens flares fill the background. Blue and orange Hollywood color grading, volumetric lighting, realistic reflections, IMAX quality, high contrast, premium movie poster composition, award-winning cinematography, razor-sharp focus, ultra detailed skin texture, 8K realism.
+
+Large metallic title at the bottom:
+"SHADOW PROTOCOL"
+
+Tagline:
+"One Man. One Mission. No Second Chances."
+
+Include realistic movie credits, production logos, Dolby Cinema, IMAX branding, subtle film grain, premium typography, and authentic Hollywood blockbuster poster layout. Vertical 2:3 aspect ratio, masterpiece quality.
+```
+
+<a id="poster-431"></a>
+### 953. 海景陽台老錢風男士度假時尚人像
+
+作者 [@auqibhabib](https://x.com/auqibhabib) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-431#poster-431)** · [原帖](https://x.com/auqibhabib/status/2072968738266284051)
+
+晨光下的海景大理石露台上，身穿橄欖綠亞麻襯衫與黑寬褲、手拿咖啡的男士演繹鬆弛靜奢度假大片。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-431#poster-431"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/poster-431.webp" width="320" alt="海景陽台老錢風男士度假時尚人像 – GPT Image 2"></a>
+
+**提示詞:**
+
+```text
+Ultra-realistic luxury lifestyle fashion portrait of a handsome young man standing on a modern oceanfront balcony during bright morning sunlight. He is wearing an olive-green linen button-down shirt with sleeves casually rolled up, oversized black wide-leg trousers, white minimalist sneakers, and premium black sunglasses. He holds a takeaway coffee cup in one hand while the other hand rests in his pocket.
+
+The balcony features elegant cream-colored architecture, polished marble flooring, a glass railing, and a tall potted olive tree beside him. Behind him is a breathtaking panoramic coastline with deep blue ocean water, sandy beach, gentle waves, and lush greenery below. Clear blue sky with no clouds.
+
+Full-body composition, relaxed confident pose, looking away from the camera toward the horizon, luxury vacation aesthetic, old-money style, quiet luxury fashion campaign, natural sunlight casting soft shadows, crisp details, realistic skin texture, high-end editorial photography, travel magazine cover quality.
+
+Shot on a full-frame camera, 85mm lens, f/2.8, ISO 100, HDR, ultra-sharp focus, cinematic color grading, realistic reflections on glass railing, depth and perspective preserved, professional fashion photography, 8K resolution, photorealistic, Instagram luxury influencer style.
+```
+
+<a id="poster-432"></a>
+### 954. 私人飛機停機坪輕奢出行時尚大片
+
+作者 [@ZarnishNael](https://x.com/ZarnishNael) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-432#poster-432)** · [原帖](https://x.com/ZarnishNael/status/2105159550802268607)
+
+晴空下的停機坪上，身著深青色連身褲與披肩大衣、手推行李箱的女性在私人飛機舷梯旁展現俐落奢華氣場。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-432#poster-432"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/poster-432.webp" width="320" alt="私人飛機停機坪輕奢出行時尚大片 – GPT Image 2"></a>
+
+**提示詞:**
+
+```text
+Create a highly realistic luxury travel fashion portrait of an elegant young woman standing on a private airport tarmac beside a sleek private jet. She has long, voluminous wavy dark-brown hair flowing naturally in the breeze, stylish aviator sunglasses, bold red lipstick, and refined natural makeup. She is wearing a sophisticated deep teal fitted jumpsuit with a matching long tailored coat draped over her shoulders, a silver luxury wristwatch, and elegant earrings.
+She is holding the handle of a premium brown designer-style rolling suitcase, standing confidently beside the aircraft stairs. Bright clear blue sky, private jet visible in the background, modern airport hangar and subtle vehicles in the distance. Strong natural daylight, realistic shadows, high-end executive-travel atmosphere, luxury fashion editorial photography, photorealistic skin texture, natural hair strands, realistic fabric details, cinematic depth of field, sharp focus, 4K, premium magazine photography, vertical 4:5 composition.
+```
+
+<a id="poster-433"></a>
+### 955. 實景聖誕街頭手繪Q版人物融合照
+
+作者 [@Sairah_0](https://x.com/Sairah_0) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-433#poster-433)** · [原帖](https://x.com/Sairah_0/status/2091401764360896762)
+
+將參考人物重繪為日系水彩鉛筆Q版角色，巧妙置入藍調時刻燈火璀璨的寫實都市聖誕樹街景之中。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-433#poster-433"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/poster-433.webp" width="320" alt="實景聖誕街頭手繪Q版人物融合照 – GPT Image 2"></a>
+
+> 📎 這則需要你自己上傳參考圖。
+
+**提示詞:**
+
+```text
+Use the uploaded image as the primary reference. Transform the person into a cute, hand-drawn anime/chibi character while preserving the original person’s recognizable facial features, hairstyle, outfit, pose, and accessories.
+
+A cute young woman standing on a modern city street at blue hour, surrounded by tall illuminated skyscrapers and festive Christmas decorations. A huge glowing Christmas tree covered in warm golden lights stands directly behind her, creating a magical holiday atmosphere. The street is filled with elegant decorative lights, pedestrians, modern architecture, and soft evening city illumination.
+
+Render the character in a charming Japanese hand-drawn anime/chibi illustration style with expressive large eyes, soft blush on the cheeks, delicate facial details, textured pencil-and-ink outlines, subtle watercolor-like coloring, and slightly imperfect handmade sketch details. Keep the background photorealistic and highly detailed, creating a beautiful contrast between the illustrated character and the real-world environment.
+
+Cinematic composition, natural perspective, soft evening lighting, warm Christmas glow, realistic background depth, detailed clothing texture, cozy winter atmosphere, high detail, aesthetically pleasing, vertical portrait composition.
+```
+
+<a id="poster-434"></a>
+### 956. 曲面清水混凝土攝影棚日系極簡大片
+
+作者 [@Emmma___0](https://x.com/Emmma___0) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-434#poster-434)** · [原帖](https://x.com/Emmma___0/status/2076138056378458388)
+
+雕塑感曲面混凝土與炭灰建築攝影棚中，身著象牙白與黑色高訂服飾的日本模特兒在頂光柔箱下呈現靜謐高級感。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-434#poster-434"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/poster-434.webp" width="320" alt="曲面清水混凝土攝影棚日系極簡大片 – GPT Image 2"></a>
+
+**提示詞:**
+
+```text
+A stunning young Japanese woman in a high-end fashion studio photoshoot, standing gracefully in a contemporary architectural studio designed with large curved concrete walls, textured charcoal surfaces, and soft geometric shadows. She wears an elegant luxury designer outfit in deep ivory and black tones, combining modern Japanese minimalism with high-fashion sophistication. Tailored silhouette, refined accessories, subtle jewelry, and impeccable styling create a timeless editorial look.The studio features a dramatic sculptural environment with layered curved walls, smooth polished concrete flooring, and subtle atmospheric haze. No distracting props. The entire composition is focused on her presence, beauty, posture, and expression.
+Cinematic lighting setup with a large overhead softbox creating soft directional illumination, complemented by subtle side rim lights that sculpt her silhouette.Deep shadows, rich contrast, and controlled highlights create a luxurious fashion-magazine atmosphere. Natural skin texture, flawless yet realistic complexion, elegant hairstyle with soft movement, confident gaze, and graceful posture.
+Ultra-realistic DSLR photography, luxury women's fashion editorial, Vogue-level campaign aesthetic, shallow depth of field, 85mm lens, f/1.8, tack-sharp focus on the model, exceptional fabric detail,realistic lighting falloff, premium cinematic color grading, rich tonal depth, architectural fashion photography, luxury advertising campaign quality, masterpiece composition, photorealistic, RAW photo quality, 8K resolution, highly detailed, professional fashion studio campaign, focused entirely on the model.Pose Variation: Standing with one hand lightly touching the curved concrete wall, body angled slightly away from the camera, chin raised subtly, eyes looking directly into the lens with calm confidence, creating a powerful yet elegant luxury-fashion presence.
+```
+
+<a id="poster-435"></a>
+### 957. 幼兒水果英文詞彙啟蒙教學卡片
+
+作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-435#poster-435)** · [原帖](https://x.com/Naiknelofar788/status/2092993830220120231)
+
+清爽粉藍留白構圖，左側整顆寫實水果與右側切片以虛線箭頭相連，配醒目英文大寫標籤的早教識字海報。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-435#poster-435"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/poster-435.webp" width="320" alt="幼兒水果英文詞彙啟蒙教學卡片 – GPT Image 2"></a>
+
+**提示詞:**
+
+```text
+Create a clean, child-friendly educational vocabulary poster for preschool/kindergarten children, inspired by a simple visual learning card.
+
+Feature [FRUIT] as the main large realistic object on the left, and show a [PART / SLICE / SEGMENT] of the same fruit on the right. Connect the two with a playful dotted curved arrow and a tiny simple stick-figure child pointing toward the smaller part.
+
+Add the word “[FRUIT NAME]” in large bold uppercase letters at the top and “[PART NAME]” in large bold uppercase letters underneath the smaller image. Use a soft white and very light pastel-blue background, rounded image panels, clean spacing, realistic fruit photography, simple blue typography, and minimal playful illustrations.
+
+The overall design should feel bright, educational, modern, uncluttered, and easy for young children to understand, like a premium preschool vocabulary learning card. Vertical 4:5 composition, high resolution, soft lighting, clear labels, no unnecessary decorations.
+```
+
+<a id="poster-436"></a>
+### 958. 粗獷手繪墨線人物與動物平面海報
+
+作者 [@kingofdairyque](https://x.com/kingofdairyque) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-436#poster-436)** · [原帖](https://x.com/kingofdairyque/status/2093279729717780736)
+
+以斷續黑墨輪廓、潦草排線與克制冷暖色塊描繪人物與動物同框，呈現極具張力的手繪印刷感平面海報。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-436#poster-436"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/poster-436.webp" width="320" alt="粗獷手繪墨線人物與動物平面海報 – GPT Image 2"></a>
+
+**提示詞:**
+
+```text
+Raw sketchy graphic portrait poster of [HUMAN] wearing [CLOTHING], half-body and large in frame, accompanied closely by [ANIMAL], with a minimal [SCENERY] background. Render in a rough expressive illustrated style with broken black ink contours, loose sketch lines, scratchy hatching, irregular stroke weight, imperfect line edges, fast gestural mark-making, simplified anatomy, flat cel-like shadow blocks, and reduced detail. Use a restrained [COLORS] palette with one dominant warm field, one cool counter-field, dark inked shadows, and a few pale highlight accents. Keep the face oversized and central, crop around mid-torso, and place the animal in the lower foreground or tucked beside the subject, drawn with the same simplified raw linework. Reduce the scenery into only 2 or 3 bold silhouette shapes behind the subject, with no detailed environment rendering. Add a narrow warm off-white poster border and very light print texture. Strong attitude, graphic poster energy, intentionally imperfect strokes, raw and sketchy finish, ar 4:5
+```
+
+<a id="poster-437"></a>
+### 959. 90年代頹廢搖滾風紫髮棚拍時尚大片
+
+作者 [@Wareenaa](https://x.com/Wareenaa) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-437#poster-437)** · [原帖](https://x.com/Wareenaa/status/2112783792788386145)
+
+薰衣草紫網格塗鴉攝影棚內，紫髮短髮女孩身穿別針針織開襟衫與緞面裙回眸邁步，盡顯90年代另類街頭格調。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-437#poster-437"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/poster-437.webp" width="320" alt="90年代頹廢搖滾風紫髮棚拍時尚大片 – GPT Image 2"></a>
+
+> 📎 這則需要你自己上傳參考圖。
+
+**提示詞:**
+
+```text
+Create a hyper-realistic full-body fashion editorial of the same young adult female character from the reference image, preserving her signature vivid violet-purple chin-length bob haircut with soft straight bangs, fair porcelain skin, natural freckles across her nose and cheeks, hazel/light-brown almond-shaped eyes, delicate facial features, glossy lips, and slim physique.
+
+She is walking mid-stride, turning her head back toward the camera with a calm confident expression and dynamic purple hair movement. She wears an oversized grey knitted cardigan decorated with silver safety pins over a burgundy long-sleeve top, a flowing white satin slip skirt layered over black fishnet tights, and burgundy leather lace-up combat boots.
+
+The background features a lavender studio wall with bold black grid lines and spray-painted X marks. Brown paper squares with stenciled numbers are scattered across the concrete floor. Use bright professional studio lighting, soft shadows, realistic satin reflections, detailed knitwear, natural skin texture, and individual hair strands.
+
+Style: Edgy 90s grunge fashion editorial, alternative streetwear, cinematic composition, photorealistic textures, sharp focus, high contrast, ultra-detailed 8K, premium magazine photography.
+```
+
+<a id="poster-438"></a>
+### 960. 正紅極簡攝影棚休閒椅男裝時尚大片
+
+作者 [@Ziha_ai](https://x.com/Ziha_ai) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-438#poster-438)** · [原帖](https://x.com/Ziha_ai/status/2074709016245375202)
+
+純粹緋紅無縫攝影棚中，身穿復古球衣、寬版牛仔褲與切爾西靴的潮男坐於黑管休閒椅上輕扶墨鏡，極具雜誌封面張力。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-438#poster-438"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/poster-438.webp" width="320" alt="正紅極簡攝影棚休閒椅男裝時尚大片 – GPT Image 2"></a>
+
+**提示詞:**
+
+```text
+Ultra realistic high fashion editorial portrait of a stylish young man sitting in a modern black metal lounge chair against a seamless bold crimson red studio backdrop and matching red floor. The composition is clean, minimal, and luxury fashion campaign inspired with dramatic negative space and striking color contrast.
+
+The man sits in a relaxed, confident pose with legs spread naturally, one arm resting casually on the chair's armrest while the other hand lightly adjusts oversized black square sunglasses. His head is tilted slightly downward with a calm, serious expression, looking directly toward the camera through the sunglasses.
+
+He wears a vintage inspired white Spain football jersey with deep burgundy and gold trim around the collar and sleeves, subtle embroidered crest details, relaxed oversized fit, dark indigo wide leg baggy denim jeans with realistic heavy fabric folds, rich burgundy leather Chelsea boots with block heels, a black baseball cap with a small embroidered logo, layered gold chain necklaces with a small pendant, and minimal silver rings.
+
+The chair is a sleek contemporary black tubular steel frame with a low profile, creating a modern editorial aesthetic.
+
+Lighting is soft but directional studio lighting from camera left, producing smooth shadows beneath the chair and boots while maintaining detailed skin texture and fabric realism. The red background is evenly illuminated with a subtle gradient and no visible seams.
+
+Color palette emphasizes bold red, crisp white, dark blue denim, black accessories, and burgundy leather boots for a premium luxury fashion look.
+
+Camera angle is slightly low, making the subject appear confident and powerful. Full body composition with generous headroom, vertical framing.
+
+Photography style: luxury fashion editorial, magazine cover quality, minimalist studio photography, premium commercial campaign, ultra photorealistic, cinematic color grading, realistic skin pores, natural facial features, highly detailed clothing textures, HDR, razor sharp focus, shallow depth of field, 85mm lens, f/2.8, ISO 100, 8K UHD, award winning fashion photography, clean composition, premium luxury aesthetic, --ar 3:4
+```
+
+<a id="poster-439"></a>
+### 961. 今日穿搭OOTD瓷盤貼紙拼貼海報
+
+作者 [@Sairah_0](https://x.com/Sairah_0) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-439#poster-439)** · [原帖](https://x.com/Sairah_0/status/2118210300654821424)
+
+上下分屏3:4韓系雜誌排版：上方為原樣全身棚拍，下方將全套衣物配飾拆解為白邊貼紙擺盤於復古陶瓷餐盤中。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-439#poster-439"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/poster-439.webp" width="320" alt="今日穿搭OOTD瓷盤貼紙拼貼海報 – GPT Image 2"></a>
+
+> 📎 這則需要你自己上傳參考圖。
+
+**提示詞:**
+
+```text
+Transform the uploaded photo into a stylish OUTFIT OF THE DAY editorial fashion collage in a vertical 3:4 composition.
+
+TOP SECTION (50%):
+Create a full-body, high-end fashion editorial photograph of the person wearing the exact outfit from the reference image. Preserve their facial identity, hairstyle, clothing, colors, accessories, shoes, and natural proportions. Use a clean, warm ivory studio background, soft natural lighting, and a relaxed fashion-model pose.
+
+BOTTOM SECTION (50%):
+Create a creative flat-lay fashion moodboard arranged on a large elegant ceramic plate. Display individual outfit components as realistic paper-cutout stickers with subtle white borders and soft shadows, including:
+- A cutout portrait of the person.
+- Top, trousers or skirt.
+- Shoes and socks.
+- Hat, bag, jewelry and accessories.
+- Any additional objects visible or relevant to the outfit.
+
+Arrange everything aesthetically inside the plate, as if presenting a complete outfit recipe.
+
+DESIGN & DETAILS:
+Add elegant vintage-inspired typography reading "OUTFIT OF THE DAY" above the plate. Use a pastel striped background, oversized silver fork and spoon on either side, tiny hand-drawn sparkles and playful doodles.
+
+VISUAL STYLE:
+Premium Korean fashion magazine aesthetic, Pinterest-inspired editorial design, warm cream tones, pastel colors, realistic product photography, scrapbook collage, paper-cutout sticker effect, soft shadows, playful composition and refined vintage styling.
+
+IMPORTANT: Automatically identify the clothing and accessories in the uploaded photo. Do not invent a different outfit or change the person's identity. Every item in the flat lay must correspond to the actual outfit or its visible accessories.
+
+Ultra-detailed, polished graphic design, balanced composition, 3:4 vertical poster.
+```
+
+<a id="poster-440"></a>
+### 962. 東方禪意極簡池畔金魚燈海報
+
+作者 [@liyue_ai](https://x.com/liyue_ai) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-440#poster-440)** · [原帖](https://x.com/liyue_ai/status/2075873741855445167)
+
+大面積暖白留白襯托亮橙紅金魚燈與青碧水面，下方古風人物剪影靜立觀燈，畫面明快靈動且具節慶禪意。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-440#poster-440"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/poster-440.webp" width="320" alt="東方禪意極簡池畔金魚燈海報 – GPT Image 2"></a>
+
+**提示詞:**
+
+```text
+主题方向：东方禅意极简海报
+风格分支：高对比传播型
+主体内容：一位站在池边观赏金鱼灯的古风人物
+情绪母题：灵动、节庆感、轻松、观赏感
+场景与意象：亮橙红金鱼灯、青碧蓝水面、暖白留白空间、少量倒影、人物剪影
+构图与空间：中心偏下构图，金鱼灯作为主视觉位于中部，人物位于下方偏侧，周围保留大面积明亮留白
+色彩控制：暖白作为画面基底，青碧蓝用于水面与空气层，亮橙红用于金鱼灯主体和局部倒影，墨青用于人物轮廓；避免整图橙蓝互相污染
+光线与质感：清透柔光，轻纸感，水面微反光，边缘清晰
+画幅比例：9:16
+补充要求：金鱼灯必须鲜明醒目，人物比例小，画面整体明快、不压暗
+```
+
+<a id="poster-441"></a>
+### 963. 高山草脊手牽巨型白雲氣球夢幻人像
+
+作者 [@AiwithLariab](https://x.com/AiwithLariab) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-441#poster-441)** · [原帖](https://x.com/AiwithLariab/status/2091394735416160715)
+
+保留參考人物真實面貌，身著素雅淺藍長裙立於高山草甸，手握數根白線牽引頭頂漂浮的蓬鬆巨型白雲。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-441#poster-441"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/poster-441.webp" width="320" alt="高山草脊手牽巨型白雲氣球夢幻人像 – GPT Image 2"></a>
+
+> 📎 這則需要你自己上傳參考圖。
+
+**提示詞:**
+
+```text
+Create a dreamy ultra-photorealistic outdoor fashion photograph based on the person in @image1.
+
+IDENTITY & FACE:
+Preserve the exact facial identity of the person in @image1. Keep the same face shape, facial proportions, eyes, eyebrows, nose, lips, skin tone, hairstyle, hairline, and all recognizable facial features. The person must remain clearly recognizable and consistent with the reference image. Do not redesign or replace the face.
+
+POSE & COMPOSITION:
+Create a full-body vertical portrait of the person standing naturally on a grassy mountain ridge. The body is slightly turned toward the camera while the face looks naturally toward the viewer. One hand gently holds several long white strings attached to an enormous fluffy white cloud floating directly above the person like a whimsical balloon bouquet. The other hand rests naturally beside the body.
+
+SCENE:
+A breathtaking high-altitude mountain landscape with layers of distant blue-green mountains stretching across the horizon. The subject stands on a natural grassy ridge with delicate wild grass around her feet. Vast open sky dominates the upper portion of the composition.
+
+CLOUD BALLOON:
+Create one enormous soft white cumulus cloud directly above the subject, visually resembling a giant floating cloud balloon. Multiple thin white strings descend from the cloud and gather elegantly into the person's hand. The strings should look physically believable and naturally connected to the cloud. The cloud is fluffy, voluminous, bright white, and beautifully illuminated by sunlight.
+
+CLOTHING:
+Dress the person in a completely modest, elegant, fully covered outfit:
+
+long flowing light-blue maxi dress reaching the ankles
+
+loose long sleeves covering the arms completely
+
+high and modest neckline
+
+opaque non-transparent fabric
+
+full-length flowing skirt
+
+simple white closed-toe sneakers
+
+small woven crossbody bag
+No exposed midriff, no deep neckline, no sheer fabric, no short skirt, no revealing clothing. The outfit should look graceful, comfortable, elegant, and wholesome.
+
+ACCESSORIES:
+Add tasteful round dark sunglasses and a simple woven shoulder/crossbody bag. Keep accessories minimal and natural.
+
+HAIR:
+Keep the person's original hairstyle and hair color from @image1 as much as possible. Allow a few natural strands of hair to move gently in the mountain breeze.
+
+LIGHTING:
+Bright natural midday sunlight, soft atmospheric illumination, realistic highlights on the white cloud and dress, subtle natural shadows, crisp but gentle exposure, beautiful blue-sky contrast.
+
+PHOTOGRAPHY STYLE:
+Ultra-photorealistic professional travel-fashion photography, realistic skin texture, natural fabric details, physically accurate lighting, realistic depth of field, cinematic atmospheric perspective, high dynamic range, sharp subject with a softly detailed background.
+
+COLOR PALETTE:
+Sky blue, soft white, pale powder blue, natural green grass, and distant blue mountains. Clean, airy, dreamy color grading with a peaceful summer atmosphere.
+
+COMPOSITION:
+9:16 vertical portrait, full body visible from head to shoes, subject positioned slightly below center, enormous blue sky and cloud occupying the upper half, distant mountains forming a soft horizontal horizon, balanced negative space, visually striking editorial travel photograph.
+
+IMPORTANT:
+Preserve the exact identity from @image1. Do not change the person's recognizable face or facial structure. Keep the outfit completely modest, opaque, and fully covering. Maintain realistic anatomy, natural hands, realistic proportions, and believable interaction between the person, strings, cloud, grass, and mountain environment.
+```
+
+<a id="poster-442"></a>
+### 964. 倫敦夏日四宮格一致角色旅拍拼貼
+
+作者 [@auqibhabib](https://x.com/auqibhabib) · 5:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-442#poster-442)** · [原帖](https://x.com/auqibhabib/status/2073632034929652177)
+
+2x2細白邊拼貼保持同一人物容貌一致，串聯紅雙層巴士街拍、露天咖啡館、泰晤士河畔與白金漢宮花園四幕夏日倫敦。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-442#poster-442"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/poster-442.webp" width="480" alt="倫敦夏日四宮格一致角色旅拍拼貼 – GPT Image 2"></a>
+
+**提示詞:**
+
+```text
+Ultra-realistic 4-photo travel collage of the same beautiful young woman spending a summer day in London, arranged in a clean 2x2 grid with thin white borders between images. Consistent facial identity across all four photos, long wavy chestnut-brown hair, fair skin, delicate facial features, slim physique, fashionable tourist aesthetic, natural makeup, soft pink lips.
+
+Top-left: Walking on a busy London street beside a bright red double-decker bus, Union Jack flags hanging overhead, looking back over her shoulder toward the camera, wearing black cat-eye sunglasses and a white sleeveless top, shallow depth of field, vibrant summer sunlight, candid street photography.
+
+Top-right: Sitting outside a trendy London café, wearing a light blue oversized button-up shirt and black sunglasses, resting her head on one hand, iced coffee on the wooden table, reflections in the café window, relaxed luxury travel vibe, warm golden sunlight.
+
+Bottom-left: Standing near Westminster Bridge overlooking the River Thames with the London Eye in the background, wearing an oversized white shirt, sunglasses removed, gentle breeze moving her hair, soft natural expression, cinematic travel portrait, bright summer afternoon.
+
+Bottom-right: In front of Buckingham Palace gardens with red flowers in the foreground, wearing a fitted black sleeveless dress and black sunglasses, looking back toward the camera over her shoulder, elegant luxury tourist aesthetic, palace softly blurred in the background.
+
+Photorealistic, luxury travel influencer photography, London summer vacation, natural sunlight, realistic skin texture, detailed hair strands, high-end fashion editorial style, 85mm lens, f/2.0, shallow depth of field, warm color grading, cinematic bokeh, ultra-sharp focus, realistic shadows, Instagram travel photography, premium lifestyle magazine quality, 8K HDR, highly detailed, authentic London atmosphere, consistent character in all four frames. 近ちゃん
+```
+
+<a id="poster-444"></a>
+### 965. 美諾吸塵器透明剖面深紫氣壓圖海報
+
+作者 [@ou_zhen599](https://x.com/ou_zhen599) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-444#poster-444)** · [原帖](https://x.com/ou_zhen599/status/2076742391588131014)
+
+德系精密實驗室風格家電大片，以透明外殼剖面直觀展示Miele Triflex HX2內部吸力氣流與深紫壓力場粒子路徑。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-444#poster-444"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/poster-444.webp" width="480" alt="美諾吸塵器透明剖面深紫氣壓圖海報 – GPT Image 2"></a>
+
+**提示詞:**
+
+```text
+Create an ultra-premium flagship campaign poster for Miele Triflex HX2, designed as Poster 3 in a cohesive series, combining a laboratory-grade transparent cutaway housing with a deep-violet pressure-map visualization system. The image must feel hyper-real, scientifically precise, visually striking, and exceptionally refined, showing the internal engineering truth of the product through a clean experimental-display aesthetic. The final result should look like a world-class German engineering poster, not a generic tech ad or fantasy CGI render.
+
+Core concept:
+The hero is the Miele Triflex HX2 shown in an extreme macro close-up with an ultra-clean transparent outer shell, revealing the internal airflow logic, brush interaction, particle routing, suction pressure zones, and internal engineering architecture. The image should feel like a premium laboratory demonstration model fused with a luxury advertising visual. The transparent shell must be crystal-clear, disciplined, and elegant, while the internal airflow system is visualized as a deep-violet pressure map with luminous gradients and technically believable flow behavior.
+
+Composition:
+Use a strong vertical poster layout with one enlarged close-up of the Miele Triflex HX2 floorhead or lower cleaning assembly dominating the frame. Show the product in a side or three-quarter cutaway view, with the housing partially transparent and precisely sectioned to expose internal systems. The product should fill most of the image and feel sculptural, premium, and technically exact.
+Inside the product, organize the visible internal zones clearly:
+intake edge,
+brush-roll interaction area,
+pressure-compression regions,
+particle transport channels,
+dust-routing pathway,
+and chamber transition logic.
+Leave controlled negative space for title placement and refined technical annotation.
+
+Product realism:
+Render the Miele Triflex HX2 with absolute realism and exact premium-brand fidelity:
+accurate floorhead geometry,
+true shell thickness,
+precise transparent material behavior,
+realistic internal partitions,
+authentic brush-roll structure,
+engineered airflow channel routing,
+subtle metallic components,
+premium matte and satin outer-surface transitions,
+and unmistakable Miele industrial design language.
+The product must feel physically exact, luxurious, and mechanically credible in every detail.
+
+Transparent shell design:
+Make the transparent housing exceptionally clean, laboratory-grade, and premium. The shell should feel like polished scientific demonstration material:
+crystal-clear transparency,
+minimal distortion,
+precise edge definition,
+clean sectional boundaries,
+subtle reflection control,
+and elegant material depth.
+The transparency should reveal the internal structure without visual clutter. It must feel more like a high-end engineering prototype or museum-grade lab display than a consumer cutaway graphic.
+
+Deep violet pressure-map system:
+Visualize the internal performance using a refined pressure-map language built around deep violet, electric indigo, and controlled blue-violet gradients. Show different airflow and pressure regions through:
+luminous pressure bands,
+flow-density gradients,
+velocity-transition ribbons,
+micro turbulence zones,
+fine-particle lift behavior,
+and directional suction streams.
+The violet-map visualization should feel scientifically grounded and product-specific, not decorative. Pressure intensity should shift naturally across internal zones, from concentrated intake regions to routed channel flow and separation logic. Keep the system elegant, readable, and visually powerful.
+
+Airflow and particle simulation:
+Use highly realistic internal physics visualization:
+fine dust suspension,
+micro-debris acceleration,
+brush agitation behavior,
+channel-guided suction flow,
+pressure compression around the intake path,
+and smooth routing toward the inner collection zone.
+Particles must move according to believable suction mechanics and internal geometry. The interaction between structure and effect must feel rigorous and physically justified.
+
+Environment:
+Use a minimal premium technical-lab environment with a refined neutral platform or floor. The background should be clean, quiet, and controlled, supporting the product without distraction. A subtle studio-lab gradient or pale neutral technical backdrop is preferred, helping the transparent shell and violet pressure-map effects stand out with maximum clarity.
+
+Typography:
+Use only elegant English typography with strong premium technical hierarchy.
+Possible title directions:
+“MIELE TRIFLEX HX2”
+“DEEP VIOLET PRESSURE MAP”
+“ENGINEERED FROM WITHIN”
+“VISIBLE FLOW LOGIC”
+“LAB-GRADE PRECISION”
+Use refined supporting text such as:
+“Transparent Structural Reveal”
+“Pressure-Zone Visualization”
+“Internal Particle Routing”
+Typography should feel clean, modern, and luxurious, with restrained technical callouts and minimal annotation lines.
+
+Graphic accents:
+Add only subtle engineering-style graphic marks:
+fine callout lines,
+pressure-zone indicators,
+cutaway boundary labels,
+micro arrows,
+transparent structure markers,
+and minimal calibration-style notation.
+Everything must remain premium, sparse, and precise.
+
+Brand coding:
+Preserve Miele identity through:
+German precision,
+quiet luxury,
+timeless engineering,
+technical intelligence,
+premium material discipline,
+and refined industrial design clarity.
+The poster should communicate that Miele Triflex HX2 is engineered beautifully both outside and inside.
+
+Lighting:
+Use exquisitely controlled studio-lab lighting with scientific precision. The lighting should define the transparent shell, internal structures, and pressure-map glow with exceptional clarity. Transparent surfaces should show subtle controlled reflections, never messy glare. Internal violet illumination should appear embedded and physically integrated, while the product exterior remains solid, premium, and realistic.
+Shadows should be soft, smooth, and elegant.
+
+Color direction:
+Use a premium precision-tech palette built around:
+deep violet,
+electric indigo,
+cool ultraviolet blue,
+ice silver,
+smoked titanium,
+and restrained white highlights.
+The internal pressure-map system should lead with violet and indigo gradients, while the outer housing remains neutral, clean, and laboratory-premium. The final palette should feel colder, sharper, and more advanced than earlier posters.
+
+Mood:
+technical, hyper-real, premium, laboratory-grade, precise, engineered, controlled, luxurious, visually striking, intelligent, futuristic but believable.
+
+Rendering style:
+hyper-real Miele Triflex HX2 engineering poster, laboratory-grade transparent cutaway housing, deep violet pressure-map visualization, realistic airflow and internal particle simulation, premium technical studio environment, elegant English typography, German industrial design precision, world-class appliance realism, 8k.
+
+Negative prompt:
+generic tech ad, fake CGI fantasy structure, impossible internal geometry, cartoon airflow, messy infographic layout, cheap transparent plastic look, oversaturated neon glow, unrealistic particle behavior, cluttered background, weak product focus, low-detail cross-section, gimmicky sci-fi effects, low-end retail flyer
+```
+
+<a id="poster-445"></a>
+### 966. 福特F-150猛禽沙塵暴巨鷹隱現海報
+
+作者 [@ou_zhen599](https://x.com/ou_zhen599) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-445#poster-445)** · [原帖](https://x.com/ou_zhen599/status/2076362978165965078)
+
+福特F-150猛禽皮卡在金色沙丘疾馳捲起漫天沙浪，狂暴沙塵暴深處若隱若現一尊巨型猛禽鷹首，野性史詩感拉滿。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=poster-445#poster-445"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/poster-445.webp" width="320" alt="福特F-150猛禽沙塵暴巨鷹隱現海報 – GPT Image 2"></a>
+
+**提示詞:**
+
+```text
+Create an ultra-premium cinematic desert campaign poster for the Ford F-150 Raptor, combining hyper-real truck photography with the ghostly presence of a colossal raptor hidden inside a violent sandstorm. The image must feel savage, majestic, elemental, and powerfully cinematic, with the truck as the absolute hero object and the giant bird presence acting as a mythic environmental force rather than a separate creature showcase.
+
+Composition:
+Use a vertical poster composition. Place the Ford F-150 Raptor in the lower foreground, charging diagonally across a desert dune with aggressive momentum and total visual authority. The truck should be captured in a dynamic three-quarter front angle, suspension working hard, tires cutting into sand, body leaning naturally with believable off-road weight transfer. The vehicle must dominate the lower half of the frame.
+
+Truck realism:
+Render the Ford F-150 Raptor with extreme realism and full brand fidelity:
+authentic body proportions,
+true Raptor front fascia,
+real grille structure,
+correct headlight signature,
+high-performance off-road tires,
+wide stance,
+detailed suspension feel,
+realistic paint finish,
+dust-covered lower panels,
+subtle reflections,
+premium metallic surfaces,
+and powerful desert-ready presence.
+The truck must feel like a real production hero vehicle, not a concept car and not a generic pickup.
+
+Desert action:
+The truck is tearing through a violent desert environment, creating highly realistic sand displacement, dust plumes, granular turbulence, and wind-swept debris. The sandstorm must feel physically believable and extremely detailed: layered grains, airborne dust curtains, rolling dune mist, soft density changes, and directional motion shaped by speed and wind. The desert should feel hot, hostile, and monumental.
+
+Giant raptor presence:
+In the upper background and within the sandstorm itself, reveal the hidden head of a colossal raptor bird, emerging only partially through the storm. Do not show the full animal. Only suggest the massive predatory head through faint but powerful forms:
+glowing eyes,
+the shadowed curve of a hooked beak,
+subtle feathered structure,
+bone-like avian facial planes,
+and a looming predatory silhouette embedded in the dust.
+The bird should feel ancient, enormous, and terrifyingly calm, as if the storm itself has taken on the spirit of a desert raptor.
+Its presence must remain semi-hidden, atmospheric, and fused into the sandstorm, never looking like a separate pasted-in monster.
+
+Very important:
+The giant bird must not appear as a dragon, reptile, fantasy monster, or fully visible creature.
+It must clearly read as a colossal raptor-like bird of prey presence, hidden in dust and heat.
+No full wings, no full body reveal, no creature standing in the desert.
+Only a partially visible giant head and eyes, emerging through the storm.
+
+Visual relationship:
+The Ford F-150 Raptor should feel like it is moving through the domain of a greater predator spirit, echoing the truck’s name and off-road aggression. The giant raptor presence should amplify the truck’s character, not compete with it. The truck must remain the focal point, sharp and readable, while the giant bird remains atmospheric, looming, and mythic.
+
+Lighting:
+Use dramatic golden desert lighting with a warm amber core, diffused through dust and storm haze. The truck should catch crisp highlights along the hood, grille, roofline, and fenders, while the storm glows around it with deep orange-gold particulate light. The hidden bird eyes should burn subtly through the sand haze, not overly bright, just enough to create menace and scale.
+The overall light must feel cinematic, expensive, and refined, with controlled contrast and soft transitions in the storm.
+
+Background:
+Keep the environment minimal and powerful:
+rolling dunes,
+sand-laden wind,
+storm density,
+and the giant avian presence fused into the atmosphere.
+No extra scenery, no buildings, no other vehicles, no random props.
+The scene must feel vast, empty, and mythic.
+
+Typography:
+Use minimal English typography only, in a refined bold editorial style.
+Possible text:
+“FORD”
+“F-150 RAPTOR”
+“BORN OF THE STORM”
+or
+“PREDATOR OF THE DESERT”
+Keep branding elegant, restrained, and integrated into the composition with premium spacing.
+Include a minimal official-style Ford wordmark if needed.
+
+Mood:
+feral, powerful, cinematic, mythic, predatory, dust-charged, elemental, aggressive, premium, heroic, storm-driven, desert-authority.
+
+Rendering style:
+hyper-real off-road truck photography, cinematic desert storm, hidden colossal raptor head in sand, premium Ford campaign poster, extreme sand realism, mythic environmental creature fusion, luxury action advertising, 8k, world-class campaign quality.
+
+Negative prompt:
+full bird body, dragon, reptile monster, fantasy beast, pasted creature, cartoon sandstorm, fake dust, low-detail truck, wrong Ford design, generic pickup, cluttered background, multiple vehicles, overexposed sky, cheap action poster, chaotic fire effects, unrealistic tire motion, blurry grille, muddy composition, dirty black blotches, noisy shadows
 ```
 
 [← 回到 README](../README_zh-TW.md)

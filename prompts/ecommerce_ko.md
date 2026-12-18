@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-1133_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-1206_cases-111111)](../README_ko.md#menu)
 [![Try GPT Image 2 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2-on_APIKO-4F46E5)](https://apiko.app/ko/models/gpt-image-2?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2-prompts&utm_content=model_try)
 [![GPT Image 2 API docs](https://img.shields.io/badge/GPT_Image_2-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2/gpt-image-2-image-generation?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 🛍️ 이커머스 · Awesome GPT Image 2 프롬프트
 
-[← README로 돌아가기](../README_ko.md) · 이 페이지에 39개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
+[← README로 돌아가기](../README_ko.md) · 이 페이지에 40개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
 
 > 상품 메인 이미지, 스튜디오 컷, 상세 인포그래픽과 같은 제품의 광고 스토리보드입니다.
 
@@ -59,9 +59,10 @@
 - [뷰티 스프레이 제품 및 효능 태그 광고](#ecommerce-38)
 - [카페 브랜드 의류·테이크아웃 백 2분할 룩북](#ecommerce-39)
 - [해변 햇살 바위 위 선크림 미니멀 제품 컷](#ecommerce-40)
+- [민트그린 유리 향수병 보태니컬 커머스 컷](#ecommerce-41)
 
 <a id="ecommerce-01"></a>
-### 168. 앰버 럭셔리 향수 광고
+### 188. 앰버 럭셔리 향수 광고
 
 작성자 [@Polanco_IA](https://x.com/Polanco_IA) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-01#ecommerce-01)** · [원본 게시물](https://x.com/Polanco_IA/status/2047689647967609037)
 
@@ -74,7 +75,7 @@ A luxurious cinematic product photograph of a classic rectangular perfume bottle
 ```
 
 <a id="ecommerce-02"></a>
-### 169. 스킨케어 스튜디오 컷
+### 189. 스킨케어 스튜디오 컷
 
 작성자 [@Strength04_X](https://x.com/Strength04_X) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-02#ecommerce-02)** · [원본 게시물](https://x.com/Strength04_X/status/2047636636847231222)
 
@@ -87,7 +88,7 @@ A soft {argument name="bottle color" default="cream-colored"} bottle with a {arg
 ```
 
 <a id="ecommerce-03"></a>
-### 170. 트로피컬 시트러스 소다 포스터
+### 190. 트로피컬 시트러스 소다 포스터
 
 작성자 [@edimakorfr](https://x.com/edimakorfr) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-03#ecommerce-03)** · [원본 게시물](https://x.com/edimakorfr/status/2047635133466124726)
 
@@ -100,7 +101,7 @@ Create a vibrant tropical commercial poster for a citrus soda bottle, in a brigh
 ```
 
 <a id="ecommerce-04"></a>
-### 171. 산업 디자인 프레젠테이션
+### 191. 산업 디자인 프레젠테이션
 
 작성자 [@ShamsAmin56](https://x.com/ShamsAmin56) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-04#ecommerce-04)** · [원본 게시물](https://x.com/ShamsAmin56/status/2047627860752621647)
 
@@ -127,7 +128,7 @@ Style & Finish: Matte textures, clean silhouettes, and sharp edges. Leave design
 ```
 
 <a id="ecommerce-05"></a>
-### 172. 럭셔리 퍼 로퍼 라이프스타일
+### 192. 럭셔리 퍼 로퍼 라이프스타일
 
 작성자 [@dynamicwangs](https://x.com/dynamicwangs) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-05#ecommerce-05)** · [원본 게시물](https://x.com/dynamicwangs/status/2047580984342925545)
 
@@ -140,7 +141,7 @@ A warm, editorial-style lifestyle product photo shot indoors from a low close-up
 ```
 
 <a id="ecommerce-06"></a>
-### 173. 대리석 화장대 향수 광고
+### 193. 대리석 화장대 향수 광고
 
 작성자 [@MiguelMaestroIA](https://x.com/MiguelMaestroIA) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-06#ecommerce-06)** · [원본 게시물](https://x.com/MiguelMaestroIA/status/2047555836252151831)
 
@@ -153,7 +154,7 @@ A luxury e-commerce advertising photo of a premium perfume bottle on a polished 
 ```
 
 <a id="ecommerce-07"></a>
-### 174. 미니어처 디오라마 스킨케어 광고
+### 194. 미니어처 디오라마 스킨케어 광고
 
 작성자 [@Strength04_X](https://x.com/Strength04_X) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-07#ecommerce-07)** · [원본 게시물](https://x.com/Strength04_X/status/2048074514278563949)
 
@@ -166,7 +167,7 @@ A hyper-realistic miniature diorama product advertisement featuring an oversized
 ```
 
 <a id="ecommerce-08"></a>
-### 175. 중국 전통 도자기 화병
+### 195. 중국 전통 도자기 화병
 
 작성자 [@songguoxiansen](https://x.com/songguoxiansen) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-08#ecommerce-08)** · [원본 게시물](https://x.com/songguoxiansen/status/2048046906585280977)
 
@@ -181,7 +182,7 @@ A famille rose porcelain vase featuring Lady Yang Guifei enjoying flowers, with 
 ```
 
 <a id="ecommerce-09"></a>
-### 176. 프리미엄 게이밍 메인보드 스튜디오 컷
+### 196. 프리미엄 게이밍 메인보드 스튜디오 컷
 
 작성자 [@rojassartorio](https://x.com/rojassartorio) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-09#ecommerce-09)** · [원본 게시물](https://x.com/rojassartorio/status/2048019666816163867)
 
@@ -194,7 +195,7 @@ A high-end enthusiast ATX gaming motherboard product photo on a dark studio back
 ```
 
 <a id="ecommerce-10"></a>
-### 177. 프리미엄 곡물 파우더 광고 보드
+### 197. 프리미엄 곡물 파우더 광고 보드
 
 작성자 [@WooGabriel76263](https://x.com/WooGabriel76263) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-10#ecommerce-10)** · [원본 게시물](https://x.com/WooGabriel76263/status/2047988112094101770)
 
@@ -207,7 +208,7 @@ A high-end enthusiast ATX gaming motherboard product photo on a dark studio back
 ```
 
 <a id="ecommerce-11"></a>
-### 178. 이어버드 상세 인포그래픽
+### 198. 이어버드 상세 인포그래픽
 
 작성자 [@SPEEDAI07](https://x.com/SPEEDAI07) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-11#ecommerce-11)** · [원본 게시물](https://x.com/SPEEDAI07/status/2047981795552153860)
 
@@ -241,7 +242,7 @@ Style: Ultra-realistic, commercial product photography, 8k resolution, sharp foc
 ```
 
 <a id="ecommerce-12"></a>
-### 179. 심는 택 친환경 티셔츠 광고
+### 199. 심는 택 친환경 티셔츠 광고
 
 작성자 [@Diplomeme](https://x.com/Diplomeme) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-12#ecommerce-12)** · [원본 게시물](https://x.com/Diplomeme/status/2047957339974828092)
 
@@ -254,7 +255,7 @@ A premium eco-conscious fashion advertisement, shot as a refined editorial produ
 ```
 
 <a id="ecommerce-13"></a>
-### 180. 우아한 화장품 포스터
+### 200. 우아한 화장품 포스터
 
 작성자 [@Adam38363368936](https://x.com/Adam38363368936) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-13#ecommerce-13)** · [원본 게시물](https://x.com/Adam38363368936/status/2047917266361360682)
 
@@ -267,7 +268,7 @@ An image in a {argument name="reference style" default="similar style"}, a produ
 ```
 
 <a id="ecommerce-14"></a>
-### 181. 미니멀 제품 광고 PURE CRUNCH
+### 201. 미니멀 제품 광고 PURE CRUNCH
 
 작성자 [@Strength04_X](https://x.com/Strength04_X) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-14#ecommerce-14)** · [원본 게시물](https://x.com/Strength04_X/status/2047917220165231011)
 
@@ -290,7 +291,7 @@ Style: ultra clean, editorial minimal, high-end branding, 8K.
 ```
 
 <a id="ecommerce-15"></a>
-### 182. 파스텔 블루 크록스 패션 광고
+### 202. 파스텔 블루 크록스 패션 광고
 
 작성자 [@SPEEDAI07](https://x.com/SPEEDAI07) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-15#ecommerce-15)** · [원본 게시물](https://x.com/SPEEDAI07/status/2047907058079650035)
 
@@ -303,7 +304,7 @@ A high-end studio advertising poster for {argument name="brand name" default="cr
 ```
 
 <a id="ecommerce-16"></a>
-### 183. 9컷 제품 TVC 스토리보드
+### 203. 9컷 제품 TVC 스토리보드
 
 작성자 [@Magncsans](https://x.com/Magncsans) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-16#ecommerce-16)** · [원본 게시물](https://x.com/Magncsans/status/2047876253898903594)
 
@@ -318,7 +319,7 @@ Using the provided reference image, transform the single casual product photo in
 ```
 
 <a id="ecommerce-18"></a>
-### 184. 프리미엄 제품 스튜디오 컷 템플릿
+### 204. 프리미엄 제품 스튜디오 컷 템플릿
 
 작성자 [@PrometheanAIX](https://x.com/PrometheanAIX) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-18#ecommerce-18)** · [원본 게시물](https://x.com/PrometheanAIX/status/2049141839882522707)
 
@@ -331,7 +332,7 @@ Create a premium product studio image of a [PRODUCT] for [BRAND], designed in li
 ```
 
 <a id="ecommerce-19"></a>
-### 185. 프리미엄 음식 사진 템플릿
+### 205. 프리미엄 음식 사진 템플릿
 
 작성자 [@PrometheanAIX](https://x.com/PrometheanAIX) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-19#ecommerce-19)** · [원본 게시물](https://x.com/PrometheanAIX/status/2049122713722106161)
 
@@ -344,7 +345,7 @@ Create a square [ASPECT RATIO] premium food photography image of a steaming [FOO
 ```
 
 <a id="ecommerce-20"></a>
-### 186. 버거 히어로 이미지와 9컷 광고 스토리보드
+### 206. 버거 히어로 이미지와 9컷 광고 스토리보드
 
 작성자 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-20#ecommerce-20)** · [원본 게시물](https://x.com/Gdgtify/status/2049449869530775877)
 
@@ -359,7 +360,7 @@ Prompt 2: Create a 9-cell hybrid keyframe-to-transition storyboard sheet for a 1
 ```
 
 <a id="ecommerce-21"></a>
-### 187. 되너 케밥 상업 음식 사진 세트
+### 207. 되너 케밥 상업 음식 사진 세트
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-21#ecommerce-21)** · [원본 게시물](https://x.com/iamaiistudio/status/2063094917774086510)
 
@@ -388,7 +389,7 @@ Global: controlled studio lighting emphasizing meat texture and char marks, shal
 ```
 
 <a id="ecommerce-22"></a>
-### 188. 3D 픽셀 음식 변신
+### 208. 3D 픽셀 음식 변신
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-22#ecommerce-22)** · [원본 게시물](https://x.com/iamaiistudio/status/2063171137685569561)
 
@@ -403,7 +404,7 @@ Full prompt:
 ```
 
 <a id="ecommerce-23"></a>
-### 189. 고대 궁전 향수 광고
+### 209. 고대 궁전 향수 광고
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-23#ecommerce-23)** · [원본 게시물](https://x.com/iamaiistudio/status/2063187221730185227)
 
@@ -420,7 +421,7 @@ Ancient Chinese palace perfume advertisement inspired by the legendary dancer Zh
 ```
 
 <a id="ecommerce-24"></a>
-### 190. 플러시 소다 캔 제품 컷
+### 210. 플러시 소다 캔 제품 컷
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-24#ecommerce-24)** · [원본 게시물](https://x.com/iamaiistudio/status/2063261665207239055)
 
@@ -443,7 +444,7 @@ Razor-sharp focus, vivid color saturation, clean shadows, sleek commercial produ
 ```
 
 <a id="ecommerce-25"></a>
-### 191. VOLT 골 세리머니 광고
+### 211. VOLT 골 세리머니 광고
 
 작성자 [@RuzainaMeer](https://x.com/RuzainaMeer) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-25#ecommerce-25)** · [원본 게시물](https://x.com/RuzainaMeer/status/2063513621754491039)
 
@@ -462,7 +463,7 @@ A beautiful young woman in a green and white football jersey is sitting in a pac
 ```
 
 <a id="ecommerce-26"></a>
-### 192. 번개 폭풍 슈퍼카 광고
+### 212. 번개 폭풍 슈퍼카 광고
 
 작성자 [@iamrealsnow](https://x.com/iamrealsnow) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-26#ecommerce-26)** · [원본 게시물](https://x.com/iamrealsnow/status/2063649073819959502)
 
@@ -478,7 +479,7 @@ Prompt: Supercar emerging from a storm cloud, body formed entirely from blue lig
 ```
 
 <a id="ecommerce-27"></a>
-### 193. 럭셔리 주얼리 대비 캠페인
+### 213. 럭셔리 주얼리 대비 캠페인
 
 작성자 [@aziz4ai](https://x.com/aziz4ai) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-27#ecommerce-27)** · [원본 게시물](https://x.com/aziz4ai/status/2063737218003333288)
 
@@ -509,7 +510,7 @@ Avoid repeated concepts, repeated props, repeated backgrounds, flat lighting, we
 ```
 
 <a id="ecommerce-28"></a>
-### 194. 미니어처 브랜드 유니버스 슈즈
+### 214. 미니어처 브랜드 유니버스 슈즈
 
 작성자 [@AIwithAliya](https://x.com/AIwithAliya) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-28#ecommerce-28)** · [원본 게시물](https://x.com/AIwithAliya/status/2064034557352202253)
 
@@ -522,7 +523,7 @@ A high-performance running shoe transformed into a miniature brand universe. The
 ```
 
 <a id="ecommerce-29"></a>
-### 195. 로맨틱 커플 스마트폰 장면 제품 컷
+### 215. 로맨틱 커플 스마트폰 장면 제품 컷
 
 작성자 [@hmontilla_](https://x.com/hmontilla_) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-29#ecommerce-29)** · [원본 게시물](https://x.com/hmontilla_/status/2065072437398589669)
 
@@ -557,7 +558,7 @@ Distorted hands, extra fingers, broken anatomy, duplicated limbs, unrealistic re
 ```
 
 <a id="ecommerce-30"></a>
-### 196. 플로럴 세럼 제품 컷
+### 216. 플로럴 세럼 제품 컷
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-30#ecommerce-30)** · [원본 게시물](https://x.com/iamaiistudio/status/2067413876564795743)
 
@@ -574,7 +575,7 @@ full prompt:
 ```
 
 <a id="ecommerce-31"></a>
-### 197. 성분 강조 아이스크림 광고
+### 217. 성분 강조 아이스크림 광고
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-31#ecommerce-31)** · [원본 게시물](https://x.com/iamaiistudio/status/2067465624683700642)
 
@@ -695,7 +696,7 @@ full prompt:
 ```
 
 <a id="ecommerce-32"></a>
-### 198. 매운 칠리 처트니 제품 사진
+### 218. 매운 칠리 처트니 제품 사진
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-32#ecommerce-32)** · [원본 게시물](https://x.com/iamaiistudio/status/2068032837610356989)
 
@@ -710,7 +711,7 @@ Overhead shot of a glass jar of spicy tomato chili chutney on a dark stone surfa
 ```
 
 <a id="ecommerce-33"></a>
-### 199. 공중부양 푸드 포토그래피 세트
+### 219. 공중부양 푸드 포토그래피 세트
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-33#ecommerce-33)** · [원본 게시물](https://x.com/iamaiistudio/status/2067851560168931394)
 
@@ -725,7 +726,7 @@ A professional studio food photography series showcasing deconstructed dishes ca
 ```
 
 <a id="ecommerce-34"></a>
-### 200. VOLT Rush 시트러스 버스트
+### 220. VOLT Rush 시트러스 버스트
 
 작성자 [@iamaiistudio](https://x.com/iamaiistudio) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-34#ecommerce-34)** · [원본 게시물](https://x.com/iamaiistudio/status/2071742565339320451)
 
@@ -740,7 +741,7 @@ Ultra-cinematic product photography of a neon-green energy drink can labeled "VO
 ```
 
 <a id="ecommerce-35"></a>
-### 201. 미니멀 스튜디오 스마트폰 4분할 패션 콜라주
+### 221. 미니멀 스튜디오 스마트폰 4분할 패션 콜라주
 
 작성자 [@craftian_keskin](https://x.com/craftian_keskin) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-35#ecommerce-35)** · [원본 게시물](https://x.com/craftian_keskin/status/2048848908999135645)
 
@@ -819,7 +820,7 @@ Ultra-cinematic product photography of a neon-green energy drink can labeled "VO
 ```
 
 <a id="ecommerce-36"></a>
-### 202. 블랙 글러브 오렌지 주스 커머셜 포스터
+### 222. 블랙 글러브 오렌지 주스 커머셜 포스터
 
 작성자 [@ZaraIrahh](https://x.com/ZaraIrahh) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-36#ecommerce-36)** · [원본 게시물](https://x.com/ZaraIrahh/status/2047543188626264483)
 
@@ -876,7 +877,7 @@ Sharp focus, rich contrast, high dynamic range
 ```
 
 <a id="ecommerce-37"></a>
-### 203. 다크 스튜디오 스트리트 저지 프로모션 포스터
+### 223. 다크 스튜디오 스트리트 저지 프로모션 포스터
 
 작성자 [@rovvmut_](https://x.com/rovvmut_) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-37#ecommerce-37)** · [원본 게시물](https://x.com/rovvmut_/status/2048341136427950561)
 
@@ -889,7 +890,7 @@ Create a premium high-fashion streetwear promotional poster featuring a confiden
 ```
 
 <a id="ecommerce-38"></a>
-### 204. 뷰티 스프레이 제품 및 효능 태그 광고
+### 224. 뷰티 스프레이 제품 및 효능 태그 광고
 
 작성자 [@j_smeaton99](https://x.com/j_smeaton99) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-38#ecommerce-38)** · [원본 게시물](https://x.com/j_smeaton99/status/2048961423531991526)
 
@@ -902,7 +903,7 @@ A polished, high-end product photography scene showcases a confident young woman
 ```
 
 <a id="ecommerce-39"></a>
-### 205. 카페 브랜드 의류·테이크아웃 백 2분할 룩북
+### 225. 카페 브랜드 의류·테이크아웃 백 2분할 룩북
 
 작성자 [@im_shahid7](https://x.com/im_shahid7) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-39#ecommerce-39)** · [원본 게시물](https://x.com/im_shahid7/status/2048976229626499285)
 
@@ -921,7 +922,7 @@ Only the lower torso and hand should be visible for a stylish editorial composit
 ```
 
 <a id="ecommerce-40"></a>
-### 206. 해변 햇살 바위 위 선크림 미니멀 제품 컷
+### 226. 해변 햇살 바위 위 선크림 미니멀 제품 컷
 
 작성자 [@Strength04_X](https://x.com/Strength04_X) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-40#ecommerce-40)** · [원본 게시물](https://x.com/Strength04_X/status/2048792190948938130)
 
@@ -931,6 +932,21 @@ Only the lower torso and hand should be visible for a stylish editorial composit
 
 ```text
 A sleek white sunscreen lotion tube stands upright on a sunlit rock by the sea. Light reflects off the gentle blue waves behind it, while fine droplets sparkle on the surface of the tube. The background sky fades into soft cyan, creating a clean and luxurious summer aesthetic. Simple composition, minimalist tone, bright daylight photography, ultra-sharp details, high-definition realism, stock photo quality.
+```
+
+<a id="ecommerce-41"></a>
+### 227. 민트그린 유리 향수병 보태니컬 커머스 컷
+
+작성자 [@lovimg_com](https://x.com/lovimg_com) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-41#ecommerce-41)** · [원본 게시물](https://x.com/lovimg_com/status/2077036313832996893)
+
+원본 향수병 디테일을 그대로 유지한 채 베이지 리본과 민트 장미, 차분한 냉조 역광으로 고급스럽게 연출한 세로형 이커머스 제품 컷입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2-prompts&utm_content=ecommerce-41#ecommerce-41"><img src="https://media.apiko.app/prompts/gpt-image-2-prompts/ecommerce-41.webp" width="320" alt="민트그린 유리 향수병 보태니컬 커머스 컷 – GPT Image 2"></a>
+
+**프롬프트:**
+
+```text
+100%完整保留上传的原图香水瓶的全部原始外观细节，瓶身造型、薄荷绿玻璃质感、木纹球形瓶盖、原有标签文字完全不做任何修改；瓶身环绕米色织带，周围簇拥薄荷绿玫瑰和浅绿色植物，冷调渐变浅留白背景，冷调逆光柔焦光影，低饱和度冷清高级色调，景深虚化突出香水主体，超写实C4D质感，轻奢高级ins风，适配竖版电商详情页，2K高清
 ```
 
 [← README로 돌아가기](../README_ko.md)
